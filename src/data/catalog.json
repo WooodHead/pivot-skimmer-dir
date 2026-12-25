@@ -1,0 +1,2267 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "metabase",
+      "name": "Metabase",
+      "cat": "bi-dashboards",
+      "model": "commercial",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.metabase.com",
+      "pricingUrl": "https://www.metabase.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter Cloud",
+        "annualMonthly": 90,
+        "monthlyRate": 100,
+        "note": "Screenshot verified: Starter $90/mo billed annually ($1,080/yr) or $100/mo monthly; Pro $517.50/mo annual ($6,210/yr) or $575/mo monthly; Enterprise starts at $20,000/yr.",
+        "sourceUrl": "https://www.metabase.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "preset",
+      "name": "Preset",
+      "cat": "bi-dashboards",
+      "model": "freemium",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://preset.io",
+      "pricingUrl": "https://preset.io/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Free 5 / Pro Per-User",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "includedOrFree": 5,
+        "freeTier": true,
+        "note": "Screenshot verified: Free forever up to 5 users; Professional $20/user/mo billed annually ($25/user/mo monthly); embedded viewer licenses from $500/mo for 50 viewers.",
+        "sourceUrl": "https://preset.io/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "superset-oss",
+      "name": "Apache Superset",
+      "cat": "bi-dashboards",
+      "model": "oss",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://github.com/apache/superset",
+      "pricingUrl": "https://github.com/apache/superset",
+      "rate": null,
+      "oss": {
+        "repo": "apache/superset",
+        "license": "Apache-2.0",
+        "stars": 76116,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "lightdash",
+      "name": "Lightdash",
+      "cat": "bi-dashboards",
+      "model": "commercial",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.lightdash.com",
+      "pricingUrl": "https://www.lightdash.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Cloud Pro (No Per-Seat)",
+        "annualMonthly": 3000,
+        "monthlyRate": 3000,
+        "note": "Screenshot verified: Cloud Pro from $3,000/mo with unlimited users; embed add-on 1,000 free loads then $0.05/load or $790/mo for 100k loads; HIPAA BAA $490/mo.",
+        "sourceUrl": "https://www.lightdash.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "holistics",
+      "name": "Holistics",
+      "cat": "bi-dashboards",
+      "model": "commercial",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.holistics.io",
+      "pricingUrl": "https://www.holistics.io/pricing",
+      "rate": {
+        "unit": "base_plus_user",
+        "planName": "Entry (10 Users Included)",
+        "annualMonthly": 800,
+        "monthlyRate": 960,
+        "includedOrFree": 10,
+        "extraAnnual": 12.5,
+        "extraMonthly": 15,
+        "note": "Screenshot verified: Entry $800/mo annual ($960/mo monthly) for first 10 users plus $12.50/user annual ($15/user monthly); Standard $1,000/$1,200; SCS $2,000/$2,400.",
+        "sourceUrl": "https://www.holistics.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "power-bi",
+      "name": "Microsoft Power BI",
+      "cat": "bi-dashboards",
+      "model": "commercial",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi",
+      "pricingUrl": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Power BI Pro",
+        "annualMonthly": 14,
+        "monthlyRate": 14,
+        "note": "Live verified: Power BI Pro $14.00/user/mo paid yearly; Premium Per User (PPU) $24.00/user/mo paid yearly.",
+        "sourceUrl": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "looker",
+      "name": "Google Cloud Looker",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://cloud.google.com/looker",
+      "pricingUrl": "https://cloud.google.com/looker",
+      "rate": null
+    },
+    {
+      "slug": "looker-studio",
+      "name": "Looker Studio",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://lookerstudio.google.com",
+      "pricingUrl": "https://lookerstudio.google.com",
+      "rate": null
+    },
+    {
+      "slug": "qlik",
+      "name": "Qlik Sense",
+      "cat": "bi-dashboards",
+      "model": "commercial",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.qlik.com",
+      "pricingUrl": "https://www.qlik.com/us/pricing",
+      "rate": {
+        "unit": "base_plus_user",
+        "planName": "Starter (10 Users)",
+        "annualMonthly": 300,
+        "monthlyRate": 300,
+        "includedOrFree": 10,
+        "extraAnnual": 0,
+        "extraMonthly": 0,
+        "note": "Live verified: starts at $300/mo billed annually for 10 users (additional users priced separately); capacity tiers start at $825/mo (25 GB) and $2,750/mo (50 GB).",
+        "sourceUrl": "https://www.qlik.com/us/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "thoughtspot",
+      "name": "ThoughtSpot",
+      "cat": "bi-dashboards",
+      "model": "commercial",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.thoughtspot.com",
+      "pricingUrl": "https://www.thoughtspot.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essentials Per-User",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "note": "Live verified: starting from $25/user/mo billed annually; AI agent tier from $50/user/mo annual (as low as $0.10/credit); startup bundle $12,999/yr flat.",
+        "sourceUrl": "https://www.thoughtspot.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sigma",
+      "name": "Sigma Computing",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.sigmacomputing.com",
+      "pricingUrl": "https://www.sigmacomputing.com",
+      "rate": null
+    },
+    {
+      "slug": "omni",
+      "name": "Omni",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://omni.co",
+      "pricingUrl": "https://omni.co",
+      "rate": null
+    },
+    {
+      "slug": "mode",
+      "name": "Mode Analytics",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://mode.com",
+      "pricingUrl": "https://mode.com",
+      "rate": null
+    },
+    {
+      "slug": "domo",
+      "name": "Domo",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.domo.com",
+      "pricingUrl": "https://www.domo.com",
+      "rate": null
+    },
+    {
+      "slug": "sisense",
+      "name": "Sisense",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.sisense.com",
+      "pricingUrl": "https://www.sisense.com",
+      "rate": null
+    },
+    {
+      "slug": "gooddata",
+      "name": "GoodData",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.gooddata.com",
+      "pricingUrl": "https://www.gooddata.com",
+      "rate": null
+    },
+    {
+      "slug": "sap-analytics",
+      "name": "SAP Analytics Cloud",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.sap.com/products/technology-platform/cloud-analytics.html",
+      "pricingUrl": "https://www.sap.com/products/technology-platform/cloud-analytics.html",
+      "rate": null
+    },
+    {
+      "slug": "oracle-analytics",
+      "name": "Oracle Analytics Cloud",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.oracle.com/business-analytics/analytics-platform/",
+      "pricingUrl": "https://www.oracle.com/business-analytics/analytics-platform/",
+      "rate": null
+    },
+    {
+      "slug": "amazon-quicksight",
+      "name": "Amazon QuickSight",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://aws.amazon.com/quicksight/",
+      "pricingUrl": "https://aws.amazon.com/quicksight/",
+      "rate": null
+    },
+    {
+      "slug": "zoho-analytics",
+      "name": "Zoho Analytics",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.zoho.com/analytics/",
+      "pricingUrl": "https://www.zoho.com/analytics/",
+      "rate": null
+    },
+    {
+      "slug": "slingshot",
+      "name": "Slingshot",
+      "cat": "bi-dashboards",
+      "model": "freemium",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.slingshotapp.io",
+      "pricingUrl": "https://www.slingshotapp.io/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Free / Standard Per-User",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Live verified: Free forever starter tier; $12/user/mo billed annually ($144/yr); AI data insights tier $20/user/mo billed annually ($240/yr).",
+        "sourceUrl": "https://www.slingshotapp.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "yellowfin",
+      "name": "Yellowfin BI",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.yellowfinbi.com",
+      "pricingUrl": "https://www.yellowfinbi.com",
+      "rate": null
+    },
+    {
+      "slug": "dundas-bi",
+      "name": "Dundas BI",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.dundas.com",
+      "pricingUrl": "https://www.dundas.com",
+      "rate": null
+    },
+    {
+      "slug": "tibia-birst",
+      "name": "Infor Birst",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.infor.com/products/birst",
+      "pricingUrl": "https://www.infor.com/products/birst",
+      "rate": null
+    },
+    {
+      "slug": "tibco-spotfire",
+      "name": "Spotfire",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.spotfire.com",
+      "pricingUrl": "https://www.spotfire.com",
+      "rate": null
+    },
+    {
+      "slug": "sas-viya",
+      "name": "SAS Visual Analytics",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.sas.com",
+      "pricingUrl": "https://www.sas.com",
+      "rate": null
+    },
+    {
+      "slug": "pyramid-analytics",
+      "name": "Pyramid Analytics",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.pyramidanalytics.com",
+      "pricingUrl": "https://www.pyramidanalytics.com",
+      "rate": null
+    },
+    {
+      "slug": "board-bi",
+      "name": "Board Intelligent Planning",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.board.com",
+      "pricingUrl": "https://www.board.com",
+      "rate": null
+    },
+    {
+      "slug": "phocas",
+      "name": "Phocas Software",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.phocassoftware.com",
+      "pricingUrl": "https://www.phocassoftware.com",
+      "rate": null
+    },
+    {
+      "slug": "targit",
+      "name": "TARGIT Decision Suite",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.targit.com",
+      "pricingUrl": "https://www.targit.com",
+      "rate": null
+    },
+    {
+      "slug": "jedox",
+      "name": "Jedox",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.jedox.com",
+      "pricingUrl": "https://www.jedox.com",
+      "rate": null
+    },
+    {
+      "slug": "grow-bi",
+      "name": "Grow.com",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.grow.com",
+      "pricingUrl": "https://www.grow.com",
+      "rate": null
+    },
+    {
+      "slug": "finebi",
+      "name": "FineBI",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.fanruan.com/en/finebi",
+      "pricingUrl": "https://www.fanruan.com/en/finebi",
+      "rate": null
+    },
+    {
+      "slug": "dataease",
+      "name": "DataEase",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://dataease.io",
+      "pricingUrl": "https://dataease.io",
+      "rate": null
+    },
+    {
+      "slug": "grafana-oss",
+      "name": "Grafana OSS",
+      "cat": "bi-dashboards",
+      "model": "oss",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://github.com/grafana/grafana",
+      "pricingUrl": "https://github.com/grafana/grafana",
+      "rate": null,
+      "oss": {
+        "repo": "grafana/grafana",
+        "license": "AGPL-3.0",
+        "stars": 78571,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "redash-oss",
+      "name": "Redash",
+      "cat": "bi-dashboards",
+      "model": "oss",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://github.com/getredash/redash",
+      "pricingUrl": "https://github.com/getredash/redash",
+      "rate": null,
+      "oss": {
+        "repo": "getredash/redash",
+        "license": "BSD-2-Clause",
+        "stars": 28931,
+        "pushedAt": "2026-12-22"
+      }
+    },
+    {
+      "slug": "shaper-oss",
+      "name": "Shaper",
+      "cat": "bi-dashboards",
+      "model": "oss",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://github.com/taleshape-com/shaper",
+      "pricingUrl": "https://github.com/taleshape-com/shaper",
+      "rate": null,
+      "oss": {
+        "repo": "taleshape-com/shaper",
+        "license": "MPL-2.0",
+        "stars": 1289,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "steep",
+      "name": "Steep",
+      "cat": "bi-dashboards",
+      "model": "freemium",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://steep.app",
+      "pricingUrl": "https://steep.app/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Free 3 Seats / Pro",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "includedOrFree": 3,
+        "freeTier": true,
+        "note": "Live verified: Free up to 3 seats; Pro $15/seat/mo; Business $25/seat/mo.",
+        "sourceUrl": "https://steep.app/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hashboard",
+      "name": "Hashboard",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://hashboard.com",
+      "pricingUrl": "https://hashboard.com",
+      "rate": null
+    },
+    {
+      "slug": "vee",
+      "name": "Vee",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://vee.ai",
+      "pricingUrl": "https://vee.ai",
+      "rate": null
+    },
+    {
+      "slug": "incorta",
+      "name": "Incorta",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.incorta.com",
+      "pricingUrl": "https://www.incorta.com",
+      "rate": null
+    },
+    {
+      "slug": "tellius",
+      "name": "Tellius",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.tellius.com",
+      "pricingUrl": "https://www.tellius.com",
+      "rate": null
+    },
+    {
+      "slug": "slemma",
+      "name": "Slemma",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://slemma.com",
+      "pricingUrl": "https://slemma.com",
+      "rate": null
+    },
+    {
+      "slug": "helical-insight",
+      "name": "Helical Insight",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.helicalinsight.com",
+      "pricingUrl": "https://www.helicalinsight.com",
+      "rate": null
+    },
+    {
+      "slug": "spagobi",
+      "name": "KNOWAGE",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.knowage-suite.com",
+      "pricingUrl": "https://www.knowage-suite.com",
+      "rate": null
+    },
+    {
+      "slug": "jasperreports",
+      "name": "Jaspersoft",
+      "cat": "bi-dashboards",
+      "model": "quote",
+      "desc": "Cloud or self-hosted business intelligence platform for SQL exploration, dashboards, and team reporting.",
+      "url": "https://www.jaspersoft.com",
+      "pricingUrl": "https://www.jaspersoft.com",
+      "rate": null
+    },
+    {
+      "slug": "boldbi",
+      "name": "Bold BI",
+      "cat": "embedded-analytics",
+      "model": "commercial",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.boldbi.com",
+      "pricingUrl": "https://www.boldbi.com/pricing/",
+      "rate": {
+        "unit": "base_plus_user",
+        "planName": "Self-Hosted Team (100 Users)",
+        "annualMonthly": 499,
+        "monthlyRate": 499,
+        "includedOrFree": 100,
+        "extraAnnual": 3,
+        "extraMonthly": 3,
+        "note": "Live verified: Self-hosted starts at $499/mo for 100 users plus $3/additional user; hosted Team $999/mo for 100 users plus $5/user; unlimited Application $1,999/mo.",
+        "sourceUrl": "https://www.boldbi.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "luzmo",
+      "name": "Luzmo",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.luzmo.com",
+      "pricingUrl": "https://www.luzmo.com",
+      "rate": null
+    },
+    {
+      "slug": "databrain",
+      "name": "DataBrain",
+      "cat": "embedded-analytics",
+      "model": "commercial",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.usedatabrain.com",
+      "pricingUrl": "https://www.usedatabrain.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Solo BI",
+        "annualMonthly": 31,
+        "monthlyRate": 39,
+        "note": "Live verified: Solo $31/mo billed annually ($372/yr) or $39/mo billed monthly on one data source.",
+        "sourceUrl": "https://www.usedatabrain.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "quill",
+      "name": "Quill",
+      "cat": "embedded-analytics",
+      "model": "commercial",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://quill.co",
+      "pricingUrl": "https://quill.co/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter (30k API Calls)",
+        "annualMonthly": 200,
+        "monthlyRate": 200,
+        "note": "Live verified: Starter $200/mo up to 30,000 API calls/mo; Pro $1,000/mo.",
+        "sourceUrl": "https://quill.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "explo",
+      "name": "Explo",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.explo.co",
+      "pricingUrl": "https://www.explo.co",
+      "rate": null
+    },
+    {
+      "slug": "embeddable",
+      "name": "Embeddable",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://embeddable.com",
+      "pricingUrl": "https://embeddable.com",
+      "rate": null
+    },
+    {
+      "slug": "toucan",
+      "name": "Toucan Toco",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.toucantoco.com",
+      "pricingUrl": "https://www.toucantoco.com",
+      "rate": null
+    },
+    {
+      "slug": "knowi",
+      "name": "Knowi",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.knowi.com",
+      "pricingUrl": "https://www.knowi.com",
+      "rate": null
+    },
+    {
+      "slug": "revealbi",
+      "name": "Reveal BI",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.revealbi.io",
+      "pricingUrl": "https://www.revealbi.io",
+      "rate": null
+    },
+    {
+      "slug": "qrvey",
+      "name": "Qrvey",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://qrvey.com",
+      "pricingUrl": "https://qrvey.com",
+      "rate": null
+    },
+    {
+      "slug": "logi-symphony",
+      "name": "insightsoftware Logi Symphony",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://insightsoftware.com/logi-symphony/",
+      "pricingUrl": "https://insightsoftware.com/logi-symphony/",
+      "rate": null
+    },
+    {
+      "slug": "izenda",
+      "name": "Izenda",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.izenda.com",
+      "pricingUrl": "https://www.izenda.com",
+      "rate": null
+    },
+    {
+      "slug": "iccube",
+      "name": "icCube",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.iccube.com",
+      "pricingUrl": "https://www.iccube.com",
+      "rate": null
+    },
+    {
+      "slug": "birst-embed",
+      "name": "Wyn Enterprise",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://wynenterprise.com",
+      "pricingUrl": "https://wynenterprise.com",
+      "rate": null
+    },
+    {
+      "slug": "echarts-oss",
+      "name": "Apache ECharts",
+      "cat": "embedded-analytics",
+      "model": "oss",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://github.com/apache/echarts",
+      "pricingUrl": "https://github.com/apache/echarts",
+      "rate": null,
+      "oss": {
+        "repo": "apache/echarts",
+        "license": "Apache-2.0",
+        "stars": 68038,
+        "pushedAt": "2026-12-15"
+      }
+    },
+    {
+      "slug": "plotly-dash-oss",
+      "name": "Plotly Dash",
+      "cat": "embedded-analytics",
+      "model": "oss",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://github.com/plotly/dash",
+      "pricingUrl": "https://github.com/plotly/dash",
+      "rate": null,
+      "oss": {
+        "repo": "plotly/dash",
+        "license": "MIT",
+        "stars": 24555,
+        "pushedAt": "2026-12-21"
+      }
+    },
+    {
+      "slug": "plotly-py-oss",
+      "name": "Plotly.py",
+      "cat": "embedded-analytics",
+      "model": "oss",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://github.com/plotly/plotly.py",
+      "pricingUrl": "https://github.com/plotly/plotly.py",
+      "rate": null,
+      "oss": {
+        "repo": "plotly/plotly.py",
+        "license": "MIT",
+        "stars": 19002,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "deckgl-oss",
+      "name": "deck.gl",
+      "cat": "embedded-analytics",
+      "model": "oss",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://github.com/visgl/deck.gl",
+      "pricingUrl": "https://github.com/visgl/deck.gl",
+      "rate": null,
+      "oss": {
+        "repo": "visgl/deck.gl",
+        "license": "MIT",
+        "stars": 14920,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vega-lite-oss",
+      "name": "Vega-Lite",
+      "cat": "embedded-analytics",
+      "model": "oss",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://github.com/vega/vega-lite",
+      "pricingUrl": "https://github.com/vega/vega-lite",
+      "rate": null,
+      "oss": {
+        "repo": "vega/vega-lite",
+        "license": "BSD-3-Clause",
+        "stars": 5595,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "altair-oss",
+      "name": "Vega-Altair",
+      "cat": "embedded-analytics",
+      "model": "oss",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://github.com/vega/altair",
+      "pricingUrl": "https://github.com/vega/altair",
+      "rate": null,
+      "oss": {
+        "repo": "vega/altair",
+        "license": "BSD-3-Clause",
+        "stars": 10544,
+        "pushedAt": "2026-12-22"
+      }
+    },
+    {
+      "slug": "highcharts",
+      "name": "Highcharts",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.highcharts.com",
+      "pricingUrl": "https://www.highcharts.com",
+      "rate": null
+    },
+    {
+      "slug": "amcharts",
+      "name": "amCharts",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.amcharts.com",
+      "pricingUrl": "https://www.amcharts.com",
+      "rate": null
+    },
+    {
+      "slug": "fusioncharts",
+      "name": "FusionCharts",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.fusioncharts.com",
+      "pricingUrl": "https://www.fusioncharts.com",
+      "rate": null
+    },
+    {
+      "slug": "ag-charts",
+      "name": "AG Charts",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.ag-grid.com/charts/",
+      "pricingUrl": "https://www.ag-grid.com/charts/",
+      "rate": null
+    },
+    {
+      "slug": "tremor",
+      "name": "Tremor",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://tremor.so",
+      "pricingUrl": "https://tremor.so",
+      "rate": null
+    },
+    {
+      "slug": "nivo",
+      "name": "nivo",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://nivo.rocks",
+      "pricingUrl": "https://nivo.rocks",
+      "rate": null
+    },
+    {
+      "slug": "chartjs",
+      "name": "Chart.js",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.chartjs.org",
+      "pricingUrl": "https://www.chartjs.org",
+      "rate": null
+    },
+    {
+      "slug": "d3js",
+      "name": "D3.js",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://d3js.org",
+      "pricingUrl": "https://d3js.org",
+      "rate": null
+    },
+    {
+      "slug": "tinybird",
+      "name": "Tinybird",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.tinybird.co",
+      "pricingUrl": "https://www.tinybird.co",
+      "rate": null
+    },
+    {
+      "slug": "propel",
+      "name": "Propel",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.propeldata.com",
+      "pricingUrl": "https://www.propeldata.com",
+      "rate": null
+    },
+    {
+      "slug": "cumul-io",
+      "name": "MooseStack (Fiveonefour)",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.fiveonefour.com",
+      "pricingUrl": "https://www.fiveonefour.com",
+      "rate": null
+    },
+    {
+      "slug": "semaphor",
+      "name": "Semaphor",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://semaphor.cloud",
+      "pricingUrl": "https://semaphor.cloud",
+      "rate": null
+    },
+    {
+      "slug": "bi-embed",
+      "name": "Bipp",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://bipp.io",
+      "pricingUrl": "https://bipp.io",
+      "rate": null
+    },
+    {
+      "slug": "holistics-embed",
+      "name": "Astrato",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://astrato.io",
+      "pricingUrl": "https://astrato.io",
+      "rate": null
+    },
+    {
+      "slug": "zenoptics",
+      "name": "ZenOptics",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.zenoptics.com",
+      "pricingUrl": "https://www.zenoptics.com",
+      "rate": null
+    },
+    {
+      "slug": "zingchart",
+      "name": "ZingChart",
+      "cat": "embedded-analytics",
+      "model": "quote",
+      "desc": "Customer-facing embedded BI or interactive charting SDK designed for SaaS product portals.",
+      "url": "https://www.zingchart.com",
+      "pricingUrl": "https://www.zingchart.com",
+      "rate": null
+    },
+    {
+      "slug": "cube",
+      "name": "Cube",
+      "cat": "semantic-layer",
+      "model": "freemium",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://cube.dev",
+      "pricingUrl": "https://cube.dev/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Starter Per-Developer",
+        "annualMonthly": 40,
+        "monthlyRate": 40,
+        "freeTier": true,
+        "note": "Live verified: Starter $40/developer/mo; Premium $80/developer/mo; cluster deployment $0.60–$1.20/hr plus API instances $0.15/hr.",
+        "sourceUrl": "https://cube.dev/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rilldata",
+      "name": "Rill Data",
+      "cat": "semantic-layer",
+      "model": "commercial",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.rilldata.com",
+      "pricingUrl": "https://www.rilldata.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Starter Per-Seat",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "note": "Live verified: Starter $20/seat/mo (up to 20 seats, 3 projects); Growth $30/seat/mo (100 seats); Embedded analytics $500/mo up to 100 active embedded seats; compute $0.15/unit-hr.",
+        "sourceUrl": "https://www.rilldata.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rill-oss",
+      "name": "Rill OSS",
+      "cat": "semantic-layer",
+      "model": "oss",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://github.com/rilldata/rill",
+      "pricingUrl": "https://github.com/rilldata/rill",
+      "rate": null,
+      "oss": {
+        "repo": "rilldata/rill",
+        "license": "Apache-2.0",
+        "stars": 3043,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "dbt-semantic",
+      "name": "dbt MetricFlow",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.getdbt.com/product/semantic-layer",
+      "pricingUrl": "https://www.getdbt.com/product/semantic-layer",
+      "rate": null
+    },
+    {
+      "slug": "atscale",
+      "name": "AtScale",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.atscale.com",
+      "pricingUrl": "https://www.atscale.com",
+      "rate": null
+    },
+    {
+      "slug": "honeydew",
+      "name": "Honeydew",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://honeydew.ai",
+      "pricingUrl": "https://honeydew.ai",
+      "rate": null
+    },
+    {
+      "slug": "transform-metrics",
+      "name": "Boring Semantic Layer",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://ibis-project.org",
+      "pricingUrl": "https://ibis-project.org",
+      "rate": null
+    },
+    {
+      "slug": "malloy",
+      "name": "Malloy",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.malloydata.dev",
+      "pricingUrl": "https://www.malloydata.dev",
+      "rate": null
+    },
+    {
+      "slug": "denodo",
+      "name": "Denodo Platform",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.denodo.com",
+      "pricingUrl": "https://www.denodo.com",
+      "rate": null
+    },
+    {
+      "slug": "starburst",
+      "name": "Starburst",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.starburst.io",
+      "pricingUrl": "https://www.starburst.io",
+      "rate": null
+    },
+    {
+      "slug": "dremio",
+      "name": "Dremio",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.dremio.com",
+      "pricingUrl": "https://www.dremio.com",
+      "rate": null
+    },
+    {
+      "slug": "motherduck",
+      "name": "MotherDuck",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://motherduck.com",
+      "pricingUrl": "https://motherduck.com",
+      "rate": null
+    },
+    {
+      "slug": "duckdb-oss",
+      "name": "DuckDB",
+      "cat": "semantic-layer",
+      "model": "oss",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://github.com/duckdb/duckdb",
+      "pricingUrl": "https://github.com/duckdb/duckdb",
+      "rate": null,
+      "oss": {
+        "repo": "duckdb/duckdb",
+        "license": "MIT",
+        "stars": 44406,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "clickhouse",
+      "name": "ClickHouse Cloud",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://clickhouse.com",
+      "pricingUrl": "https://clickhouse.com",
+      "rate": null
+    },
+    {
+      "slug": "firebolt",
+      "name": "Firebolt",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.firebolt.io",
+      "pricingUrl": "https://www.firebolt.io",
+      "rate": null
+    },
+    {
+      "slug": "starrocks",
+      "name": "StarRocks",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.starrocks.io",
+      "pricingUrl": "https://www.starrocks.io",
+      "rate": null
+    },
+    {
+      "slug": "apache-druid",
+      "name": "Apache Druid",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://druid.apache.org",
+      "pricingUrl": "https://druid.apache.org",
+      "rate": null
+    },
+    {
+      "slug": "apache-pinot",
+      "name": "Apache Pinot",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://pinot.apache.org",
+      "pricingUrl": "https://pinot.apache.org",
+      "rate": null
+    },
+    {
+      "slug": "apache-kylin",
+      "name": "Apache Kylin",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://kylin.apache.org",
+      "pricingUrl": "https://kylin.apache.org",
+      "rate": null
+    },
+    {
+      "slug": "trino",
+      "name": "Trino",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://trino.io",
+      "pricingUrl": "https://trino.io",
+      "rate": null
+    },
+    {
+      "slug": "presto",
+      "name": "Presto",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://prestodb.io",
+      "pricingUrl": "https://prestodb.io",
+      "rate": null
+    },
+    {
+      "slug": "databricks-sql",
+      "name": "Databricks SQL",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.databricks.com/product/databricks-sql",
+      "pricingUrl": "https://www.databricks.com/product/databricks-sql",
+      "rate": null
+    },
+    {
+      "slug": "fabric-onelake",
+      "name": "Microsoft Fabric",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric",
+      "pricingUrl": "https://www.microsoft.com/en-us/microsoft-fabric",
+      "rate": null
+    },
+    {
+      "slug": "timescale",
+      "name": "Timescale",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.tigerdata.com",
+      "pricingUrl": "https://www.tigerdata.com",
+      "rate": null
+    },
+    {
+      "slug": "questdb",
+      "name": "QuestDB",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://questdb.io",
+      "pricingUrl": "https://questdb.io",
+      "rate": null
+    },
+    {
+      "slug": "monetdb",
+      "name": "MonetDB",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.monetdb.org",
+      "pricingUrl": "https://www.monetdb.org",
+      "rate": null
+    },
+    {
+      "slug": "citus",
+      "name": "Citus Data",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.citusdata.com",
+      "pricingUrl": "https://www.citusdata.com",
+      "rate": null
+    },
+    {
+      "slug": "wrenai",
+      "name": "Wren AI",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.getwren.ai",
+      "pricingUrl": "https://www.getwren.ai",
+      "rate": null
+    },
+    {
+      "slug": "metric-ql",
+      "name": "Vanna AI",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://vanna.ai",
+      "pricingUrl": "https://vanna.ai",
+      "rate": null
+    },
+    {
+      "slug": "zenlytic",
+      "name": "Zenlytic",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://zenlytic.com",
+      "pricingUrl": "https://zenlytic.com",
+      "rate": null
+    },
+    {
+      "slug": "dot-data",
+      "name": "Dot",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.getdot.ai",
+      "pricingUrl": "https://www.getdot.ai",
+      "rate": null
+    },
+    {
+      "slug": "querystreams",
+      "name": "QueryStreams",
+      "cat": "semantic-layer",
+      "model": "freemium",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.querystreams.com",
+      "pricingUrl": "https://www.querystreams.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal / Business",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "freeTier": true,
+        "note": "Live verified: Free $0 (5 MB/mo); Personal $15/mo (25 MB/mo); Business from $50/mo; Enterprise from $250/mo.",
+        "sourceUrl": "https://www.querystreams.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sdf-labs",
+      "name": "SDF Labs",
+      "cat": "semantic-layer",
+      "model": "quote",
+      "desc": "Headless metrics layer, analytical query engine, or governed semantic modeling platform.",
+      "url": "https://www.sdf.com",
+      "pricingUrl": "https://www.sdf.com",
+      "rate": null
+    },
+    {
+      "slug": "hex",
+      "name": "Hex",
+      "cat": "sql-notebooks",
+      "model": "freemium",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://hex.tech",
+      "pricingUrl": "https://hex.tech/pricing/",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Community / Professional",
+        "annualMonthly": 36,
+        "monthlyRate": 36,
+        "freeTier": true,
+        "note": "Screenshot verified: Community free; Professional $36/editor/mo; Team $75/editor/mo; optional compute billed per minute ($0.32–$4.06/hr by size).",
+        "sourceUrl": "https://hex.tech/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "deepnote",
+      "name": "Deepnote",
+      "cat": "sql-notebooks",
+      "model": "freemium",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://deepnote.com",
+      "pricingUrl": "https://deepnote.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Free / Team Per-Editor",
+        "annualMonthly": 39,
+        "monthlyRate": 49,
+        "freeTier": true,
+        "note": "Live verified: Free forever up to 3 editors and 5 projects; Team $39/editor/mo billed annually or $49/editor/mo billed monthly (includes AI/CPU/GPU credits).",
+        "sourceUrl": "https://deepnote.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "deepnote-oss",
+      "name": "Deepnote OSS",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/deepnote/deepnote",
+      "pricingUrl": "https://github.com/deepnote/deepnote",
+      "rate": null,
+      "oss": {
+        "repo": "deepnote/deepnote",
+        "license": "Apache-2.0",
+        "stars": 3039,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "count",
+      "name": "Count",
+      "cat": "sql-notebooks",
+      "model": "freemium",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://count.co",
+      "pricingUrl": "https://count.co/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Free / Pro Per-Editor",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "freeTier": true,
+        "note": "Live verified: Free $0 starter plan; Pro $49/editor/mo.",
+        "sourceUrl": "https://count.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "popsql",
+      "name": "PopSQL",
+      "cat": "sql-notebooks",
+      "model": "freemium",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://popsql.com",
+      "pricingUrl": "https://popsql.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Free / Premium Per-Editor",
+        "annualMonthly": 19,
+        "monthlyRate": 19,
+        "freeTier": true,
+        "note": "Live verified: Free $0; Premium $19/editor/mo; Business $36/editor/mo.",
+        "sourceUrl": "https://popsql.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rows",
+      "name": "Rows",
+      "cat": "sql-notebooks",
+      "model": "freemium",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://rows.com",
+      "pricingUrl": "https://rows.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Free / Plus Per-User",
+        "annualMonthly": 6,
+        "monthlyRate": 8,
+        "freeTier": true,
+        "note": "Live verified: Free $0; Plus $6/user/mo billed annually ($8/user/mo monthly); Pro $79/mo plus $8/user/mo.",
+        "sourceUrl": "https://rows.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "evidence",
+      "name": "Evidence",
+      "cat": "sql-notebooks",
+      "model": "commercial",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://evidence.dev",
+      "pricingUrl": "https://evidence.dev/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Team (Unlimited Users)",
+        "annualMonthly": 2500,
+        "monthlyRate": 2500,
+        "note": "Live verified: Team $2,500/mo with unlimited users and 20,000 monthly credits; extra credits $0.01/credit.",
+        "sourceUrl": "https://evidence.dev/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "evidence-oss",
+      "name": "Evidence OSS",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/evidence-dev/evidence",
+      "pricingUrl": "https://github.com/evidence-dev/evidence",
+      "rate": null,
+      "oss": {
+        "repo": "evidence-dev/evidence",
+        "license": "MIT",
+        "stars": 7222,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "streamlit-oss",
+      "name": "Streamlit",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/streamlit/streamlit",
+      "pricingUrl": "https://github.com/streamlit/streamlit",
+      "rate": null,
+      "oss": {
+        "repo": "streamlit/streamlit",
+        "license": "Apache-2.0",
+        "stars": 46962,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gradio-oss",
+      "name": "Gradio",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/gradio-app/gradio",
+      "pricingUrl": "https://github.com/gradio-app/gradio",
+      "rate": null,
+      "oss": {
+        "repo": "gradio-app/gradio",
+        "license": "Apache-2.0",
+        "stars": 44412,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "marimo-oss",
+      "name": "marimo",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/marimo-team/marimo",
+      "pricingUrl": "https://github.com/marimo-team/marimo",
+      "rate": null,
+      "oss": {
+        "repo": "marimo-team/marimo",
+        "license": "Apache-2.0",
+        "stars": 24055,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "pygwalker-oss",
+      "name": "PyGWalker",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/kanaries/pygwalker",
+      "pricingUrl": "https://github.com/kanaries/pygwalker",
+      "rate": null,
+      "oss": {
+        "repo": "kanaries/pygwalker",
+        "license": "Apache-2.0",
+        "stars": 16016,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "sqlpage-oss",
+      "name": "SQLPage",
+      "cat": "sql-notebooks",
+      "model": "oss",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://github.com/sqlpage/SQLPage",
+      "pricingUrl": "https://github.com/sqlpage/SQLPage",
+      "rate": null,
+      "oss": {
+        "repo": "sqlpage/SQLPage",
+        "license": "MIT",
+        "stars": 2596,
+        "pushedAt": "2026-12-20"
+      }
+    },
+    {
+      "slug": "jupyterlab",
+      "name": "JupyterLab",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://jupyter.org",
+      "pricingUrl": "https://jupyter.org",
+      "rate": null
+    },
+    {
+      "slug": "jupyterlite",
+      "name": "JupyterLite",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://jupyterlite.readthedocs.io",
+      "pricingUrl": "https://jupyterlite.readthedocs.io",
+      "rate": null
+    },
+    {
+      "slug": "posit-connect",
+      "name": "Posit Connect",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://posit.co",
+      "pricingUrl": "https://posit.co",
+      "rate": null
+    },
+    {
+      "slug": "quarto",
+      "name": "Quarto",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://quarto.org",
+      "pricingUrl": "https://quarto.org",
+      "rate": null
+    },
+    {
+      "slug": "polynote",
+      "name": "Polynote",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://polynote.org",
+      "pricingUrl": "https://polynote.org",
+      "rate": null
+    },
+    {
+      "slug": "zeppelin",
+      "name": "Apache Zeppelin",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://zeppelin.apache.org",
+      "pricingUrl": "https://zeppelin.apache.org",
+      "rate": null
+    },
+    {
+      "slug": "databricks-nb",
+      "name": "Databricks Notebooks",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.databricks.com/product/collaborative-notebooks",
+      "pricingUrl": "https://www.databricks.com/product/collaborative-notebooks",
+      "rate": null
+    },
+    {
+      "slug": "nextjournal",
+      "name": "Nextjournal",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://nextjournal.com",
+      "pricingUrl": "https://nextjournal.com",
+      "rate": null
+    },
+    {
+      "slug": "quadratic",
+      "name": "Quadratic",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://quadratichq.com",
+      "pricingUrl": "https://quadratichq.com",
+      "rate": null
+    },
+    {
+      "slug": "causal-hq",
+      "name": "Causal",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.causal.app",
+      "pricingUrl": "https://www.causal.app",
+      "rate": null
+    },
+    {
+      "slug": "sheetgo",
+      "name": "Coefficient",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://coefficient.io",
+      "pricingUrl": "https://coefficient.io",
+      "rate": null
+    },
+    {
+      "slug": "query-book",
+      "name": "Querybook",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.querybook.org",
+      "pricingUrl": "https://www.querybook.org",
+      "rate": null
+    },
+    {
+      "slug": "dbeaver",
+      "name": "DBeaver",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://dbeaver.io",
+      "pricingUrl": "https://dbeaver.io",
+      "rate": null
+    },
+    {
+      "slug": "datagrip",
+      "name": "JetBrains DataGrip",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.jetbrains.com/datagrip/",
+      "pricingUrl": "https://www.jetbrains.com/datagrip/",
+      "rate": null
+    },
+    {
+      "slug": "tableplus",
+      "name": "TablePlus",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://tableplus.com",
+      "pricingUrl": "https://tableplus.com",
+      "rate": null
+    },
+    {
+      "slug": "beekeeper",
+      "name": "Beekeeper Studio",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.beekeeperstudio.io",
+      "pricingUrl": "https://www.beekeeperstudio.io",
+      "rate": null
+    },
+    {
+      "slug": "tad-viewer",
+      "name": "Tad",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.tadviewer.com",
+      "pricingUrl": "https://www.tadviewer.com",
+      "rate": null
+    },
+    {
+      "slug": "visidata",
+      "name": "VisiData",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://www.visidata.org",
+      "pricingUrl": "https://www.visidata.org",
+      "rate": null
+    },
+    {
+      "slug": "datasette",
+      "name": "Datasette",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://datasette.io",
+      "pricingUrl": "https://datasette.io",
+      "rate": null
+    },
+    {
+      "slug": "panel-holoviz",
+      "name": "HoloViz Panel",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://panel.holoviz.org",
+      "pricingUrl": "https://panel.holoviz.org",
+      "rate": null
+    },
+    {
+      "slug": "taipy",
+      "name": "Taipy",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://taipy.io",
+      "pricingUrl": "https://taipy.io",
+      "rate": null
+    },
+    {
+      "slug": "solara",
+      "name": "Solara",
+      "cat": "sql-notebooks",
+      "model": "quote",
+      "desc": "Collaborative SQL notebook, data app framework, or analytical spreadsheet workspace.",
+      "url": "https://solara.dev",
+      "pricingUrl": "https://solara.dev",
+      "rate": null
+    },
+    {
+      "slug": "geckoboard",
+      "name": "Geckoboard",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.geckoboard.com",
+      "pricingUrl": "https://www.geckoboard.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials / Performance",
+        "annualMonthly": 79,
+        "monthlyRate": 79,
+        "note": "Live verified: Essentials from $79/mo billed annually (extra dashboards $24, extra editors $20); Performance from $319/mo billed annually.",
+        "sourceUrl": "https://www.geckoboard.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "databox",
+      "name": "Databox",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://databox.com",
+      "pricingUrl": "https://databox.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Self-Serve Team",
+        "annualMonthly": 399,
+        "monthlyRate": 499,
+        "note": "Live verified: $399/mo billed annually ($4,788/yr) or $499/mo monthly; Agency plan from $79/mo annual plus account packs.",
+        "sourceUrl": "https://databox.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "klipfolio",
+      "name": "Klipfolio",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.klipfolio.com",
+      "pricingUrl": "https://www.klipfolio.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Base (Unlimited Users)",
+        "annualMonthly": 120,
+        "monthlyRate": 140,
+        "note": "Live verified: Base $120/mo annual ($140/mo monthly, 3 dashboards); Grow $190/$220 (10 dashboards); Team $310/$350.",
+        "sourceUrl": "https://www.klipfolio.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "dashthis",
+      "name": "DashThis",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://dashthis.com",
+      "pricingUrl": "https://dashthis.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Individual (3 Dashboards)",
+        "annualMonthly": 44,
+        "monthlyRate": 54,
+        "note": "Live verified: Individual $44/mo annual ($54/mo monthly, 3 dashboards); Professional $139/mo annual ($164/mo monthly, 15 sources).",
+        "sourceUrl": "https://dashthis.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "agencyanalytics",
+      "name": "AgencyAnalytics",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://agencyanalytics.com",
+      "pricingUrl": "https://agencyanalytics.com/pricing",
+      "rate": {
+        "unit": "base_plus_embed",
+        "planName": "Per-Client Reporting",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "includedOrFree": 0,
+        "extraAnnual": 20,
+        "extraMonthly": 20,
+        "note": "Live verified: $20 USD per client per month billed annually (20% annual discount noted on pricing page).",
+        "sourceUrl": "https://agencyanalytics.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "whatagraph",
+      "name": "Whatagraph",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://whatagraph.com",
+      "pricingUrl": "https://whatagraph.com",
+      "rate": null
+    },
+    {
+      "slug": "cyfe",
+      "name": "Cyfe",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.cyfe.com",
+      "pricingUrl": "https://www.cyfe.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Standard / Pro",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "note": "Live verified: Starter $29/mo (2 dashboards, 1 user); Standard $39/mo; Pro $65/mo; Premier $119/mo (20 dashboards, unlimited users).",
+        "sourceUrl": "https://www.cyfe.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "oviond",
+      "name": "Oviond",
+      "cat": "kpi-reporting",
+      "model": "commercial",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.oviond.com",
+      "pricingUrl": "https://www.oviond.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Up to 10 Clients",
+        "annualMonthly": 65.83,
+        "monthlyRate": 79,
+        "note": "Live verified: flat $790/yr (~$65.83/mo) or $79/mo monthly for up to 10 client accounts.",
+        "sourceUrl": "https://www.oviond.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "plecto",
+      "name": "Plecto",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.plecto.com",
+      "pricingUrl": "https://www.plecto.com",
+      "rate": null
+    },
+    {
+      "slug": "swydo",
+      "name": "Swydo",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.swydo.com",
+      "pricingUrl": "https://www.swydo.com",
+      "rate": null
+    },
+    {
+      "slug": "clicdata",
+      "name": "ClicData",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.clicdata.com",
+      "pricingUrl": "https://www.clicdata.com",
+      "rate": null
+    },
+    {
+      "slug": "funnel-io",
+      "name": "Funnel.io",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://funnel.io",
+      "pricingUrl": "https://funnel.io",
+      "rate": null
+    },
+    {
+      "slug": "supermetrics",
+      "name": "Supermetrics",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://supermetrics.com",
+      "pricingUrl": "https://supermetrics.com",
+      "rate": null
+    },
+    {
+      "slug": "coupler-io",
+      "name": "Coupler.io",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.coupler.io",
+      "pricingUrl": "https://www.coupler.io",
+      "rate": null
+    },
+    {
+      "slug": "reportgarden",
+      "name": "ReportGarden",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://reportgarden.com",
+      "pricingUrl": "https://reportgarden.com",
+      "rate": null
+    },
+    {
+      "slug": "ninjacat",
+      "name": "NinjaCat",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.ninjacat.io",
+      "pricingUrl": "https://www.ninjacat.io",
+      "rate": null
+    },
+    {
+      "slug": "tapclicks",
+      "name": "TapClicks",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.tapclicks.com",
+      "pricingUrl": "https://www.tapclicks.com",
+      "rate": null
+    },
+    {
+      "slug": "portermetrics",
+      "name": "Porter Metrics",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://portermetrics.com",
+      "pricingUrl": "https://portermetrics.com",
+      "rate": null
+    },
+    {
+      "slug": "windsor-ai",
+      "name": "Windsor.ai",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://windsor.ai",
+      "pricingUrl": "https://windsor.ai",
+      "rate": null
+    },
+    {
+      "slug": "improvado",
+      "name": "Improvado",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://improvado.io",
+      "pricingUrl": "https://improvado.io",
+      "rate": null
+    },
+    {
+      "slug": "adverity",
+      "name": "Adverity",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.adverity.com",
+      "pricingUrl": "https://www.adverity.com",
+      "rate": null
+    },
+    {
+      "slug": "datorama",
+      "name": "Salesforce Marketing Cloud Intelligence",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.salesforce.com/marketing/intelligence/",
+      "pricingUrl": "https://www.salesforce.com/marketing/intelligence/",
+      "rate": null
+    },
+    {
+      "slug": "kpi-fire",
+      "name": "KPI Fire",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.kpifire.com",
+      "pricingUrl": "https://www.kpifire.com",
+      "rate": null
+    },
+    {
+      "slug": "clearpoint",
+      "name": "ClearPoint Strategy",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.clearpointstrategy.com",
+      "pricingUrl": "https://www.clearpointstrategy.com",
+      "rate": null
+    },
+    {
+      "slug": "spider-strategies",
+      "name": "Spider Strategies",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.spiderstrategies.com",
+      "pricingUrl": "https://www.spiderstrategies.com",
+      "rate": null
+    },
+    {
+      "slug": "cascadestrategy",
+      "name": "Cascade",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.cascade.app",
+      "pricingUrl": "https://www.cascade.app",
+      "rate": null
+    },
+    {
+      "slug": "quantive",
+      "name": "Quantive",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://quantive.com",
+      "pricingUrl": "https://quantive.com",
+      "rate": null
+    },
+    {
+      "slug": "simplekpi",
+      "name": "SimpleKPI",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.simplekpi.com",
+      "pricingUrl": "https://www.simplekpi.com",
+      "rate": null
+    },
+    {
+      "slug": "scor",
+      "name": "Scor",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.scor.com",
+      "pricingUrl": "https://www.scor.com",
+      "rate": null
+    },
+    {
+      "slug": "datapine",
+      "name": "datapine",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.datapine.com",
+      "pricingUrl": "https://www.datapine.com",
+      "rate": null
+    },
+    {
+      "slug": "baremetrics",
+      "name": "Baremetrics",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://baremetrics.com",
+      "pricingUrl": "https://baremetrics.com",
+      "rate": null
+    },
+    {
+      "slug": "chartmogul",
+      "name": "ChartMogul",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://chartmogul.com",
+      "pricingUrl": "https://chartmogul.com",
+      "rate": null
+    },
+    {
+      "slug": "profitwell",
+      "name": "Paddle Retain",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.paddle.com/profitwell-metrics",
+      "pricingUrl": "https://www.paddle.com/profitwell-metrics",
+      "rate": null
+    },
+    {
+      "slug": "mosaic-bi",
+      "name": "Mosaic Tech",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.mosaic.tech",
+      "pricingUrl": "https://www.mosaic.tech",
+      "rate": null
+    },
+    {
+      "slug": "pigment",
+      "name": "Pigment",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.pigment.com",
+      "pricingUrl": "https://www.pigment.com",
+      "rate": null
+    },
+    {
+      "slug": "mosaic-rev",
+      "name": "Vena Solutions",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.venasolutions.com",
+      "pricingUrl": "https://www.venasolutions.com",
+      "rate": null
+    },
+    {
+      "slug": "jirav",
+      "name": "Jirav",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.jirav.com",
+      "pricingUrl": "https://www.jirav.com",
+      "rate": null
+    },
+    {
+      "slug": "cube-fpa",
+      "name": "Cube Software FP&A",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.cubesoftware.com",
+      "pricingUrl": "https://www.cubesoftware.com",
+      "rate": null
+    },
+    {
+      "slug": "aleph-fpa",
+      "name": "Aleph",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.getaleph.com",
+      "pricingUrl": "https://www.getaleph.com",
+      "rate": null
+    },
+    {
+      "slug": "abacum",
+      "name": "Abacum",
+      "cat": "kpi-reporting",
+      "model": "quote",
+      "desc": "Executive KPI scoreboard, automated marketing or agency reporting, and financial metrics tracking tool.",
+      "url": "https://www.abacum.io",
+      "pricingUrl": "https://www.abacum.io",
+      "rate": null
+    }
+  ]
+}

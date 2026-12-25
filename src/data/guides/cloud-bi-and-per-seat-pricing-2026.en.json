@@ -1,0 +1,933 @@
+{
+  "slug": "cloud-bi-and-per-seat-pricing-2026",
+  "title": "Cloud BI and Per-Seat Pricing Guide 2026: Verified Rate Cards, Seat-Mix Scenarios, and Break-Even Models",
+  "subtitle": "A procurement reference comparing nine verified 2026 USD rate cards, six creator-to-viewer headcount mixes, exact crossover thresholds, 33 quote-only enterprise BI platforms, and four open-source repositories.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational comparison only. All USD prices reflect publicly visible vendor rate cards checked on 2026-12-25 and may change without notice, exclude sales tax, VAT, warehouse compute, implementation services, and negotiated enterprise discounts. This guide does not constitute financial audit certification, SOC 2, HIPAA, or GDPR compliance attestation, legal counsel, or statutory reporting advice. Buyers should confirm current contract terms directly with each vendor and consult qualified professionals before signing procurement agreements.",
+  "sections": [
+    {
+      "heading": "1. Executive Summary and Verification Scope",
+      "paragraphs": [
+        "Selecting a cloud business intelligence platform in 2026 requires looking far beyond a headline monthly price per seat. Across the 46 platforms tracked in the PivotSkimmer BI Dashboards catalog as of 2026-12-25, only 9 commercial and freemium vendors publish verifiable USD starting rates on public pricing pages. Another 4 projects are distributed as open-source repositories with publicly visible licenses and GitHub activity metrics, while the remaining 33 enterprise and specialized BI platforms withhold public rate cards and require a custom sales quote.",
+        "That split creates a recurring budgeting problem for finance leaders, data engineering managers, and procurement teams. A platform advertised at $14 per user per month can look inexpensive during a four-person pilot, yet climb past $92,000 per year once 50 analysts and 500 business readers require regular access. Conversely, a $3,000 per month unlimited-seat flat tier looks expensive at launch, yet cuts licensing spend by more than 60 percent relative to mid-tier per-user plans once headcount crosses a few hundred seats.",
+        "This guide consolidates every verified 2026 USD price into one comparable worksheet. It models six realistic creator-to-viewer mixes ranging from 4 total seats (1 creator, 3 viewers) to 550 total seats (50 creators, 500 viewers), calculates exact break-even thresholds between per-seat, base-plus-user, flat-tier, and capacity models, and catalogs all 33 quote-only platforms without fabricating or guessing missing list prices. Every external URL and repository statistic matches the 2026-12-25 verification snapshot."
+      ],
+      "bullets": [
+        "Verified commercial and freemium rate cards covered: Metabase, Preset, Lightdash, Holistics, Microsoft Power BI, Qlik Sense, ThoughtSpot, Slingshot, and Steep.",
+        "Total catalog size audited in bi-dashboards: 46 entries (9 with published USD pricing, 4 verified open-source repositories, 33 quote-only platforms).",
+        "Core modeling rule: Where a vendor's verified 2026 pricing snapshot does not publish a separate discounted viewer-only SKU, uniform all-user rates are applied to the combined count of creators plus viewers.",
+        "Budget caveat: Every scenario compares vendor subscription fees only and excludes cloud data warehouse compute, ETL pipelines, SSO engineering hours, and sales taxes."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Model",
+          "Billing Structure",
+          "Verified Annual Rate (USD)",
+          "Verified Monthly Rate (USD)",
+          "Included / Free Seats & Key Tier Notes"
+        ],
+        "rows": [
+          [
+            "Metabase",
+            "Commercial",
+            "Flat base tier",
+            "$90.00/mo Starter ($1,080/yr); $517.50/mo Pro ($6,210/yr)",
+            "$100.00/mo Starter ($1,200/yr); $575.00/mo Pro ($6,900/yr)",
+            "Enterprise starts at $20,000/yr. Snapshot records base tier fees only; confirm exact included-user caps and overage terms on live schedule."
+          ],
+          [
+            "Preset",
+            "Freemium",
+            "Per user",
+            "$20.00/user/mo ($240/user/yr)",
+            "$25.00/user/mo ($300/user/yr)",
+            "Free forever up to 5 users. Professional priced per user. Embedded viewer licenses start at $500/mo for 50 viewers."
+          ],
+          [
+            "Lightdash",
+            "Commercial",
+            "Flat tier (unlimited)",
+            "$3,000.00/mo ($36,000/yr)",
+            "$3,000.00/mo ($36,000/yr)",
+            "Cloud Pro includes unlimited users. Embed add-on: 1,000 free loads, then $0.05/load or $790/mo for 100k loads. HIPAA BAA add-on: $490/mo."
+          ],
+          [
+            "Holistics",
+            "Commercial",
+            "Base plus user",
+            "$800.00/mo base + $12.50/extra user",
+            "$960.00/mo base + $15.00/extra user",
+            "Entry covers first 10 users. Standard tier is $1,000/mo annual ($1,200 monthly). SCS tier is $2,000/mo annual ($2,400 monthly)."
+          ],
+          [
+            "Microsoft Power BI",
+            "Commercial",
+            "Per user",
+            "$14.00/user/mo Pro ($168/yr); $24.00/user/mo PPU ($288/yr)",
+            "Not separately listed in snapshot",
+            "Both Pro and Premium Per User (PPU) rates verified on annual billing only. Capacity licensing sits outside these per-seat SKUs."
+          ],
+          [
+            "Qlik Sense",
+            "Commercial",
+            "Base plus user / Capacity",
+            "$300.00/mo base ($3,600/yr) for 10 users",
+            "Not separately listed in snapshot",
+            "Additional users beyond 10 priced separately. Capacity tiers start at $825/mo (25 GB) and $2,750/mo (50 GB)."
+          ],
+          [
+            "ThoughtSpot",
+            "Commercial",
+            "Per user / Flat bundle",
+            "$25.00/user/mo base ($300/yr); $50.00/user/mo AI agent ($600/yr)",
+            "Not separately listed in snapshot",
+            "AI agent tier notes rates as low as $0.10/credit. Startup bundle priced at $12,999/yr flat ($1,083.25/mo equivalent)."
+          ],
+          [
+            "Slingshot",
+            "Freemium",
+            "Per user",
+            "$12.00/user/mo standard ($144/yr); $20.00/user/mo AI ($240/yr)",
+            "Not separately listed in snapshot",
+            "Free forever starter tier available. Paid rates verified on annual billing."
+          ],
+          [
+            "Steep",
+            "Freemium",
+            "Per user",
+            "$15.00/seat/mo Pro ($180/yr); $25.00/seat/mo Business ($300/yr)",
+            "Not separately listed in snapshot",
+            "Free up to 3 seats. Pro and Business rates verified per seat per month."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Comparing Pricing Architectures: Per-User, Base-Plus-User, Flat Tier, and Capacity Models",
+      "paragraphs": [
+        "Every verified rate card in Table 1 belongs to one of four billing mechanisms. Understanding the geometry of each curve prevents mid-year budget surprises when a company grows from a founding analytics team to company-wide dashboard adoption.",
+        "Pure per-user billing (Microsoft Power BI, Preset, ThoughtSpot, Slingshot, and Steep) produces a straight diagonal cost line starting at zero, or stepping up sharply once a small free-seat cap expires. This structure is predictable for finance teams that know exact headcount, and it keeps Year 1 pilot spending low. Its downside appears during organization-wide rollouts: adding 200 occasional dashboard readers who open a KPI chart twice a quarter triggers the same marginal seat price as adding 200 daily SQL analysts unless the buyer negotiates a separate viewer tier or adopts capacity licensing.",
+        "Base-plus-user billing (Holistics and Qlik Sense) sets a minimum monthly commitment that covers the first 10 seats and then applies a lower or separately quoted incremental rate. Holistics Entry asks for $800 per month on annual billing for up to 10 seats, then drops the marginal seat rate to $12.50 per month. That slope is gentler than Preset ($20), Power BI PPU ($24), ThoughtSpot ($25), or Steep Business ($25), which explains why Holistics overtakes those vendors at surprisingly moderate team sizes even though it starts much higher at 4 seats.",
+        "Flat-tier and unlimited-seat billing (Lightdash Cloud Pro, Metabase published base tiers, and the ThoughtSpot Startup Bundle) shifts the economic incentive from restricting access to maximizing adoption. Lightdash Cloud Pro explicitly includes unlimited users starting at $3,000 per month ($36,000 per year). Once an organization clears the crossover headcount, every new employee, executive, or regional manager joins at zero incremental license cost—leaving only data warehouse compute and governance overhead to manage. Capacity pricing (Qlik Sense at $825 per month for 25 GB or $2,750 per month for 50 GB) follows a similar logic anchored to memory footprint rather than named headcount, rewarding teams with compact, well-modeled datasets shared by large reader populations."
+      ],
+      "bullets": [
+        "Free-seat cliffs matter during early pilots: Preset stays at $0 up to 5 users, and Steep stays at $0 up to 3 seats. Adding a single extra reader triggers paid billing immediately.",
+        "Annual commitment discounts range from 10.0 percent to 20.0 percent across the three vendors with both monthly and annual rate cards verified in the 2026 snapshot.",
+        "Per-credit and capacity pricing introduce variable cost risk: ThoughtSpot's AI agent tier references credits as low as $0.10 each, and Qlik's capacity tiers step up sharply from $825/mo (25 GB) to $2,750/mo (50 GB).",
+        "Base tiers do not automatically equal unlimited seats: Metabase's verified snapshot lists Starter, Pro, and Enterprise starting prices without specifying unlimited usage, so procurement must inspect seat caps in the live order form."
+      ],
+      "table": {
+        "headers": [
+          "Vendor & Plan",
+          "Verified Annualized Monthly Rate",
+          "Verified Month-to-Month Rate",
+          "Annual Savings (USD/yr)",
+          "Discount (%)",
+          "Contract Commitment Implication"
+        ],
+        "rows": [
+          [
+            "Metabase Starter",
+            "$90.00/mo ($1,080.00/yr)",
+            "$100.00/mo ($1,200.00/yr)",
+            "$120.00/yr",
+            "10.0%",
+            "Low commitment savings; monthly option preserves flexibility during early schema evaluation."
+          ],
+          [
+            "Metabase Pro",
+            "$517.50/mo ($6,210.00/yr)",
+            "$575.00/mo ($6,900.00/yr)",
+            "$690.00/yr",
+            "10.0%",
+            "Annual lock saves slightly over one month of fees once governance features are validated."
+          ],
+          [
+            "Preset Professional",
+            "$20.00/user/mo ($240.00/yr)",
+            "$25.00/user/mo ($300.00/yr)",
+            "$60.00/user/yr",
+            "20.0%",
+            "Largest verified annual discount; at 60 users, annual billing saves $3,600/yr."
+          ],
+          [
+            "Holistics Entry (first 10 users)",
+            "$800.00/mo ($9,600.00/yr)",
+            "$960.00/mo ($11,520.00/yr)",
+            "$1,920.00/yr",
+            "16.7%",
+            "Monthly option provides an exit ramp while semantic-layer models stabilize."
+          ],
+          [
+            "Holistics Entry (each extra user >10)",
+            "$12.50/user/mo ($150.00/yr)",
+            "$15.00/user/mo ($180.00/yr)",
+            "$30.00/user/yr",
+            "16.7%",
+            "At 105 extra users (115 total seats), annual billing saves $3,150/yr on add-on seats alone."
+          ],
+          [
+            "Holistics Standard (base tier)",
+            "$1,000.00/mo ($12,000.00/yr)",
+            "$1,200.00/mo ($14,400.00/yr)",
+            "$2,400.00/yr",
+            "16.7%",
+            "Confirm per-user add-on schedule for Standard directly before locking annual payment."
+          ],
+          [
+            "Holistics SCS (base tier)",
+            "$2,000.00/mo ($24,000.00/yr)",
+            "$2,400.00/mo ($28,800.00/yr)",
+            "$4,800.00/yr",
+            "16.7%",
+            "Highest verified Holistics base tier; verify whether SCS replaces seat-count caps or adds governance controls."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Six Creator-to-Viewer Seat-Mix Scenarios (1/3 to 50/500)",
+      "paragraphs": [
+        "Most organizations do not employ a one-to-one ratio of dashboard builders to dashboard consumers. Early startups often start near 1 creator for every 3 viewers (4 total seats). Growth-stage companies commonly run 5 creators to 25 viewers (30 total) or 10 creators to 50 viewers (60 total). Mid-market enterprises frequently stretch to 15 creators to 100 viewers (115 total), 30 creators to 250 viewers (280 total), and 50 creators to 500 viewers (550 total)—ratios ranging from 1:3 to 1:10.",
+        "Tables 3 and 4 model monthly and annualized 12-month USD costs across all six mixes under annual billing. Two explicit modeling rules govern the figures below so finance teams can audit every cell. First, where a vendor's verified 2026 rate card lists a uniform per-seat rate with no published viewer-only discount (Preset, Power BI, ThoughtSpot, Slingshot, Steep, and Holistics), the full seat rate applies to creators plus viewers combined. Second, for freemium tools with free caps (Preset up to 5 seats; Steep up to 3 seats), totals at or below the cap show $0, while totals above the cap assume all active users move onto paid billing. If an alternate contract credits the first 5 seats on Preset Professional, subtract $100/mo ($1,200/yr) from the Preset annual figures shown below.",
+        "For Metabase, Qlik Sense, and Lightdash, the tables distinguish verified flat or base commitments from unknown overages. Lightdash Cloud Pro is confirmed unlimited at $3,000/mo ($36,000/yr) across all six mixes. Qlik Sense lists $300/mo for 10 users, so the 1/3 mix (4 users) stays inside the base tier; beyond 10 users, additional seats require a separate vendor quote, so Tables 3 and 4 display Qlik's published capacity reference points ($825/mo and $2,750/mo) rather than inventing an unverified per-seat fee. Metabase rows show the published Starter ($90/mo), Pro ($517.50/mo), and Enterprise ($20,000/yr, or $1,666.67/mo equivalent) base tier fees with an explicit reminder to confirm live seat caps and upgrade triggers."
+      ],
+      "bullets": [
+        "At 4 total seats (1 creator, 3 viewers), Preset Free costs $0/mo, Slingshot standard costs $48/mo, Power BI Pro costs $56/mo, and Steep Pro costs $60/mo. Fixed-base platforms like Holistics Entry ($800/mo) and Lightdash ($3,000/mo) are economically inefficient at pilot scale unless unlimited-growth value is imminent.",
+        "At 60 total seats (10 creators, 50 viewers), the spread widens rapidly: Slingshot standard is $720/mo, Power BI Pro is $840/mo, Steep Pro is $900/mo, Preset Pro is $1,200/mo, Holistics Entry is $1,425/mo, ThoughtSpot base is $1,500/mo, and ThoughtSpot AI hits $3,000/mo—already matching Lightdash unlimited.",
+        "At 280 total seats (30 creators, 250 viewers), Lightdash Cloud Pro ($3,000/mo unlimited) undercuts every pure per-seat SKU in the catalog, including Slingshot standard ($3,360/mo), Power BI Pro ($3,920/mo), Holistics Entry ($4,175/mo), Preset Pro ($5,600/mo), Power BI PPU ($6,720/mo), and ThoughtSpot base ($7,000/mo).",
+        "At 550 total seats (50 creators, 500 viewers), annual software bills diverge by nearly 10x: Lightdash Cloud Pro remains $36,000/yr while Power BI Pro reaches $92,400/yr, Preset Pro hits $132,000/yr, Power BI PPU climbs to $158,400/yr, ThoughtSpot base reaches $165,000/yr, and ThoughtSpot AI hits $330,000/yr."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Tier (Annual Billing)",
+          "1/3 (4 total)",
+          "5/25 (30 total)",
+          "10/50 (60 total)",
+          "15/100 (115 total)",
+          "30/250 (280 total)",
+          "50/500 (550 total)"
+        ],
+        "rows": [
+          [
+            "Slingshot Standard ($12/u)",
+            "$48.00",
+            "$360.00",
+            "$720.00",
+            "$1,380.00",
+            "$3,360.00",
+            "$6,600.00"
+          ],
+          [
+            "Microsoft Power BI Pro ($14/u)",
+            "$56.00",
+            "$420.00",
+            "$840.00",
+            "$1,610.00",
+            "$3,920.00",
+            "$7,700.00"
+          ],
+          [
+            "Steep Pro ($15/u, free <=3)",
+            "$60.00",
+            "$450.00",
+            "$900.00",
+            "$1,725.00",
+            "$4,200.00",
+            "$8,250.00"
+          ],
+          [
+            "Preset Pro ($20/u, free <=5)",
+            "$0.00",
+            "$600.00",
+            "$1,200.00",
+            "$2,300.00",
+            "$5,600.00",
+            "$11,000.00"
+          ],
+          [
+            "Slingshot AI ($20/u)",
+            "$80.00",
+            "$600.00",
+            "$1,200.00",
+            "$2,300.00",
+            "$5,600.00",
+            "$11,000.00"
+          ],
+          [
+            "Microsoft Power BI PPU ($24/u)",
+            "$96.00",
+            "$720.00",
+            "$1,440.00",
+            "$2,760.00",
+            "$6,720.00",
+            "$13,200.00"
+          ],
+          [
+            "ThoughtSpot Base ($25/u)",
+            "$100.00",
+            "$750.00",
+            "$1,500.00",
+            "$2,875.00",
+            "$7,000.00",
+            "$13,750.00"
+          ],
+          [
+            "Steep Business ($25/u, free <=3)",
+            "$100.00",
+            "$750.00",
+            "$1,500.00",
+            "$2,875.00",
+            "$7,000.00",
+            "$13,750.00"
+          ],
+          [
+            "ThoughtSpot AI Agent ($50/u)",
+            "$200.00",
+            "$1,500.00",
+            "$3,000.00",
+            "$5,750.00",
+            "$14,000.00",
+            "$27,500.00"
+          ],
+          [
+            "ThoughtSpot Startup Bundle (flat)",
+            "$1,083.25",
+            "$1,083.25",
+            "$1,083.25",
+            "Eligibility quote",
+            "Eligibility quote",
+            "Eligibility quote"
+          ],
+          [
+            "Holistics Entry ($800/10u + $12.50)",
+            "$800.00",
+            "$1,050.00",
+            "$1,425.00",
+            "$2,112.50",
+            "$4,175.00",
+            "$7,550.00"
+          ],
+          [
+            "Lightdash Cloud Pro (unlimited)",
+            "$3,000.00",
+            "$3,000.00",
+            "$3,000.00",
+            "$3,000.00",
+            "$3,000.00",
+            "$3,000.00"
+          ],
+          [
+            "Qlik Sense Base (10u incl.)",
+            "$300.00",
+            "$300 + quote",
+            "$300 + quote",
+            "$300 + quote",
+            "$300 + quote",
+            "$300 + quote"
+          ],
+          [
+            "Metabase Starter / Pro (base only)",
+            "$90.00 / $517.50",
+            "Confirm caps",
+            "Confirm caps",
+            "Confirm caps",
+            "Confirm caps",
+            "Confirm caps"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Annualized 12-Month Budgets and Multi-Year Variance",
+      "paragraphs": [
+        "Most finance committees approve BI platforms on an annual budget line item rather than a monthly invoice. Table 4 converts the six creator-to-viewer scenarios into full 12-month USD commitments so procurement leads can see the dollar magnitude of over-provisioning viewer seats or delaying a switch to unlimited or base-plus-user licensing.",
+        "Note the seat-cap caveats on Metabase and Qlik Sense. Metabase's verified 2026 pricing snapshot confirms $1,080/yr for Starter, $6,210/yr for Pro, and $20,000/yr starting for Enterprise, without listing included user ceilings or per-seat overage surcharges in our verified snippet. Teams evaluating Metabase should therefore treat those annual amounts as floor commitments until vendor documentation confirms exact headcount eligibility at 30, 60, 115, 280, or 550 users. Similarly, ThoughtSpot's $12,999/yr Startup Bundle is shown only where a startup qualifies; larger teams must request custom enterprise terms or compare against the $25/$50 per-user rates.",
+        "Across a three-year contract horizon, small per-seat differences compound steeply. For an organization growing from 115 seats in Year 1 to 280 seats in Year 2 and 550 seats in Year 3, Lightdash Cloud Pro stays flat at $108,000 over three years (excluding warehouse and optional HIPAA/embed add-ons). Over the same growth path, Power BI Pro totals $158,760 ($19,320 + $47,040 + $92,400), Preset Professional totals $226,800 ($27,600 + $67,200 + $132,000), and ThoughtSpot base totals $283,500 ($34,500 + $84,000 + $165,000). Note that these three-year sums illustrate verified list prices only and do not assume annual renewal uplifts, which vendors frequently insert at 5 to 10 percent unless capped."
+      ],
+      "bullets": [
+        "Preset month-to-month billing increases the 550-seat annualized cost from $132,000/yr ($20/user) to $165,000/yr ($25/user)—a $33,000 annual penalty for skipping annual terms.",
+        "Holistics Entry month-to-month billing rises from $90,600/yr to $108,720/yr at 550 seats ($9,060/mo vs. $7,550/mo), adding $18,120 per year for billing flexibility.",
+        "Lightdash HIPAA BAA adds $5,880/yr ($490/mo) on top of the $36,000/yr Cloud Pro base, lifting a regulated healthcare deployment to $41,880/yr before any embed loads.",
+        "ThoughtSpot's AI agent tier at 115 seats costs $69,000/yr—more than triple Power BI Pro ($19,320/yr) and nearly double Lightdash Cloud Pro ($36,000/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Tier (Annualized USD/yr)",
+          "1/3 (4u)",
+          "5/25 (30u)",
+          "10/50 (60u)",
+          "15/100 (115u)",
+          "30/250 (280u)",
+          "50/500 (550u)"
+        ],
+        "rows": [
+          [
+            "Slingshot Standard ($144/u/yr)",
+            "$576",
+            "$4,320",
+            "$8,640",
+            "$16,560",
+            "$40,320",
+            "$79,200"
+          ],
+          [
+            "Microsoft Power BI Pro ($168/u/yr)",
+            "$672",
+            "$5,040",
+            "$10,080",
+            "$19,320",
+            "$47,040",
+            "$92,400"
+          ],
+          [
+            "Steep Pro ($180/u/yr, free <=3)",
+            "$720",
+            "$5,400",
+            "$10,800",
+            "$20,700",
+            "$50,400",
+            "$99,000"
+          ],
+          [
+            "Preset Pro ($240/u/yr, free <=5)",
+            "$0",
+            "$7,200",
+            "$14,400",
+            "$27,600",
+            "$67,200",
+            "$132,000"
+          ],
+          [
+            "Slingshot AI ($240/u/yr)",
+            "$960",
+            "$7,200",
+            "$14,400",
+            "$27,600",
+            "$67,200",
+            "$132,000"
+          ],
+          [
+            "Microsoft Power BI PPU ($288/u/yr)",
+            "$1,152",
+            "$8,640",
+            "$17,280",
+            "$33,120",
+            "$80,640",
+            "$158,400"
+          ],
+          [
+            "ThoughtSpot Base ($300/u/yr)",
+            "$1,200",
+            "$9,000",
+            "$18,000",
+            "$34,500",
+            "$84,000",
+            "$165,000"
+          ],
+          [
+            "Steep Business ($300/u/yr, free <=3)",
+            "$1,200",
+            "$9,000",
+            "$18,000",
+            "$34,500",
+            "$84,000",
+            "$165,000"
+          ],
+          [
+            "ThoughtSpot AI Agent ($600/u/yr)",
+            "$2,400",
+            "$18,000",
+            "$36,000",
+            "$69,000",
+            "$168,000",
+            "$330,000"
+          ],
+          [
+            "Holistics Entry (Annual billing)",
+            "$9,600",
+            "$12,600",
+            "$17,100",
+            "$25,350",
+            "$50,100",
+            "$90,600"
+          ],
+          [
+            "Holistics Entry (Monthly x 12)",
+            "$11,520",
+            "$15,120",
+            "$20,520",
+            "$30,420",
+            "$60,120",
+            "$108,720"
+          ],
+          [
+            "Lightdash Cloud Pro (unlimited)",
+            "$36,000",
+            "$36,000",
+            "$36,000",
+            "$36,000",
+            "$36,000",
+            "$36,000"
+          ],
+          [
+            "Lightdash Cloud Pro + HIPAA BAA",
+            "$41,880",
+            "$41,880",
+            "$41,880",
+            "$41,880",
+            "$41,880",
+            "$41,880"
+          ],
+          [
+            "Qlik Capacity Ref. (25 GB / 50 GB)",
+            "$9,900 / $33,000",
+            "$9,900 / $33,000",
+            "$9,900 / $33,000",
+            "$9,900 / $33,000",
+            "$9,900 / $33,000",
+            "$9,900 / $33,000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Exact Break-Even Thresholds: When Flat and Base-Plus-User Plans Win",
+      "paragraphs": [
+        "Every finance review eventually asks a single algebraic question: at what exact seat count should we stop buying per-seat licenses and switch to a base-plus-user or unlimited-seat agreement? Table 5 supplies exact crossover formulas verified mathematically so buyers do not rely on guesswork.",
+        "Consider Holistics Entry on annual billing ($800/mo for the first 10 users plus $12.50 for each additional user, which simplifies mathematically to $675 + $12.50n for any headcount n >= 10). Setting $675 + $12.50n equal to a competing per-seat SKU reveals sharp differences. Against ThoughtSpot Base ($25/user), Holistics Entry breaks even at exactly 54 seats ($1,350/mo each). Against Power BI PPU ($24/user), crossover occurs between 58 and 59 seats (at 59 seats, PPU is $1,416/mo versus Holistics at $1,412.50/mo). Against Preset Professional ($20/user), Holistics breaks even at exactly 90 seats ($1,800/mo each). Against Power BI Pro ($14/user), the marginal gap is only $1.50/seat, pushing break-even all the way out to 450 seats ($6,300/mo each).",
+        "Against Lightdash Cloud Pro ($3,000/mo unlimited users), crossovers happen much earlier for higher-priced seats: 60 seats for ThoughtSpot AI ($50/u), 120 seats for ThoughtSpot Base or Steep Business ($25/u), 125 seats for Power BI PPU ($24/u), 150 seats for Preset Professional or Slingshot AI ($20/u), 186 seats for Holistics Entry ($800 + $12.50 x 176 = $3,000/mo), 200 seats for Steep Pro ($15/u), 215 seats for Power BI Pro ($14/u x 215 = $3,010/mo), and 250 seats for Slingshot Standard ($12/u). Meanwhile, Metabase Starter ($90/mo), Pro ($517.50/mo), and Enterprise ($20,000/yr, or $1,666.67/mo) represent fixed base-tier equivalents worth comparing only after confirming live user caps."
+      ],
+      "bullets": [
+        "Holistics Entry vs. per-seat plans: 54 seats vs. ThoughtSpot Base, 59 seats vs. Power BI PPU, 90 seats vs. Preset Pro, and 450 seats vs. Power BI Pro.",
+        "Lightdash Cloud Pro ($3,000/mo) beats every verified annual per-seat SKU once total users reach 250, and beats Power BI Pro starting at seat 215.",
+        "ThoughtSpot Startup Bundle ($12,999/yr) breaks even against $25/user billing at 44 seats ($13,200/yr vs. $12,999/yr) and against $50/user AI billing at 22 seats ($13,200/yr vs. $12,999/yr).",
+        "Qlik capacity tier benchmarks ($825/mo 25 GB; $2,750/mo 50 GB) equal 59 and 197 Power BI Pro seats respectively by monthly price alone—ignoring dataset size constraints."
+      ],
+      "table": {
+        "headers": [
+          "Comparison Pair (Annual Billing)",
+          "Exact Formula / Equation",
+          "Exact Mathematical Crossover",
+          "First Seat Count Where Flat/Base Plan Is Cheaper",
+          "Monthly Spend at Crossover (USD)"
+        ],
+        "rows": [
+          [
+            "ThoughtSpot AI ($50) vs. Lightdash ($3,000)",
+            "50n = 3,000",
+            "60.00 seats",
+            "61 seats (ties at 60)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "ThoughtSpot Base ($25) vs. Lightdash ($3,000)",
+            "25n = 3,000",
+            "120.00 seats",
+            "121 seats (ties at 120)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "Power BI PPU ($24) vs. Lightdash ($3,000)",
+            "24n = 3,000",
+            "125.00 seats",
+            "126 seats (ties at 125)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "Preset Pro ($20) vs. Lightdash ($3,000)",
+            "20n = 3,000",
+            "150.00 seats",
+            "151 seats (ties at 150)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "Holistics Entry vs. Lightdash ($3,000)",
+            "675 + 12.50n = 3,000",
+            "186.00 seats",
+            "187 seats (ties at 186)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "Steep Pro ($15) vs. Lightdash ($3,000)",
+            "15n = 3,000",
+            "200.00 seats",
+            "201 seats (ties at 200)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "Power BI Pro ($14) vs. Lightdash ($3,000)",
+            "14n = 3,000",
+            "214.29 seats",
+            "215 seats ($3,010 vs. $3,000)",
+            "$3,010.00 vs. $3,000.00"
+          ],
+          [
+            "Slingshot Standard ($12) vs. Lightdash ($3,000)",
+            "12n = 3,000",
+            "250.00 seats",
+            "251 seats (ties at 250)",
+            "$3,000.00 vs. $3,000.00"
+          ],
+          [
+            "ThoughtSpot Base ($25) vs. Holistics Entry",
+            "25n = 675 + 12.50n",
+            "54.00 seats",
+            "55 seats (ties at 54)",
+            "$1,350.00 vs. $1,350.00"
+          ],
+          [
+            "Power BI PPU ($24) vs. Holistics Entry",
+            "24n = 675 + 12.50n",
+            "58.70 seats",
+            "59 seats ($1,416 vs. $1,412.50)",
+            "$1,416.00 vs. $1,412.50"
+          ],
+          [
+            "Preset Pro ($20) vs. Holistics Entry",
+            "20n = 675 + 12.50n",
+            "90.00 seats",
+            "91 seats (ties at 90)",
+            "$1,800.00 vs. $1,800.00"
+          ],
+          [
+            "Power BI Pro ($14) vs. Holistics Entry",
+            "14n = 675 + 12.50n",
+            "450.00 seats",
+            "451 seats (ties at 450)",
+            "$6,300.00 vs. $6,300.00"
+          ],
+          [
+            "ThoughtSpot $25/u vs. Startup Bundle ($12,999/yr)",
+            "300n = 12,999",
+            "43.33 seats",
+            "44 seats ($13,200 vs. $12,999/yr)",
+            "$1,100.00 vs. $1,083.25"
+          ],
+          [
+            "ThoughtSpot $50/u vs. Startup Bundle ($12,999/yr)",
+            "600n = 12,999",
+            "21.67 seats",
+            "22 seats ($13,200 vs. $12,999/yr)",
+            "$1,100.00 vs. $1,083.25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Vendor-by-Vendor Procurement Notes and Non-Seat Add-Ons",
+      "paragraphs": [
+        "Unit prices tell only half the story. Buyers frequently face mandatory tier upgrades for single sign-on, audit logs, compliance add-ons, semantic modeling workflows, AI query credits, or customer-facing embedded distribution. Table 6 summarizes every non-seat fee and tier escalation documented in the 2026-12-25 verification snapshot so teams can anticipate second-order charges before finalizing a shortlist.",
+        "Microsoft Power BI Pro ($14/user/mo) and PPU ($24/user/mo) remain the default benchmark inside Microsoft 365 environments, but teams must verify separately whether executive-wide sharing requires moving beyond individual per-user licenses into enterprise capacity plans not published in this snapshot. Preset ($20/$25 per user after a 5-user free tier) bridges open-source Apache Superset ecosystems with managed hosting, while also separating internal BI from external viewing through $500/mo embedded packs of 50 viewers.",
+        "Lightdash and Holistics cater heavily to analytics engineering teams building governed metric layers in code. Lightdash keeps seat counts uncapped at $3,000/mo, then meters optional external embedding (1,000 free loads, $0.05/load, or $790/mo for 100k loads) and HIPAA Business Associate Agreements ($490/mo). Holistics scales base fees across Entry ($800/$960), Standard ($1,000/$1,200), and SCS ($2,000/$2,400), rewarding buyers who ask upfront whether governance features force a jump from Entry to Standard or SCS. ThoughtSpot stands out for pairing per-seat tiers ($25 base, $50 AI agent with credit rates noted as low as $0.10/credit) with a flat $12,999/yr startup bundle, creating a sharp renewal cliff if a graduating startup moves to standard enterprise quotes. Slingshot ($12/$20) and Steep ($15/$25 after 3 free seats) offer approachable entry budgets for collaborative teams, while Metabase ($90/$100 Starter, $517.50/$575 Pro, $20,000/yr Enterprise) shows one of the widest gaps between self-serve SMB tiers and formal enterprise contracts."
+      ],
+      "bullets": [
+        "Always request an itemized list of mandatory enterprise security triggers (SAML SSO, SCIM provisioning, row-level security, audit exports) before benchmarking entry-tier prices.",
+        "Watch for startup-bundle renewal cliffs: a $12,999/yr introductory bundle that shifts to $25–$50/user/mo across 100+ seats can double or triple overnight at Year 2 renewal.",
+        "Treat AI credit pools carefully: test representative executive prompts during a proof-of-concept to quantify monthly credit burn before committing above base tiers.",
+        "Compare Qlik capacity sizing (25 GB vs. 50 GB) against actual in-memory extract size after compression, because crossing 25 GB jumps base capacity spend from $825/mo to $2,750/mo (+$1,925/mo, or +$23,100/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Entry-to-Enterprise Escalation Path (Verified)",
+          "Non-Seat Add-Ons / Metered Items",
+          "Primary Hidden-Cost Check for Procurement"
+        ],
+        "rows": [
+          [
+            "Metabase",
+            "Starter $90/$100 -> Pro $517.50/$575 -> Enterprise from $20,000/yr",
+            "No separate overage unit printed in snapshot",
+            "Confirm whether Starter/Pro include seat limits or trigger per-seat charges beyond included blocks."
+          ],
+          [
+            "Preset",
+            "Free (<=5 users) -> Pro $20/$25/user/mo",
+            "Embedded viewer packs from $500/mo per 50 viewers",
+            "Clarify whether upgrading past 5 users bills seats 1–5 as well, and verify workspace/data-limit caps."
+          ],
+          [
+            "Lightdash",
+            "Cloud Pro from $3,000/mo (unlimited users)",
+            "Embed: 1,000 free then $0.05/load or $790/mo (100k); HIPAA BAA $490/mo",
+            "Confirm dbt/warehouse query concurrency costs and exact definition of one billable embed load."
+          ],
+          [
+            "Holistics",
+            "Entry $800/$960 -> Standard $1,000/$1,200 -> SCS $2,000/$2,400",
+            "Entry extra users: $12.50/mo annual ($15/mo monthly) beyond 10",
+            "Verify extra-user rates on Standard and SCS tiers and confirm which tier unlocks required Git/SSO features."
+          ],
+          [
+            "Microsoft Power BI",
+            "Pro $14/user/mo -> PPU $24/user/mo (annual billing)",
+            "Capacity SKUs excluded from snapshot",
+            "Audit viewer counts carefully to confirm whether sharing requires paid licenses for every consumer."
+          ],
+          [
+            "Qlik Sense",
+            "$300/mo (10 users) -> Capacity $825/mo (25 GB) -> $2,750/mo (50 GB)",
+            "Additional users beyond 10 priced separately",
+            "Measure compressed app memory headroom before choosing between 25 GB and 50 GB capacity brackets."
+          ],
+          [
+            "ThoughtSpot",
+            "$25/user/mo -> $50/user/mo AI agent (Startup bundle $12,999/yr flat)",
+            "AI credits noted as low as $0.10/credit",
+            "Document startup bundle eligibility rules, expiration date, and renewal conversion cap."
+          ],
+          [
+            "Slingshot",
+            "Free starter -> $12/user/mo -> $20/user/mo AI data insights",
+            "No separate metered fee printed in snapshot",
+            "Confirm data connector counts, storage limits, and SSO availability on the $12 vs. $20 tiers."
+          ],
+          [
+            "Steep",
+            "Free (<=3 seats) -> Pro $15/seat/mo -> Business $25/seat/mo",
+            "No separate metered fee printed in snapshot",
+            "Confirm whether semantic-metric limits, SSO, or role permissions require Business tier for all seats."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Quote-Only Enterprise BI Platforms (33 Catalog Entries Without Public USD Rate Cards)",
+      "paragraphs": [
+        "Most mid-market and enterprise RFPs include at least two platforms from the 33 quote-only BI dashboards listed in Table 7. None of these 33 entries display a verifiable public USD rate card in the 2026-12-25 PivotSkimmer snapshot, so this guide deliberately avoids assigning estimated dollar figures or second-hand rumors to them.",
+        "When requesting formal proposals from quote-only vendors, ask every finalist to price the exact same six creator-to-viewer counts modeled in Section 3 (4, 30, 60, 115, 280, and 550 total seats) plus a 20 percent Year 2 growth buffer. Require vendors to separate platform base fees, creator/developer seats, viewer seats, capacity or row-count surcharges, SSO/governance packs, and mandatory onboarding services. Comparing normalized Year 1 and Year 3 totals against the verified anchors in Tables 3 and 4 gives procurement strong negotiation posture—even against incumbents that resist publishing list prices.",
+        "Several entries in Table 7 (such as Looker Studio, DataEase, FineBI, and Helical Insight) offer free tiers, community editions, or bundled ecosystem access in certain contexts, yet require custom quotes or region-specific licensing for enterprise cloud deployments, SLA commitments, or commercial redistribution. Always confirm exact legal entitlement in the master services agreement."
+      ],
+      "bullets": [
+        "Cloud-native and semantic BI finalists: Google Cloud Looker, Sigma Computing, Omni, Mode Analytics, Hashboard, Vee, Incorta, and Tellius.",
+        "Hyperscaler and ERP-bundled analytics: Amazon QuickSight, SAP Analytics Cloud, Oracle Analytics Cloud, Infor Birst, and SAS Visual Analytics.",
+        "Mid-market and multi-purpose BI suites: Domo, Sisense, GoodData, Zoho Analytics, Yellowfin BI, Dundas BI, Spotfire, Pyramid Analytics, Board Intelligent Planning, Phocas Software, TARGIT Decision Suite, Jedox, Grow.com, Slemma, Jaspersoft, FineBI, DataEase, Helical Insight, KNOWAGE, and Looker Studio.",
+        "RFP rule: Reject opaque bundled quotes that hide viewer seat unit prices inside a single annual lump sum."
+      ],
+      "table": {
+        "headers": [
+          "Platform Segment",
+          "Vendor Names (All Verified as Custom Quote Required)",
+          "Official Reference URLs (Sample)",
+          "Public 2026 USD Rate"
+        ],
+        "rows": [
+          [
+            "Cloud Hyperscaler & Suite BI",
+            "Google Cloud Looker, Looker Studio, Amazon QuickSight, SAP Analytics Cloud, Oracle Analytics Cloud, Infor Birst",
+            "https://cloud.google.com/looker | https://aws.amazon.com/quicksight/",
+            "Custom quote required"
+          ],
+          [
+            "Modern Warehouse & Notebook BI",
+            "Sigma Computing, Omni, Mode Analytics, Hashboard, Vee, Tellius, Incorta",
+            "https://www.sigmacomputing.com | https://omni.co",
+            "Custom quote required"
+          ],
+          [
+            "Enterprise Legacy & Governed BI",
+            "Domo, Sisense, GoodData, Yellowfin BI, Dundas BI, Spotfire, SAS Visual Analytics, Pyramid Analytics, Jaspersoft",
+            "https://www.domo.com | https://www.sisense.com",
+            "Custom quote required"
+          ],
+          [
+            "Planning, FP&A & Vertical BI",
+            "Board Intelligent Planning, Phocas Software, TARGIT Decision Suite, Jedox, Zoho Analytics, Grow.com, Slemma",
+            "https://www.board.com | https://www.zoho.com/analytics/",
+            "Custom quote required"
+          ],
+          [
+            "Regional & Open-Core Enterprise",
+            "FineBI, DataEase, Helical Insight, KNOWAGE",
+            "https://www.fanruan.com/en/finebi | https://dataease.io",
+            "Custom quote required"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Open-Source Self-Hosted BI Alternatives and Engineering Costs",
+      "paragraphs": [
+        "Four verified open-source repositories in the bi-dashboards catalog offer zero license fees—at the cost of owning cloud hosting, database upgrades, backup testing, TLS certificates, SSO integration, and patch management. Table 8 lists exact licenses, star counts, and most recent push dates checked on 2026-12-25.",
+        "License selection is a board-level legal check, not merely an engineering preference. Apache Superset (Apache-2.0, 76,116 stars), Redash (BSD-2-Clause, 28,931 stars), and Shaper (MPL-2.0, 1,289 stars) carry permissive or file-level copyleft licenses that generally accommodate internal enterprise deployment cleanly. Grafana OSS (AGPL-3.0, 78,571 stars) carries strong network-copyleft obligations if modified and delivered to external users over a network, so companies embedding or altering Grafana for paying customers should secure legal counsel or compare commercial terms before shipping.",
+        "Total cost of ownership for self-hosted BI rarely equals zero. A team running Apache Superset or Redash in production typically budgets cloud compute and metadata database hosting plus ongoing maintenance hours for quarterly upgrades, connector breakages, and security patching. Compare that recurring internal labor cost against a $90/mo Metabase Starter plan, a $600/mo Preset Professional 30-seat workspace, or a $3,000/mo Lightdash Cloud Pro deployment before declaring open source cheaper."
+      ],
+      "bullets": [
+        "Apache Superset is actively maintained (pushed 2026-12-25) and shares its core ecosystem with managed Preset, providing a clean future migration option if internal ops capacity shrinks.",
+        "Grafana OSS leads the BI category in GitHub stars (78,571) and excels at real-time operational monitoring, though AGPL-3.0 warrants legal review before SaaS modification.",
+        "Redash (28,931 stars, BSD-2-Clause) suits SQL-first analysts wanting lightweight scheduled query dashboards without complex semantic modeling.",
+        "Shaper (1,289 stars, MPL-2.0) offers a newer minimalist SQL-driven dashboard option worth evaluating only if the team accepts a smaller ecosystem."
+      ],
+      "table": {
+        "headers": [
+          "Project Name",
+          "Repository",
+          "License",
+          "GitHub Stars",
+          "Last Pushed Date",
+          "GitHub URL"
+        ],
+        "rows": [
+          [
+            "Grafana OSS",
+            "grafana/grafana",
+            "AGPL-3.0",
+            "78,571",
+            "2026-12-25",
+            "https://github.com/grafana/grafana"
+          ],
+          [
+            "Apache Superset",
+            "apache/superset",
+            "Apache-2.0",
+            "76,116",
+            "2026-12-25",
+            "https://github.com/apache/superset"
+          ],
+          [
+            "Redash",
+            "getredash/redash",
+            "BSD-2-Clause",
+            "28,931",
+            "2026-12-22",
+            "https://github.com/getredash/redash"
+          ],
+          [
+            "Shaper",
+            "taleshape-com/shaper",
+            "MPL-2.0",
+            "1,289",
+            "2026-12-23",
+            "https://github.com/taleshape-com/shaper"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "9. Procurement Checklist, Seat Hygiene, and Contract Controls",
+      "paragraphs": [
+        "Once a shortlist narrows to two or three BI vendors, disciplined contract clauses often save more over 36 months than picking the lowest headline sticker price. Teams negotiating 2026 cloud BI agreements should require written confirmation of every billing unit, cap multi-year renewal increases, and implement quarterly seat hygiene so inactive viewers stop inflating annual renewals.",
+        "Pair license terms with a structured two-week proof-of-concept using production-scale extracts and real executive dashboards. Track four measurable indicators: median dashboard load time against your cloud warehouse, exact warehouse query spend generated during concurrent Monday-morning executive refreshes, percentage of viewer questions resolved without SQL tickets, and administrative hours required to assign row-level permissions. Remember that a platform that trims $10,000 per year in licenses can quickly erase those savings if poorly optimized dashboards add $2,000 per month in warehouse compute charges.",
+        "Finally, verify data residency, encryption, SSO, and export rights before signing. Confirm that your team retains full ownership of SQL queries, semantic YAML definitions, dashboard schemas, and scheduled CSV outputs in a portable format—avoiding punitive switching fees at renewal time."
+      ],
+      "bullets": [
+        "Run quarterly inactive-seat audits: reclaim or downgrade any seat idle for 60 days ahead of the annual true-up notice window.",
+        "Cap annual renewal uplifts in writing (for example, CPI or 5 percent maximum) and avoid multi-year commitments without a price-lock rider.",
+        "Secure written confirmation of viewer-seat conversion pricing, free sandbox/staging environments, and startup-bundle graduation rates before Day 1.",
+        "Validate whether HIPAA BAA, SOC 2 Type II report access, or regional EU/US data residency triggers an extra paid add-on SKU (such as Lightdash's $490/mo HIPAA BAA).",
+        "Confirm warehouse cost impact during peak concurrency testing before finalizing capacity vs. live-query BI architecture.",
+        "Negotiate export portability and a 60-day transition assistance clause prior to contract signature."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do only 9 out of 46 BI dashboard vendors have published USD pricing in this guide?",
+      "a": "In the 2026-12-25 PivotSkimmer catalog audit of 46 BI dashboard products, 9 commercial and freemium vendors displayed verifiable USD pricing directly on public pages, 4 are open-source GitHub repositories, and 33 rely on custom sales quotes. This guide publishes only verified USD prices and never fabricates or estimates missing enterprise list prices."
+    },
+    {
+      "q": "At what total seat count does Lightdash Cloud Pro ($3,000/mo unlimited) become cheaper than per-seat BI tools?",
+      "a": "On verified annual billing rates assuming uniform all-user seats, Lightdash Cloud Pro ($3,000/mo) matches ThoughtSpot AI ($50/u) at 60 seats, ThoughtSpot Base or Steep Business ($25/u) at 120 seats, Power BI PPU ($24/u) at 125 seats, Preset Pro or Slingshot AI ($20/u) at 150 seats, Holistics Entry at 186 seats, Steep Pro ($15/u) at 200 seats, Power BI Pro ($14/u) at 215 seats ($3,010 vs. $3,000), and Slingshot Standard ($12/u) at 250 seats."
+    },
+    {
+      "q": "Does Holistics Entry beat Power BI Pro on price for mid-sized teams?",
+      "a": "No for most SMB and mid-market teams, because Power BI Pro is $14/user/mo while Holistics Entry is $800/mo for the first 10 users plus $12.50/user/mo afterward. That narrow $1.50 marginal gap pushes the break-even point to exactly 450 total seats ($6,300/mo each). Holistics beats higher-priced per-seat tiers much sooner: 54 seats vs. ThoughtSpot Base ($25), 59 seats vs. Power BI PPU ($24), and 90 seats vs. Preset Pro ($20)."
+    },
+    {
+      "q": "Are Preset's first 5 free seats subtracted when upgrading to Professional?",
+      "a": "The verified 2026 snapshot states Free forever up to 5 users and Professional at $20/user/mo billed annually ($25/user/mo monthly). Tables 3 and 4 conservatively charge all seats on Professional once headcount exceeds 5 users. If your actual order form retains a 5-seat free credit on Professional, subtract $100/mo ($1,200/yr) on annual billing or $125/mo ($1,500/yr) on monthly billing."
+    },
+    {
+      "q": "Should Metabase Starter ($90/mo) or Pro ($517.50/mo) be budgeted as unlimited seats?",
+      "a": "No without verifying live contract terms first. While Metabase's verified 2026 pricing snapshot records Starter at $90/$100/mo, Pro at $517.50/$575/mo, and Enterprise starting at $20,000/yr, it does not label those tiers as unlimited users. Procurement should confirm included user blocks and incremental seat pricing directly on Metabase's live pricing page before locking budgets for 30 to 550 seats."
+    },
+    {
+      "q": "How should buyers evaluate Qlik Sense's $300/mo base tier against its $825/mo and $2,750/mo capacity tiers?",
+      "a": "Qlik Sense starts at $300/mo billed annually for 10 users, with additional users priced separately by quote. Its capacity tiers ($825/mo for 25 GB and $2,750/mo for 50 GB) price storage/memory footprint rather than headcount. By price alone, $825/mo equals 59 Power BI Pro seats and $2,750/mo equals 197 Power BI Pro seats, making capacity attractive when many readers share compact, well-modeled applications."
+    },
+    {
+      "q": "When is ThoughtSpot's $12,999/yr Startup Bundle cheaper than standard per-seat billing?",
+      "a": "Divided by 12 months, $12,999/yr equals $1,083.25/mo. Compared with ThoughtSpot's $25/user/mo base annual rate ($300/yr), the bundle pays off starting at 44 seats ($13,200/yr vs. $12,999/yr). Compared with the $50/user/mo AI agent tier ($600/yr), it pays off starting at 22 seats ($13,200/yr vs. $12,999/yr). Always verify startup eligibility rules and Year 2 renewal conversion pricing before signing."
+    },
+    {
+      "q": "Why are sales quotes required for Looker, Sigma Computing, Omni, and Amazon QuickSight?",
+      "a": "Those vendors do not display a standardized, publicly verifiable USD rate card for the full BI product inside the 2026-12-25 snapshot. Enterprise platforms routinely vary pricing by deployment region, contract length, creator-versus-viewer role splits, cloud commit discounts, and add-on security modules. Issue a standardized RFP using the 6 seat-mix scenarios in this guide to obtain apples-to-apples proposals."
+    },
+    {
+      "q": "Is self-hosted Apache Superset or Grafana OSS always cheaper than paid cloud BI?",
+      "a": "License cost is zero, but total cost of ownership includes cloud server hosting, metadata database storage, backups, TLS and SSO setup, upgrade testing, and on-call engineering hours. Small teams under 30 seats often spend less overall on Metabase Starter, Preset Professional, or Power BI Pro than on dedicated internal DevOps maintenance. Teams adopting Grafana OSS (AGPL-3.0) should also review license obligations carefully before modifying or hosting it for external customers."
+    },
+    {
+      "q": "Does this pricing guide satisfy SOC 2, HIPAA, GDPR, or financial audit compliance checks?",
+      "a": "No. This document is an informational price comparison and budgeting guide based on publicly visible vendor rate cards checked on 2026-12-25. It does not certify compliance with SOC 2, HIPAA, GDPR, or statutory reporting standards, nor does it replace vendor Business Associate Agreements (such as Lightdash's $490/mo HIPAA BAA option), legal counsel, or independent audit verification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Metabase Pricing (Verified 2026-12-25)",
+      "url": "https://www.metabase.com/pricing/"
+    },
+    {
+      "label": "Preset Pricing (Verified 2026-12-25)",
+      "url": "https://preset.io/pricing/"
+    },
+    {
+      "label": "Lightdash Pricing (Verified 2026-12-25)",
+      "url": "https://www.lightdash.com/pricing"
+    },
+    {
+      "label": "Holistics Pricing (Verified 2026-12-25)",
+      "url": "https://www.holistics.io/pricing"
+    },
+    {
+      "label": "Microsoft Power BI Pricing (Verified 2026-12-25)",
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing"
+    },
+    {
+      "label": "Qlik Sense Pricing (Verified 2026-12-25)",
+      "url": "https://www.qlik.com/us/pricing"
+    },
+    {
+      "label": "ThoughtSpot Pricing (Verified 2026-12-25)",
+      "url": "https://www.thoughtspot.com/pricing"
+    },
+    {
+      "label": "Slingshot Pricing (Verified 2026-12-25)",
+      "url": "https://www.slingshotapp.io/pricing"
+    },
+    {
+      "label": "Steep Pricing (Verified 2026-12-25)",
+      "url": "https://steep.app/pricing"
+    },
+    {
+      "label": "Apache Superset GitHub Repository",
+      "url": "https://github.com/apache/superset"
+    },
+    {
+      "label": "Grafana OSS GitHub Repository",
+      "url": "https://github.com/grafana/grafana"
+    },
+    {
+      "label": "Redash GitHub Repository",
+      "url": "https://github.com/getredash/redash"
+    },
+    {
+      "label": "Shaper GitHub Repository",
+      "url": "https://github.com/taleshape-com/shaper"
+    },
+    {
+      "label": "Google Cloud Looker (Quote-Only Reference)",
+      "url": "https://cloud.google.com/looker"
+    },
+    {
+      "label": "Sigma Computing (Quote-Only Reference)",
+      "url": "https://www.sigmacomputing.com"
+    },
+    {
+      "label": "Amazon QuickSight (Quote-Only Reference)",
+      "url": "https://aws.amazon.com/quicksight/"
+    }
+  ]
+}

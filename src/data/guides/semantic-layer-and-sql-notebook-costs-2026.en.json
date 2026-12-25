@@ -1,0 +1,579 @@
+{
+  "slug": "semantic-layer-and-sql-notebook-costs-2026",
+  "title": "2026 Semantic Layer & SQL Notebook Pricing Comparison",
+  "subtitle": "Editor seat rates, cluster compute billing, credit overages, free tiers, and complete quote-only coverage across 68 verified catalog products.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational comparison only. All pricing figures, free-tier caps, compute rates, and catalog listings reflect public vendor rate cards and repository checks recorded on 2026-12-25. Compute runtime scenarios and team-size budgets are illustrative planning models, not binding vendor quotes. This guide does not constitute financial audit certification, SOC 2, HIPAA, or GDPR compliance attestation, legal advice, or statutory reporting advice. Always confirm final order forms, volume discounts, overage policies, and security add-ons directly with each vendor before signing.",
+  "sections": [
+    {
+      "heading": "1. Executive Pricing Overview and Catalog Scope",
+      "paragraphs": [
+        "Modern analytics buyers rarely spend their budget on a single dashboard tool anymore. Instead, most mid-market and enterprise teams combine a semantic layer or analytical query engine with a collaborative SQL notebook or data application workspace. Understanding how those two layers price seats, compute, and distribution separately is essential before approving annual renewals.",
+        "This 2026 procurement comparison covers all 68 products tracked in the PivotSkimmer directory across two adjacent categories: 33 semantic-layer and query-engine products, and 35 SQL notebook, analytical spreadsheet, and data app tools. Every dollar figure in this report comes strictly from live or screenshot-verified public vendor pricing pages checked on 2026-12-25.",
+        "A striking structural fact stands out immediately: only 9 of the 68 catalog products (13.2%) publish transparent, self-serve dollar rate cards online. Another 9 products (13.2%) are open-source repositories with zero software license fees, while the remaining 50 products (73.5%) operate on quote-only, consumption-variable, or community-only models with no verified flat commercial seat price in our rate card check.",
+        "Two budgeting rules help procurement teams avoid mid-year surprises in this segment. First, never compare a seat-only notebook price directly against a platform that bundles compute or unlimited readers without normalizing for active editor count and monthly query hours. Second, keep semantic-layer runtime billing separate from underlying cloud warehouse spend, because caching layers can either reduce warehouse compute or add a second 24x7 meter alongside it."
+      ],
+      "bullets": [
+        "Semantic-layer catalog (33 total): 2 freemium with public prices (Cube, QueryStreams), 1 commercial with public prices (Rill Data), 2 open-source repositories (Rill OSS, DuckDB), and 28 quote-only or unpriced entries.",
+        "SQL-notebook catalog (35 total): 5 freemium with public prices (Hex, Deepnote, Count, PopSQL, Rows), 1 commercial flat-tier product (Evidence), 7 open-source repositories (Deepnote OSS, Evidence OSS, Streamlit, Gradio, marimo, PyGWalker, SQLPage), and 22 quote-only or unpriced entries.",
+        "Zero invented prices: all 50 quote-only products are cataloged in Sections 7 and 8 strictly as quote-only or unpriced items requiring direct vendor scoping."
+      ],
+      "table": {
+        "headers": [
+          "Catalog Category",
+          "Commercial (Public Rate)",
+          "Freemium (Public Rate)",
+          "Open-Source ($0 License)",
+          "Quote-Only / Unpriced",
+          "Total Items"
+        ],
+        "rows": [
+          [
+            "Semantic Layer & Query Engines",
+            "1 (Rill Data)",
+            "2 (Cube, QueryStreams)",
+            "2 (Rill OSS, DuckDB)",
+            "28",
+            "33"
+          ],
+          [
+            "SQL Notebooks & Data Apps",
+            "1 (Evidence)",
+            "5 (Hex, Deepnote, Count, PopSQL, Rows)",
+            "7 (Deepnote OSS, Evidence OSS, Streamlit, Gradio, marimo, PyGWalker, SQLPage)",
+            "22",
+            "35"
+          ],
+          [
+            "Combined Scope Total",
+            "2 (2.9%)",
+            "7 (10.3%)",
+            "9 (13.2%)",
+            "50 (73.5%)",
+            "68 (100%)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Verified Semantic Layer Rate Cards: Cube, Rill Data, and QueryStreams",
+      "paragraphs": [
+        "Among the 33 semantic-layer and query-engine entries, exactly three vendors publish usable starting USD rate cards: Cube, Rill Data, and QueryStreams. Even within those three, billing mechanics differ sharply. Buyers should not assume that a lower headline seat price produces a lower annual invoice.",
+        "Cube uses a dual-meter model that pairs per-developer seats with hourly cloud runtime charges. Its Starter plan is $40 per developer per month, and its Premium plan is $80 per developer per month. On top of seat charges, Cube bills cluster deployments at $0.60 to $1.20 per hour plus API instances at $0.15 per hour. Because a headless semantic layer serves dashboards and customer portals around the clock, always-on compute often exceeds the developer seat bill for small engineering teams.",
+        "Rill Data takes a seat-tier plus compute-unit approach. Its Starter plan costs $20 per seat per month for up to 20 seats and 3 projects. Teams crossing 20 seats move to Growth at $30 per seat per month, supporting up to 100 seats. Moving from 20 seats on Starter ($400/mo in seats) to 21 seats on Growth ($630/mo in seats) triggers an immediate $230 per month step-up across all existing seats, not just the 21st seat. For external SaaS use cases, Rill also lists an Embedded Analytics bundle at $500 per month covering up to 100 active embedded seats, plus compute billed at $0.15 per unit-hour.",
+        "QueryStreams occupies a much lighter integration tier centered on data-volume caps rather than dedicated cluster hours. Its Free tier costs $0 per month with a 5 MB/month allowance, Personal costs $15 per month for 25 MB/month, Business starts from $50 per month, and Enterprise starts from $250 per month. Because its volume caps are measured in megabytes rather than terabyte warehouse scans, QueryStreams fits small scheduled query feeds into spreadsheets and lightweight reporting apps rather than high-throughput enterprise semantic serving."
+      ],
+      "bullets": [
+        "Free-tier check: Cube lists a freemium entry model, QueryStreams offers a permanent $0 tier capped at 5 MB/mo, and Rill Data offers a separate Apache-2.0 open-source repository (Rill OSS) rather than a free managed cloud seat tier.",
+        "Viewer cost trap: Cube charges per developer seat rather than per viewer, which keeps viewer scaling low as long as compute holds up. Rill counts total workspace seats on Starter and Growth unless you move external audiences onto the $500/mo embedded bundle.",
+        "Contract verification: verify whether Cube's $40/$80 developer rates and Rill's $20/$30 seat rates carry regional hosting surcharges, single sign-on uplifts, or dedicated VPC minimums during procurement review."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Model",
+          "Verified Tiers (USD)",
+          "Metering Unit",
+          "Free Allowance / Cap",
+          "Extra Compute or Add-On Meter"
+        ],
+        "rows": [
+          [
+            "Cube",
+            "Freemium",
+            "Starter $40/dev/mo; Premium $80/dev/mo",
+            "Per developer seat + hourly runtime",
+            "Freemium entry verified",
+            "Cluster $0.60–$1.20/hr; API instances $0.15/hr"
+          ],
+          [
+            "Rill Data",
+            "Commercial",
+            "Starter $20/seat/mo (max 20 seats, 3 projects); Growth $30/seat/mo (max 100 seats)",
+            "Per seat + unit-hour compute",
+            "None on cloud (see Rill OSS)",
+            "Embedded analytics $500/mo (up to 100 active seats); compute $0.15/unit-hr"
+          ],
+          [
+            "QueryStreams",
+            "Freemium",
+            "Free $0; Personal $15/mo; Business from $50/mo; Enterprise from $250/mo",
+            "Flat tier with monthly volume cap",
+            "Free: 5 MB/mo; Personal: 25 MB/mo",
+            "Exact overage rules above Business/Enterprise caps require vendor confirmation"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Compute Metering and 24x7 Runtime Modeling",
+      "paragraphs": [
+        "Hourly infrastructure rates look modest on a pricing page, yet they compound rapidly when multiplied by 730 hours in an average 24x7 month (8,760 hours per year divided by 12). By contrast, a development or staging environment powered down outside business hours consumes roughly 176 hours per month (22 business days times 8 hours). Procurement teams should model both uptime profiles before locking an annual budget.",
+        "For Cube, pairing one lower-rate cluster ($0.60/hr) with one API instance ($0.15/hr) produces a combined run rate of $0.75 per hour. Over 176 business hours, that staging stack costs $132.00 per month ($1,584.00 per year). Running the exact same footprint continuously at 730 hours per month lifts the compute bill to $547.50 per month ($6,570.00 per year). Scaling up to either two small clusters with two API instances or one $1.20/hr cluster with two API instances doubles that runtime spend to $1,095.00 per month ($13,140.00 per year). Adding four API instances behind a $1.20/hr cluster reaches $1,314.00 per month ($15,768.00 per year) before a single developer seat is counted.",
+        "For Rill Data, compute is priced at $0.15 per unit-hour. Running one compute unit continuously for 730 hours costs $109.50 per month ($1,314.00 per year). Two continuous units cost $219.00 per month ($2,628.00 per year), and four continuous units cost $438.00 per month ($5,256.00 per year). Because Rill embeds an in-memory analytical engine built around fast local column storage, actual unit consumption depends heavily on dataset cardinality, refresh cadence, and concurrent dashboard filters.",
+        "The table below compares verified compute-only and combined seat-plus-compute planning scenarios. Remember that every scenario assumes steady-state monthly hours with no auto-pause savings, no burst auto-scaling spikes, and no additional cloud data warehouse query charges."
+      ],
+      "bullets": [
+        "Dev/staging auto-sleep saves up to 75.9% of runtime hours when environments drop from 730 hrs/mo to 176 business hrs/mo.",
+        "For an 8-developer semantic team serving 40 read-only viewers, Cube Starter plus small 24x7 production compute totals $867.50/mo ($10,410.00/yr), while Cube Premium plus peak 24x7 compute totals $1,735.00/mo ($20,820.00/yr).",
+        "Under the same 8-developer plus 40-viewer scenario, Rill Starter for 8 developers alone (no viewer seats) with 1 unit-hr runs $269.50/mo ($3,234.00/yr), whereas putting all 48 people onto Rill Growth seats jumps to $1,549.50/mo ($18,594.00/yr) with 1 unit or $1,659.00/mo ($19,908.00/yr) with 2 units."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative Runtime Scenario",
+          "Hourly Formula",
+          "Monthly Hours",
+          "Compute / Mo",
+          "Seats / Mo",
+          "Total / Mo",
+          "Total / Yr"
+        ],
+        "rows": [
+          [
+            "Cube Dev/Staging (2 Starter devs)",
+            "1x $0.60 + 1x $0.15 = $0.75/hr",
+            "176 hrs",
+            "$132.00",
+            "$80.00",
+            "$212.00",
+            "$2,544.00"
+          ],
+          [
+            "Cube Small Prod (5 Starter devs)",
+            "1x $0.60 + 1x $0.15 = $0.75/hr",
+            "730 hrs",
+            "$547.50",
+            "$200.00",
+            "$747.50",
+            "$8,970.00"
+          ],
+          [
+            "Cube Small Prod (8 Starter devs, 40v)",
+            "1x $0.60 + 1x $0.15 = $0.75/hr",
+            "730 hrs",
+            "$547.50",
+            "$320.00",
+            "$867.50",
+            "$10,410.00"
+          ],
+          [
+            "Cube Peak Prod (8 Premium devs, 40v)",
+            "1x $1.20 + 2x $0.15 = $1.50/hr",
+            "730 hrs",
+            "$1,095.00",
+            "$640.00",
+            "$1,735.00",
+            "$20,820.00"
+          ],
+          [
+            "Cube Large Prod (15 Premium devs)",
+            "1x $1.20 + 4x $0.15 = $1.80/hr",
+            "730 hrs",
+            "$1,314.00",
+            "$1,200.00",
+            "$2,514.00",
+            "$30,168.00"
+          ],
+          [
+            "Rill Starter (8 devs only)",
+            "1 unit x $0.15/unit-hr",
+            "730 hrs",
+            "$109.50",
+            "$160.00",
+            "$269.50",
+            "$3,234.00"
+          ],
+          [
+            "Rill Starter + 100 Embedded (8 devs)",
+            "2 units x $0.15/unit-hr",
+            "730 hrs",
+            "$219.00",
+            "$660.00",
+            "$879.00",
+            "$10,548.00"
+          ],
+          [
+            "Rill Growth (48 total seats, 1 unit)",
+            "1 unit x $0.15/unit-hr",
+            "730 hrs",
+            "$109.50",
+            "$1,440.00",
+            "$1,549.50",
+            "$18,594.00"
+          ],
+          [
+            "Rill Growth (48 total seats, 2 units)",
+            "2 units x $0.15/unit-hr",
+            "730 hrs",
+            "$219.00",
+            "$1,440.00",
+            "$1,659.00",
+            "$19,908.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Verified SQL Notebook and Analytics Spreadsheet Rate Cards",
+      "paragraphs": [
+        "Six of the 35 products in our SQL notebook and analytical spreadsheet category publish verifiable 2026 USD rate cards: Hex, Deepnote, Count, PopSQL, Rows, and Evidence. Together they span three distinct packaging models: editor-priced collaborative notebooks (Hex, Deepnote, Count, PopSQL), per-user analytical spreadsheets (Rows), and flat-tier BI-as-code reporting (Evidence).",
+        "Hex targets Python-and-SQL analytics teams with a free Community tier, Professional at $36 per editor per month, and Team at $75 per editor per month. Optional dedicated compute is billed per minute across sizes ranging from $0.32 per hour to $4.06 per hour. Because compute is optional and bursty, light SQL teams often pay zero extra compute, while machine-learning teams running large kernels can add hundreds of dollars per month per heavy workspace.",
+        "Deepnote offers a permanent free plan supporting up to 3 editors and 5 projects. Its Team tier costs $39 per editor per month billed annually, or $49 per editor per month billed monthly, saving $10 per editor per month (20.4%) on an annual commitment. Crucially, Deepnote bundles AI, CPU, and GPU credits inside the Team rate, making monthly invoice predictability higher for small data-science teams.",
+        "Count focuses on SQL-plus-canvas collaborative problem solving, pairing a $0 starter plan with Pro at $49 per editor per month. PopSQL focuses on lightweight collaborative SQL editing and query sharing, offering a $0 Free tier, Premium at $19 per editor per month, and Business at $36 per editor per month. Rows sits on the spreadsheet side with a $0 Free tier, Plus at $6 per user per month billed annually ($8 monthly), and Pro at a $79 per month base plus $8 per user per month.",
+        "Evidence breaks from seat pricing entirely. Its Team plan runs a flat $2,500 per month ($30,000 per year) with unlimited users and 20,000 included monthly credits, plus $0.01 per extra credit beyond the allowance. That structure reverses the buying math: small teams pay a high floor, whereas wide organizations with hundreds of dashboard consumers or dozens of SQL contributors can hit an attractive per-person effective cost."
+      ],
+      "bullets": [
+        "Annual discount visibility: Deepnote explicitly separates $39/editor annual from $49/editor monthly; Rows separates $6/user annual from $8/user monthly on Plus. Verify whether Hex, Count, PopSQL, and Evidence quote lower custom rates on multi-year agreements.",
+        "Editor vs viewer distinction: Hex, Deepnote, Count, and PopSQL meter editors rather than passive viewers, whereas Rows charges per user seat. Always check viewer sharing permissions, SSO restrictions, and watermark limits on free or entry tiers before assuming viewers stay $0.",
+        "Open-source pairing: both Deepnote and Evidence maintain Apache-2.0 or MIT open-source counterparts (Deepnote OSS and Evidence OSS), giving technical teams a self-hosted option when SaaS licensing exceeds internal engineering cost."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Primary Workflow",
+          "Free Tier Scope",
+          "Paid Tiers (USD)",
+          "Billing Unit",
+          "Included / Extra Usage Meter"
+        ],
+        "rows": [
+          [
+            "Hex",
+            "SQL + Python notebooks & data apps",
+            "Community ($0)",
+            "Pro $36/editor/mo; Team $75/editor/mo",
+            "Per editor",
+            "Optional compute billed per minute ($0.32–$4.06/hr by size)"
+          ],
+          [
+            "Deepnote",
+            "Collaborative SQL + Python notebooks",
+            "Free forever (up to 3 editors, 5 projects)",
+            "Team $39/editor/mo annual; $49/editor/mo monthly",
+            "Per editor",
+            "Includes AI/CPU/GPU credits on Team tier"
+          ],
+          [
+            "Count",
+            "SQL canvas & collaborative analysis",
+            "Free ($0 starter plan)",
+            "Pro $49/editor/mo",
+            "Per editor",
+            "Public rate card lists no separate hourly compute surcharge"
+          ],
+          [
+            "PopSQL",
+            "Shared SQL editor & query library",
+            "Free ($0)",
+            "Premium $19/editor/mo; Business $36/editor/mo",
+            "Per editor",
+            "No separate compute meter; queries run directly on your database"
+          ],
+          [
+            "Rows",
+            "API-connected analytics spreadsheet",
+            "Free ($0)",
+            "Plus $6/u/mo annual ($8 monthly); Pro $79/mo + $8/u/mo",
+            "Per user (+ base on Pro)",
+            "Check vendor task/API refresh allowances for heavy automations"
+          ],
+          [
+            "Evidence",
+            "Markdown + SQL BI-as-code reporting",
+            "None on cloud (see Evidence OSS)",
+            "Team $2,500/mo flat ($30,000/yr)",
+            "Flat tier (unlimited users)",
+            "Includes 20,000 credits/mo; extra credits $0.01/credit"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Team-Size Scaling and Evidence Flat-Tier Break-Even Analysis",
+      "paragraphs": [
+        "Comparing per-editor tools against a flat-fee unlimited-user platform requires looking at total team growth over a 12-to-36-month horizon, not just day-one headcount. The matrix below models monthly license spend (excluding optional compute and credit overages) across team sizes from 3 editors up to 75 editors, plus two realistic procurement profiles where readers outnumber writers or trail closely behind them.",
+        "For lean teams of 3 to 15 editors, PopSQL Premium ($57 to $285/mo) and Rows Plus annual ($18 to $90/mo for 3 to 15 users) remain the lowest-cost options. Full Python-capable notebooks cluster in the mid-band: at 15 editors, Hex Pro ($540/mo) and PopSQL Business ($540/mo) tie, Deepnote Team annual follows closely at $585/mo, Count Pro and Deepnote Team monthly tie at $735/mo, and Hex Team reaches $1,125/mo. At 30 editors, Hex Team jumps to $2,250/mo ($27,000/yr) — just $250/mo shy of Evidence Team ($2,500/mo flat).",
+        "Exact mathematical break-even against Evidence Team's $2,500/mo base rate highlights how steep tier selection changes procurement strategy. Hex Team ($75/editor) crosses $2,500/mo at 33.33 editors, meaning 34 paid editors make Evidence cheaper on base license alone. Deepnote Team monthly and Count Pro ($49/editor) cross at 51.02 editors (52 paid editors). Deepnote Team annual ($39/editor) crosses at 64.10 editors (65 editors). Hex Pro and PopSQL Business ($36/editor) cross at 69.44 editors (70 editors). PopSQL Premium ($19/editor) does not cross until 131.58 editors (132 editors). Rows Plus annual ($6/user) crosses at 416.67 users (417 users), and Rows Pro ($79 + $8/user) crosses at 302.62 users (303 users).",
+        "Two standard PivotSkimmer team benchmarks illustrate viewer-to-editor sensitivity. In a data-science-heavy team of 15 editors and 5 viewers, editor-priced tools charge for 15 seats while Rows charges for all 20 users ($120/mo on Plus annual, $239/mo on Pro). In a larger ML and analytics group of 30 editors and 20 viewers, Rows Plus annual covers all 50 users for $300/mo and Rows Pro for $479/mo, while Hex Team covers 30 editors for $2,250/mo and Evidence covers all 50 users plus future hires for $2,500/mo as long as usage stays within 20,000 monthly credits."
+      ],
+      "bullets": [
+        "Break-even vs Evidence Team ($2,500/mo): Hex Team = 34 editors; Count Pro / Deepnote monthly = 52 editors; Deepnote annual = 65 editors; Hex Pro / PopSQL Business = 70 editors.",
+        "Warning on mixed comparisons: never pick Rows solely because it is cheapest per seat if your team requires Python execution, version-controlled Markdown reports, or Git-reviewed SQL apps.",
+        "Budget cushion rule: teams approaching 30 Hex Team editors or 50 Count/Deepnote monthly editors should price Evidence and open-source self-hosting in parallel during renewal season."
+      ],
+      "table": {
+        "headers": [
+          "Paid Editors / Users",
+          "Hex Pro ($36)",
+          "Hex Team ($75)",
+          "Deepnote Ann ($39)",
+          "Deepnote Mon / Count ($49)",
+          "PopSQL Prem ($19)",
+          "PopSQL Biz ($36)",
+          "Rows Plus Ann ($6)",
+          "Rows Pro ($79+$8)",
+          "Evidence Team (Flat)"
+        ],
+        "rows": [
+          ["3", "$108", "$225", "$117", "$147", "$57", "$108", "$18", "$103", "$2,500"],
+          ["5", "$180", "$375", "$195", "$245", "$95", "$180", "$30", "$119", "$2,500"],
+          ["10", "$360", "$750", "$390", "$490", "$190", "$360", "$60", "$159", "$2,500"],
+          ["15", "$540", "$1,125", "$585", "$735", "$285", "$540", "$90", "$199", "$2,500"],
+          ["25", "$900", "$1,875", "$975", "$1,225", "$475", "$900", "$150", "$279", "$2,500"],
+          ["30", "$1,080", "$2,250", "$1,170", "$1,470", "$570", "$1,080", "$180", "$319", "$2,500"],
+          ["50", "$1,800", "$3,750", "$1,950", "$2,450", "$950", "$1,800", "$300", "$479", "$2,500"],
+          ["75", "$2,700", "$5,625", "$2,925", "$3,675", "$1,425", "$2,700", "$450", "$679", "$2,500"],
+          ["BE vs Evidence", "70", "34", "65", "52", "132", "70", "417", "303", "—"]
+        ]
+      }
+    },
+    {
+      "heading": "6. Optional Compute and Credit Overage Stress Testing",
+      "paragraphs": [
+        "Base seat fees rarely tell the complete cost story for heavy analytics teams. Two verified overage meters deserve explicit budget contingencies before purchase approval: Hex's per-minute optional compute ($0.32 to $4.06 per hour by machine size) and Evidence's extra credit fee ($0.01 per credit above the 20,000 monthly allowance).",
+        "On Hex, running a single low-tier compute instance ($0.32/hr) for 20 hours per month adds only $6.40, and even 176 business hours adds just $56.32. However, spinning up the largest verified machine tier ($4.06/hr) changes the bill sharply: 20 hours adds $81.20, 60 hours adds $243.60, 120 hours adds $487.20, and 176 business hours adds $714.56 per single running instance. If five analysts simultaneously leave high-tier kernels running for 60 hours a month, optional compute alone adds $1,218.00 per month on top of editor seats.",
+        "On Evidence, the $2,500 monthly base covers 20,000 credits. Crossing to 30,000 credits adds 10,000 extra credits ($100.00/mo), lifting the total to $2,600.00/mo ($31,200.00/yr). Reaching 50,000 credits adds $300.00/mo ($2,800.00/mo, or $33,600.00/yr). High-frequency scheduled builds or heavy traffic reaching 100,000 credits adds $800.00/mo ($3,300.00/mo, or $39,600.00/yr). At 200,000 monthly credits, overages total $1,800.00/mo — pushing the annual bill to $51,600.00/yr, more than 72% above the $30,000.00 base commitment.",
+        "Procurement teams should request three operational safeguards in vendor contracts or admin settings: idle auto-shutdown defaults on notebook kernels, monthly spending alerts before credit pools reach 80%, and written confirmation of whether unused credits roll over or expire at month-end."
+      ],
+      "bullets": [
+        "Set realistic overage reserves: allocate 10% to 25% of annual seat spend for burst compute on Hex, and model at least 2x your pilot credit burn rate on Evidence before approving annual limits.",
+        "Check warehouse double-billing: running heavy Python transformations or uncached SQL inside notebooks bills both the notebook runtime and your underlying Snowflake, BigQuery, Databricks, or Redshift warehouse.",
+        "Use QueryStreams only within volume caps: QueryStreams Free ($0, 5 MB/mo) and Personal ($15, 25 MB/mo) suit small extracts; verify Business (from $50/mo) and Enterprise (from $250/mo) payload ceilings in writing."
+      ],
+      "table": {
+        "headers": [
+          "Meter / Usage Tier",
+          "Monthly Usage Level",
+          "Base Fee / Mo",
+          "Incremental Compute / Overage",
+          "Total / Mo",
+          "Annualized Run Rate"
+        ],
+        "rows": [
+          ["Hex Compute (Low $0.32/hr)", "20 hrs/mo (1 instance)", "Seats excl.", "$6.40", "$6.40", "$76.80"],
+          ["Hex Compute (Low $0.32/hr)", "60 hrs/mo (1 instance)", "Seats excl.", "$19.20", "$19.20", "$230.40"],
+          ["Hex Compute (Low $0.32/hr)", "176 hrs/mo (1 instance)", "Seats excl.", "$56.32", "$56.32", "$675.84"],
+          ["Hex Compute (High $4.06/hr)", "20 hrs/mo (1 instance)", "Seats excl.", "$81.20", "$81.20", "$974.40"],
+          ["Hex Compute (High $4.06/hr)", "60 hrs/mo (1 instance)", "Seats excl.", "$243.60", "$243.60", "$2,923.20"],
+          ["Hex Compute (High $4.06/hr)", "120 hrs/mo (1 instance)", "Seats excl.", "$487.20", "$487.20", "$5,846.40"],
+          ["Hex Compute (High $4.06/hr)", "176 hrs/mo (1 instance)", "Seats excl.", "$714.56", "$714.56", "$8,574.72"],
+          ["Evidence Team Credits", "20,000 credits/mo (included)", "$2,500.00", "$0.00", "$2,500.00", "$30,000.00"],
+          ["Evidence Team Credits", "30,000 credits/mo (+10k)", "$2,500.00", "$100.00", "$2,600.00", "$31,200.00"],
+          ["Evidence Team Credits", "50,000 credits/mo (+30k)", "$2,500.00", "$300.00", "$2,800.00", "$33,600.00"],
+          ["Evidence Team Credits", "100,000 credits/mo (+80k)", "$2,500.00", "$800.00", "$3,300.00", "$39,600.00"],
+          ["Evidence Team Credits", "200,000 credits/mo (+180k)", "$2,500.00", "$1,800.00", "$4,300.00", "$51,600.00"]
+        ]
+      }
+    },
+    {
+      "heading": "7. Quote-Only Semantic Layers and Analytical Query Engines (28 Catalog Items)",
+      "paragraphs": [
+        "Most enterprise semantic layers, lakehouse SQL engines, real-time OLAP stores, and AI text-to-SQL layers do not publish simple flat per-seat rates. Instead, vendors price by cluster capacity, compute credits, data scanned, virtual warehouse seconds, node RAM/CPU sizing, or custom enterprise contracts. Out of 33 semantic-layer entries in our directory, 28 fall into this quote-only or unpriced bucket.",
+        "Rather than inventing speculative price estimates, this section lists all 28 items verbatim with their functional grouping and official website URLs so your procurement team can issue structured RFPs. Notice the important architectural split inside this group: pure semantic/metric layers (dbt MetricFlow, AtScale, Honeydew, Boring Semantic Layer, Malloy, SDF Labs) sit above your warehouse; federated and analytical engines (Denodo Platform, Starburst, Dremio, Trino, Presto, Databricks SQL, Microsoft Fabric, MotherDuck) execute queries across storage; real-time OLAP and time-series engines (ClickHouse Cloud, Firebolt, StarRocks, Apache Druid, Apache Pinot, Apache Kylin, Timescale, QuestDB, MonetDB, Citus Data) optimize low-latency aggregation; and AI-assisted semantic tools (Wren AI, Vanna AI, Zenlytic, Dot) add natural-language querying.",
+        "When requesting quotes across these 28 products, ask every vendor to quote the exact same workload envelope: peak concurrent queries per second, terabytes stored and scanned monthly, hot-cache retention window, expected BI/API consumer count, SSO/SCIM and private-link requirements, and whether multi-region failover multiplies node pricing by 2x or 3x."
+      ],
+      "bullets": [
+        "Zero invented prices: every entry below is marked Quote-only / Unpriced in our 2026-12-25 rate card check.",
+        "Hidden ecosystem tie-in: tools like dbt MetricFlow, Databricks SQL, and Microsoft Fabric may require underlying platform credits, capacity units (CU), or dbt Cloud seats sold on separate contracts.",
+        "Open-core vs Apache foundation: several engines (Trino, Presto, Apache Druid, Apache Pinot, Apache Kylin, StarRocks, Malloy, Boring Semantic Layer) offer free community software alongside commercial cloud distributions sold by quote."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Sub-Group",
+          "2026 Verified Pricing Status",
+          "Key RFP Scoping Dimension",
+          "Official Reference"
+        ],
+        "rows": [
+          ["dbt MetricFlow", "Semantic / Metrics Layer", "Quote-only / Unpriced", "Underlying dbt plan tier, model count, API call quota", "getdbt.com/product/semantic-layer"],
+          ["AtScale", "Semantic / Metrics Layer", "Quote-only / Unpriced", "Enterprise contract, concurrent BI connections, cube count", "atscale.com"],
+          ["Honeydew", "Semantic / Metrics Layer", "Quote-only / Unpriced", "Warehouse connections, active analysts, governance add-ons", "honeydew.ai"],
+          ["Boring Semantic Layer", "Semantic / Metrics Layer", "Quote-only / Unpriced", "Open library tooling; internal engineering & warehouse cost", "ibis-project.org"],
+          ["Malloy", "Semantic / Metrics Layer", "Quote-only / Unpriced", "Open language tooling; hosting & underlying engine compute", "malloydata.dev"],
+          ["SDF Labs", "Semantic / Metrics Layer", "Quote-only / Unpriced", "Workspace scale, CI/CD runs, enterprise governance terms", "sdf.com"],
+          ["Denodo Platform", "Federated / Virtualization", "Quote-only / Unpriced", "Core/vCPU licensing, connector packs, HA environment count", "denodo.com"],
+          ["Starburst", "Federated / Lakehouse SQL", "Quote-only / Unpriced", "Compute credits/hr, enterprise vs Galaxy cloud tier, egress", "starburst.io"],
+          ["Dremio", "Federated / Lakehouse SQL", "Quote-only / Unpriced", "Engine compute units, Iceberg catalog ops, enterprise support", "dremio.com"],
+          ["MotherDuck", "Cloud Analytical Engine", "Quote-only / Unpriced", "Serverless DuckDB compute seconds, storage GB, org seats", "motherduck.com"],
+          ["ClickHouse Cloud", "Real-Time OLAP", "Quote-only / Unpriced", "Always-on RAM/vCPU, storage GB, inter-AZ data transfer", "clickhouse.com"],
+          ["Firebolt", "Cloud Analytical Engine", "Quote-only / Unpriced", "Per-engine node uptime, storage footprint, concurrency scaling", "firebolt.io"],
+          ["StarRocks", "Real-Time OLAP", "Quote-only / Unpriced", "Self-hosted ops vs vendor cloud cluster pricing", "starrocks.io"],
+          ["Apache Druid", "Real-Time OLAP", "Quote-only / Unpriced", "Infrastructure nodes & ops staff (managed clouds by quote)", "druid.apache.org"],
+          ["Apache Pinot", "Real-Time OLAP", "Quote-only / Unpriced", "Infrastructure nodes & ops staff (managed clouds by quote)", "pinot.apache.org"],
+          ["Apache Kylin", "Real-Time OLAP", "Quote-only / Unpriced", "Pre-aggregation build compute & storage cluster sizing", "kylin.apache.org"],
+          ["Trino", "Federated / Lakehouse SQL", "Quote-only / Unpriced", "Coordinator/worker cluster sizing & commercial support SLA", "trino.io"],
+          ["Presto", "Federated / Lakehouse SQL", "Quote-only / Unpriced", "Coordinator/worker cluster sizing & commercial support SLA", "prestodb.io"],
+          ["Databricks SQL", "Cloud Analytical Engine", "Quote-only / Unpriced", "DBU rate by region/tier plus cloud VM compute & Photon", "databricks.com/product/databricks-sql"],
+          ["Microsoft Fabric", "Cloud Analytical Engine", "Quote-only / Unpriced", "Capacity units (CU), F-SKU commitments, OneLake storage", "microsoft.com/en-us/microsoft-fabric"],
+          ["Timescale", "Time-Series SQL", "Quote-only / Unpriced", "vCPU/RAM tier, compressed storage, HA replica multiplier", "tigerdata.com"],
+          ["QuestDB", "Time-Series SQL", "Quote-only / Unpriced", "Instance size, IOPS storage, Enterprise replication license", "questdb.io"],
+          ["MonetDB", "Analytical Column DB", "Quote-only / Unpriced", "Commercial support subscription vs community deployment", "monetdb.org"],
+          ["Citus Data", "Distributed PostgreSQL", "Quote-only / Unpriced", "Coordinator/worker sizing & managed cloud hosting fees", "citusdata.com"],
+          ["Wren AI", "AI Semantic / Text-to-SQL", "Quote-only / Unpriced", "Hosted tier limits, LLM token spend, enterprise deployment", "getwren.ai"],
+          ["Vanna AI", "AI Semantic / Text-to-SQL", "Quote-only / Unpriced", "Hosted API quota, LLM model fees, enterprise security tier", "vanna.ai"],
+          ["Zenlytic", "AI Semantic / Text-to-SQL", "Quote-only / Unpriced", "Enterprise seat/tier quote, AI query allowance, onboarding", "zenlytic.com"],
+          ["Dot", "AI Semantic / Text-to-SQL", "Quote-only / Unpriced", "Workspace seats, query volume, private VPC deployment", "getdot.ai"]
+        ]
+      }
+    },
+    {
+      "heading": "8. Quote-Only SQL Notebooks, Desktop Clients, and Frameworks (22 Catalog Items)",
+      "paragraphs": [
+        "In the SQL notebook category, 22 of 35 catalog products carry no verified flat commercial USD rate card in our 2026-12-25 check. This group mixes three very different buyer motions: free or community-maintained tools where your true cost is engineering hosting time (JupyterLab, JupyterLite, Quarto, Polynote, Apache Zeppelin, Querybook, Tad, VisiData, Datasette, HoloViz Panel, Taipy, Solara), commercial enterprise platforms sold via custom quote (Posit Connect, Databricks Notebooks, Nextjournal), and desktop SQL clients or collaborative spreadsheet tools with varied personal/team editions requiring direct page confirmation (DBeaver, JetBrains DataGrip, TablePlus, Beekeeper Studio, Quadratic, Causal, Coefficient).",
+        "Procurement teams often waste money purchasing heavyweight notebook SaaS seats for engineers who only need a fast local SQL desktop client, or conversely assigning free local tools to non-technical stakeholders who cannot configure Git, Python environments, or database tunnels. Splitting your user population into three cohorts — SQL-only desktop practitioners, Python/ML notebook authors, and business spreadsheet consumers — usually cuts annual software spend far more effectively than negotiating a 10% discount on a single all-in-one vendor.",
+        "Before finalizing any quote-only RFP across these 22 tools, require written clarity on five items: offline vs cloud credential storage, Git version control and code review support, scheduled notebook execution fees, SAML SSO tier gating, and seat reassignment rules when contractors rotate off projects."
+      ],
+      "bullets": [
+        "Zero invented prices: all 22 items below carry Quote-only / Unpriced status pending direct vendor confirmation.",
+        "Desktop client cost discipline: evaluate DBeaver, DataGrip, TablePlus, and Beekeeper Studio strictly for individual SQL analysts before paying $36–$75/editor/mo for cloud notebook workspaces they rarely publish from.",
+        "Enterprise publishing check: Posit Connect and Databricks Notebooks require bundling hosting infrastructure, R/Python package governance, and compute quotas into the total annual estimate."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Sub-Group",
+          "2026 Verified Pricing Status",
+          "Key Procurement Scoping Question",
+          "Official Reference"
+        ],
+        "rows": [
+          ["JupyterLab", "Notebook Environment", "Quote-only / Unpriced", "Self-hosted Kubernetes/VM ops, Hub auth, kernel costs", "jupyter.org"],
+          ["JupyterLite", "Browser Notebook", "Quote-only / Unpriced", "Static hosting, browser memory limits, extension support", "jupyterlite.readthedocs.io"],
+          ["Posit Connect", "Enterprise Publishing", "Quote-only / Unpriced", "Named user & concurrent execution license quote", "posit.co"],
+          ["Quarto", "Publishing Tooling", "Quote-only / Unpriced", "CI build minutes, static hosting, team auth wrapper", "quarto.org"],
+          ["Polynote", "Polyglot Notebook", "Quote-only / Unpriced", "Spark cluster ops, JVM maintenance, internal security", "polynote.org"],
+          ["Apache Zeppelin", "Cluster Notebook", "Quote-only / Unpriced", "Interpreter maintenance, Spark/JDBC infra, upgrade effort", "zeppelin.apache.org"],
+          ["Databricks Notebooks", "Lakehouse Notebook", "Quote-only / Unpriced", "DBU workspace compute, Photon, Unity Catalog terms", "databricks.com/product/collaborative-notebooks"],
+          ["Nextjournal", "Reproducible Notebook", "Quote-only / Unpriced", "Hosted runtime credits, private workspace terms", "nextjournal.com"],
+          ["Quadratic", "Code Spreadsheet", "Quote-only / Unpriced", "Team seat quote, AI credits, multiplayer sharing limits", "quadratichq.com"],
+          ["Causal", "Modeling Spreadsheet", "Quote-only / Unpriced", "Org/model limits, ERP connector fees, annual quote", "causal.app"],
+          ["Coefficient", "Sheet-to-Warehouse Sync", "Quote-only / Unpriced", "Connector count, scheduled refresh rows, team seats", "coefficient.io"],
+          ["Querybook", "SQL Workbench (OSS)", "Quote-only / Unpriced", "Docker/K8s hosting, metadata sync, auth integration", "querybook.org"],
+          ["DBeaver", "Desktop SQL Client", "Quote-only / Unpriced", "Community vs Pro/Enterprise edition quote & driver needs", "dbeaver.io"],
+          ["JetBrains DataGrip", "Desktop SQL IDE", "Quote-only / Unpriced", "Commercial org vs individual license & renewal terms", "jetbrains.com/datagrip/"],
+          ["TablePlus", "Desktop SQL Client", "Quote-only / Unpriced", "Per-seat/device license, team sync, renewal cadence", "tableplus.com"],
+          ["Beekeeper Studio", "Desktop SQL Client", "Quote-only / Unpriced", "Community vs paid team tier & database driver matrix", "beekeeperstudio.io"],
+          ["Tad", "Desktop Table Viewer", "Quote-only / Unpriced", "Local CSV/Parquet/DuckDB inspection; zero cloud hosting", "tadviewer.com"],
+          ["VisiData", "Terminal Data Explorer", "Quote-only / Unpriced", "Keyboard-driven CLI tooling; training & file security", "visidata.org"],
+          ["Datasette", "SQLite Publishing", "Quote-only / Unpriced", "Container hosting, plugin audit, read-only auth layer", "datasette.io"],
+          ["HoloViz Panel", "Python Data App", "Quote-only / Unpriced", "Server hosting, WebSocket concurrency, auth proxy", "panel.holoviz.org"],
+          ["Taipy", "Python Data App", "Quote-only / Unpriced", "Community vs Enterprise support, multi-user scaling", "taipy.io"],
+          ["Solara", "Python Data App", "Quote-only / Unpriced", "App server sizing, state memory, enterprise SLA", "solara.dev"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does Cube often cost more in compute than in developer seats for small teams?",
+      "a": "Cube charges $40 per developer per month on Starter and $80 on Premium, plus $0.60–$1.20/hr for cluster deployments and $0.15/hr for API instances. Running even the smallest $0.75/hr production footprint 24x7 for 730 hours costs $547.50/mo ($6,570.00/yr) — nearly 1.7x the seat bill of an 8-developer Starter team ($320/mo)."
+    },
+    {
+      "q": "What happens to Rill Data pricing when a team grows from 20 seats to 21 seats?",
+      "a": "On Rill Data's verified rate card, Starter covers up to 20 seats (and 3 projects) at $20/seat/mo, totaling $400/mo in seats. Adding a 21st seat moves the workspace into Growth at $30/seat/mo across all seats, raising seat spend to $630/mo — a $230/mo jump before compute at $0.15/unit-hr."
+    },
+    {
+      "q": "How many paid editors does it take before Evidence Team ($2,500/mo) becomes cheaper than per-editor notebooks?",
+      "a": "Comparing base seat fees only (before Hex compute or Evidence credit overages), Evidence Team breaks even with Hex Team ($75/editor) at 34 editors, Deepnote Team monthly or Count Pro ($49/editor) at 52 editors, Deepnote Team annual ($39/editor) at 65 editors, Hex Pro or PopSQL Business ($36/editor) at 70 editors, and PopSQL Premium ($19/editor) at 132 editors."
+    },
+    {
+      "q": "Does Evidence's $2,500/mo flat fee cover unlimited builds and refreshes?",
+      "a": "No. While Evidence Team includes unlimited users, it caps included monthly usage at 20,000 credits. Extra usage bills at $0.01 per credit. Hitting 100,000 credits adds $800/mo ($3,300/mo total, or $39,600/yr), and hitting 200,000 credits adds $1,800/mo ($4,300/mo total, or $51,600/yr)."
+    },
+    {
+      "q": "Are optional notebook compute charges included in Hex's $36 and $75 editor prices?",
+      "a": "No. Hex bills optional larger compute per minute at $0.32 to $4.06 per hour depending on machine size. For teams running light SQL against an existing warehouse, extra compute may stay near zero; for Python or ML workloads using $4.06/hr machines, 120 hours per month adds $487.20 per active instance."
+    },
+    {
+      "q": "What is the main cost difference between Deepnote's annual and monthly billing?",
+      "a": "Deepnote Team is $39/editor/mo billed annually versus $49/editor/mo billed monthly — a $10/editor/mo (20.4%) discount for committing annually. For 15 editors, annual billing totals $7,020/yr compared to $8,820/yr on month-to-month billing, saving $1,800/yr."
+    },
+    {
+      "q": "Can QueryStreams replace an enterprise semantic layer like Cube or Rill Data?",
+      "a": "No, not for large-scale low-latency serving. QueryStreams' verified public tiers focus on lightweight data movement capped at 5 MB/mo (Free) and 25 MB/mo (Personal $15/mo), with Business from $50/mo and Enterprise from $250/mo. Teams needing heavy caching clusters or APIs should evaluate Cube, Rill Data, or quote-only engines."
+    },
+    {
+      "q": "Why are 50 out of 68 products in this guide listed as quote-only with no dollar estimate?",
+      "a": "Because PivotSkimmer never invents vendor prices. Enterprise semantic layers, cloud warehouses, AI text-to-SQL vendors, and commercial desktop clients frequently price via variable compute units, storage tiers, custom contracts, or unverified dynamic calculators. Always collect written quotes matched to the exact same workload specification."
+    },
+    {
+      "q": "Should non-technical viewers count as paid seats in SQL notebooks?",
+      "a": "Check each vendor's exact role definitions. Hex, Deepnote, Count, and PopSQL price their verified paid tiers per editor, making them efficient when editors are a small fraction of readers. Rows prices per user seat (Plus $6/u annual, Pro $79 + $8/u), so broad read-only rollouts scale faster unless Evidence's unlimited-user tier or an OSS option fits better."
+    },
+    {
+      "q": "How should buyers budget for open-source alternatives in these two categories?",
+      "a": "Nine of the 68 catalog items carry $0 software license fees under permissive OSS licenses: Rill OSS, DuckDB, Deepnote OSS, Evidence OSS, Streamlit, Gradio, marimo, PyGWalker, and SQLPage. Even with $0 licensing, budget for cloud VMs or containers, database security, SSO wiring, upgrades, and ongoing engineering time — detailed in our companion 2026 Open-Source BI Audit."
+    }
+  ],
+  "sources": [
+    { "label": "Cube Official Pricing", "url": "https://cube.dev/pricing" },
+    { "label": "Rill Data Official Pricing", "url": "https://www.rilldata.com/pricing" },
+    { "label": "QueryStreams Official Pricing", "url": "https://www.querystreams.com/pricing" },
+    { "label": "Hex Official Pricing", "url": "https://hex.tech/pricing/" },
+    { "label": "Deepnote Official Pricing", "url": "https://deepnote.com/pricing" },
+    { "label": "Count Official Pricing", "url": "https://count.co/pricing" },
+    { "label": "PopSQL Official Pricing", "url": "https://popsql.com/pricing" },
+    { "label": "Rows Official Pricing", "url": "https://rows.com/pricing" },
+    { "label": "Evidence Official Pricing", "url": "https://evidence.dev/pricing" },
+    { "label": "Rill OSS GitHub Repository", "url": "https://github.com/rilldata/rill" },
+    { "label": "DuckDB GitHub Repository", "url": "https://github.com/duckdb/duckdb" },
+    { "label": "Deepnote OSS GitHub Repository", "url": "https://github.com/deepnote/deepnote" },
+    { "label": "Evidence OSS GitHub Repository", "url": "https://github.com/evidence-dev/evidence" },
+    { "label": "Streamlit GitHub Repository", "url": "https://github.com/streamlit/streamlit" },
+    { "label": "Gradio GitHub Repository", "url": "https://github.com/gradio-app/gradio" },
+    { "label": "marimo GitHub Repository", "url": "https://github.com/marimo-team/marimo" },
+    { "label": "PyGWalker GitHub Repository", "url": "https://github.com/kanaries/pygwalker" },
+    { "label": "SQLPage GitHub Repository", "url": "https://github.com/sqlpage/SQLPage" },
+    { "label": "dbt MetricFlow Product Page", "url": "https://www.getdbt.com/product/semantic-layer" },
+    { "label": "AtScale Official Website", "url": "https://www.atscale.com" },
+    { "label": "Databricks SQL Product Page", "url": "https://www.databricks.com/product/databricks-sql" },
+    { "label": "Microsoft Fabric Official Page", "url": "https://www.microsoft.com/en-us/microsoft-fabric" },
+    { "label": "ClickHouse Cloud Official Website", "url": "https://clickhouse.com" },
+    { "label": "MotherDuck Official Website", "url": "https://motherduck.com" },
+    { "label": "Starburst Official Website", "url": "https://www.starburst.io" },
+    { "label": "Dremio Official Website", "url": "https://www.dremio.com" },
+    { "label": "Denodo Platform Official Website", "url": "https://www.denodo.com" },
+    { "label": "Honeydew Official Website", "url": "https://honeydew.ai" },
+    { "label": "Boring Semantic Layer (Ibis)", "url": "https://ibis-project.org" },
+    { "label": "Malloy Official Website", "url": "https://www.malloydata.dev" },
+    { "label": "SDF Labs Official Website", "url": "https://www.sdf.com" },
+    { "label": "Firebolt Official Website", "url": "https://www.firebolt.io" },
+    { "label": "StarRocks Official Website", "url": "https://www.starrocks.io" },
+    { "label": "Apache Druid Official Website", "url": "https://druid.apache.org" },
+    { "label": "Apache Pinot Official Website", "url": "https://pinot.apache.org" },
+    { "label": "Apache Kylin Official Website", "url": "https://kylin.apache.org" },
+    { "label": "Trino Official Website", "url": "https://trino.io" },
+    { "label": "Presto Official Website", "url": "https://prestodb.io" },
+    { "label": "Timescale (Tiger Data) Official Website", "url": "https://www.tigerdata.com" },
+    { "label": "QuestDB Official Website", "url": "https://questdb.io" },
+    { "label": "MonetDB Official Website", "url": "https://www.monetdb.org" },
+    { "label": "Citus Data Official Website", "url": "https://www.citusdata.com" },
+    { "label": "Wren AI Official Website", "url": "https://www.getwren.ai" },
+    { "label": "Vanna AI Official Website", "url": "https://vanna.ai" },
+    { "label": "Zenlytic Official Website", "url": "https://zenlytic.com" },
+    { "label": "Dot Official Website", "url": "https://www.getdot.ai" },
+    { "label": "JupyterLab Official Website", "url": "https://jupyter.org" },
+    { "label": "JupyterLite Documentation", "url": "https://jupyterlite.readthedocs.io" },
+    { "label": "Posit Official Website", "url": "https://posit.co" },
+    { "label": "Quarto Official Website", "url": "https://quarto.org" },
+    { "label": "Polynote Official Website", "url": "https://polynote.org" },
+    { "label": "Apache Zeppelin Official Website", "url": "https://zeppelin.apache.org" },
+    { "label": "Databricks Notebooks Product Page", "url": "https://www.databricks.com/product/collaborative-notebooks" },
+    { "label": "Nextjournal Official Website", "url": "https://nextjournal.com" },
+    { "label": "Quadratic Official Website", "url": "https://quadratichq.com" },
+    { "label": "Causal Official Website", "url": "https://www.causal.app" },
+    { "label": "Coefficient Official Website", "url": "https://coefficient.io" },
+    { "label": "Querybook Official Website", "url": "https://www.querybook.org" },
+    { "label": "DBeaver Official Website", "url": "https://dbeaver.io" },
+    { "label": "JetBrains DataGrip Official Website", "url": "https://www.jetbrains.com/datagrip/" },
+    { "label": "TablePlus Official Website", "url": "https://tableplus.com" },
+    { "label": "Beekeeper Studio Official Website", "url": "https://www.beekeeperstudio.io" },
+    { "label": "Tad Official Website", "url": "https://www.tadviewer.com" },
+    { "label": "VisiData Official Website", "url": "https://www.visidata.org" },
+    { "label": "Datasette Official Website", "url": "https://datasette.io" },
+    { "label": "HoloViz Panel Official Website", "url": "https://panel.holoviz.org" },
+    { "label": "Taipy Official Website", "url": "https://taipy.io" },
+    { "label": "Solara Official Website", "url": "https://solara.dev" }
+  ]
+}

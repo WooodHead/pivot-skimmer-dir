@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pivot-skimmer-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "pivot-skimmer-dir-dev",
+      "routes": [{ "pattern": "pivotskimmer-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "97bf956ae19d8fa75f5d33b6dffcec34"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "pivot-skimmer-dir-db-dev",
+          "database_id": "6b9cc64f-d1f6-4590-9957-2832ff28c083"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "pivot-skimmer-dir",
+      "routes": [{ "pattern": "pivotskimmer.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["17 10 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "97bf956ae19d8fa75f5d33b6dffcec34"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "pivot-skimmer-dir-db",
+          "database_id": "604f8d3c-737c-4fef-9328-367abef65a11"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

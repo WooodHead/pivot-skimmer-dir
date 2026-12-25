@@ -1,0 +1,579 @@
+{
+  "slug": "semantic-layer-and-sql-notebook-costs-2026",
+  "title": "2026 年语义层与 SQL 笔记本定价对比指南",
+  "subtitle": "全面拆解编辑席位单价、集群按小时算力计费、额度超额费用、免费起步方案，以及目录中全部 68 款产品的公开价与询价清单。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本指南仅用于信息对比与采购预算参考。文中所有公开定价、免费额度、按时算力单价及产品清单均依据 2026-12-25 核实的官方公开价目表与仓库信息整理。算力运行时长与团队规模预算属于示例性测算，并非厂商正式报价单。本文不构成财务审计认证、SOC 2、HIPAA 或 GDPR 合规证明、法律意见或法定申报建议。签署年度合同前，请直接向各厂商核实最新订单条款、阶梯折扣、超额计费规则与安全附加模块费用。",
+  "sections": [
+    {
+      "heading": "一、2026 年定价概览与目录覆盖范围",
+      "paragraphs": [
+        "如今的数据团队很少只采购单一的看板工具。大多数中型和大型企业都会同时搭配一套语义层或分析查询引擎，以及一款协作型 SQL 笔记本或数据应用工具。如果不把这两层的席位费、算力费和分发方式拆开核算，年度续费时很容易出现超出预期的大额账单。",
+        "本指南覆盖 PivotSkimmer 目录中相邻两大类别的全部 68 款产品：其中语义层与分析查询引擎 33 款，SQL 笔记本、分析电子表格与数据应用工具 35 款。文中列出的每一项美元金额都严格来自 2026-12-25 现场或截图核实的厂商公开定价页面，绝不凭空估算任何未公开价格。",
+        "整体统计结果非常醒目：在这 68 款产品中，只有 9 款（占比 13.2%）在官网上直接公开了可自助参考的美元价目表；另有 9 款（占比 13.2%）属于免软件授权费的开源项目；其余 50 款（占比 73.5%）采用按需询价、弹性用量计费或社区开源模式，没有可核实的统一商业席位公开价。",
+        "采购团队在这一细分市场做预算时，建议优先坚持两条原则。第一，不要把仅按编辑席位收费的笔记本工具，直接和包含算力或不限阅读人数的平台做表面数字对比，必须先把活跃编辑人数和每月计算小时数折算到同一标准。第二，务必把语义层自身的常驻集群费用与底层云数据仓库账单分开列支，因为缓存层既可能帮你省下仓库查询费，也可能多出一条全天候计费的云资源账单。"
+      ],
+      "bullets": [
+        "语义层与查询引擎（共 33 款）：2 款公开价免费增值产品（Cube、QueryStreams），1 款公开价商业产品（Rill Data），2 个开源仓库（Rill OSS、DuckDB），以及 28 款仅询价或无公开商业价条目。",
+        "SQL 笔记本与数据应用（共 35 款）：5 款公开价免费增值产品（Hex、Deepnote、Count、PopSQL、Rows），1 款公开价固定档商业产品（Evidence），7 个开源仓库（Deepnote OSS、Evidence OSS、Streamlit、Gradio、marimo、PyGWalker、SQLPage），以及 22 款仅询价或无公开商业价条目。",
+        "坚持零虚构价格：全部 50 款询价或未公开商业价产品都在第七、第八节完整列出，统一标注为仅询价或无公开价，供采购团队发标核实。"
+      ],
+      "table": {
+        "headers": [
+          "目录分类",
+          "商业产品（有公开价）",
+          "免费增值（有公开价）",
+          "开源项目（0 美元授权费）",
+          "仅询价 / 无公开价",
+          "条目合计"
+        ],
+        "rows": [
+          [
+            "语义层与分析查询引擎",
+            "1 款（Rill Data）",
+            "2 款（Cube、QueryStreams）",
+            "2 个（Rill OSS、DuckDB）",
+            "28 款",
+            "33 款"
+          ],
+          [
+            "SQL 笔记本与数据应用",
+            "1 款（Evidence）",
+            "5 款（Hex、Deepnote、Count、PopSQL、Rows）",
+            "7 个（Deepnote OSS、Evidence OSS、Streamlit、Gradio、marimo、PyGWalker、SQLPage）",
+            "22 款",
+            "35 款"
+          ],
+          [
+            "合并覆盖范围合计",
+            "2 款（2.9%）",
+            "7 款（10.3%）",
+            "9 个（13.2%）",
+            "50 款（73.5%）",
+            "68 款（100%）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "二、语义层已核实公开价目表：Cube、Rill Data 与 QueryStreams",
+      "paragraphs": [
+        "在 33 款语义层与查询引擎产品中，只有三家厂商在官网公布了可直接核算的美元起步价：Cube、Rill Data 和 QueryStreams。哪怕在这三家之间，计费机制的差异也非常明显，标价更低的席位单价未必带来更低的年度总账单。",
+        "Cube 采用“开发者席位费 + 按小时算力费”的双重计费方式。其 Starter 方案为每位开发者每月 40 美元，Premium 方案为每位开发者每月 80 美元。在席位费之外，Cube 还会对集群部署收取每小时 0.60 至 1.20 美元的费用，并对接口实例另收每小时 0.15 美元。由于无界面语义层往往需要全天候响应看板与客户页面请求，对于人数不多的小型工程团队来说，常驻算力账单经常超过开发者席位费本身。",
+        "Rill Data 则采取“工作区席位分档 + 计算单元小时费”的组合。Starter 方案为每席位每月 20 美元，上限为 20 个席位和 3 个项目。一旦团队超过 20 个席位，就必须升级到 Growth 方案，单价涨至每席位每月 30 美元，上限为 100 个席位。需要特别留意的是台阶效应：从 Starter 档的 20 席位（每月 400 美元席位费）增加到 Growth 档的 21 席位（每月 630 美元席位费），会一次性让全体已有席位一并涨价，每月净增 230 美元。针对面向外部客户的 SaaS 嵌入场景，Rill Data 另列了嵌入式分析包，每月 500 美元，包含最多 100 个活跃嵌入席位；所有计算资源均按每计算单元每小时 0.15 美元另计。",
+        "QueryStreams 定位在轻量级数据对接层，计费重心放在每月传输数据量上限而非独立集群小时数。其 Free 免费档每月 0 美元，限额 5 MB；Personal 档每月 15 美元，限额 25 MB；Business 档每月 50 美元起；Enterprise 档每月 250 美元起。由于它的额度以兆字节计算，而非以 TB 级仓库扫描计算，因此更适合把小型定时查询结果推送进电子表格或轻量报表的场景，而不适合承担高并发企业级语义缓存查询。"
+      ],
+      "bullets": [
+        "免费起步方案对比：Cube 提供免费增值入口；QueryStreams 提供长期免费的 0 美元档（每月 5 MB 限额）；Rill Data 在云端不设免费席位档，而是单独提供 Apache-2.0 协议的 Rill OSS 开源仓库。",
+        "阅读人数收费风险：Cube 仅按开发者席位计费，增加只读用户时主要关注算力扩容；Rill Data 的 Starter 和 Growth 档按工作区总席位计费，除非把外部受众转入每月 500 美元的嵌入式包。",
+        "合同核验提醒：正式签单前，务必确认 Cube 的 40/80 美元单价与 Rill Data 的 20/30 美元单价是否包含特定区域托管加价、单点登录费用或专属网络最低消费门槛。"
+      ],
+      "table": {
+        "headers": [
+          "产品名称",
+          "商业模式",
+          "已核实方案与价格（美元）",
+          "核心计费单位",
+          "免费额度或上限",
+          "附加算力或增购计费"
+        ],
+        "rows": [
+          [
+            "Cube",
+            "免费增值",
+            "Starter $40/开发者/月；Premium $80/开发者/月",
+            "开发者席位 + 按小时运行费",
+            "已核实含免费增值入口",
+            "集群部署 $0.60–$1.20/小时；接口实例 $0.15/小时"
+          ],
+          [
+            "Rill Data",
+            "商业收费",
+            "Starter $20/席位/月（上限 20 席位、3 项目）；Growth $30/席位/月（上限 100 席位）",
+            "总席位 + 计算单元小时费",
+            "云端无免费档（详见 Rill OSS）",
+            "嵌入式分析 $500/月（含最多 100 活跃席位）；算力 $0.15/单元小时"
+          ],
+          [
+            "QueryStreams",
+            "免费增值",
+            "Free $0；Personal $15/月；Business $50/月起；Enterprise $250/月起",
+            "固定分档 + 月度数据量上限",
+            "Free：5 MB/月；Personal：25 MB/月",
+            "Business 与 Enterprise 超额规则需向厂商书面核实"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "三、按小时算力计费与全天候运行成本测算",
+      "paragraphs": [
+        "价格表上的小时单价看起来似乎微不足道，但只要乘以全天候运行一个月的平均时长 730 小时（全年 8,760 小时除以 12），费用就会迅速累积。与之相对，如果在非工作时间自动关停开发或测试环境，每月运行时间大约只有 176 小时（按每月 22 个工作日、每天 8 小时估算）。采购部门应在锁定年度预算前，同时把这两种运行模型算清楚。",
+        "以 Cube 为例，如果选择 1 个较低单价集群（0.60 美元/小时）搭配 1 个接口实例（0.15 美元/小时），合计费率为每小时 0.75 美元。按工作日 176 小时运行，测试环境每月算力仅需 132.00 美元（每年 1,584.00 美元）。如果把完全相同的配置改为 730 小时全天候运行，算力账单立刻升至每月 547.50 美元（每年 6,570.00 美元）。若升级为双小集群加双接口实例，或者 1 个 1.20 美元/小时集群加 2 个接口实例，全天候算力费用翻倍至每月 1,095.00 美元（每年 13,140.00 美元）。若在 1.20 美元/小时集群后挂接 4 个接口实例，仅算力就达到每月 1,314.00 美元（每年 15,768.00 美元），且这还不包括任何一位开发者席位费。",
+        "再看 Rill Data，其已核实算力单价为每计算单元每小时 0.15 美元。持续运行 1 个计算单元 730 小时，每月花费 109.50 美元（每年 1,314.00 美元）；持续运行 2 个单元为每月 219.00 美元（每年 2,628.00 美元）；持续运行 4 个单元为每月 438.00 美元（每年 5,256.00 美元）。由于 Rill 采用面向高频聚合的内存与列式存储架构，实际需要多少计算单元，高度取决于数据维度规模、刷新频率以及同时在线的筛选请求量。",
+        "下表汇总了已核实的算力与“席位加算力”综合示例预算。所有数值均假设每月恒定运行时长，未计入自动休眠节省、突发高峰扩容，也不包含底层云数据仓库本身的查询费用。"
+      ],
+      "bullets": [
+        "自动休眠收益显著：将开发与测试环境从每月 730 小时压缩至工作日 176 小时，可直接削减约 75.9% 的运行小时数。",
+        "8 位开发者加 40 位只读用户的典型场景：Cube Starter 搭配小型全天候集群合计每月 867.50 美元（每年 10,410.00 美元）；Cube Premium 搭配高配全天候集群则升至每月 1,735.00 美元（每年 20,820.00 美元）。",
+        "同一 8 位开发者加 40 位只读用户场景下，若 Rill Starter 仅给 8 位开发者开席位（含 1 个计算单元全天候运行），合计每月 269.50 美元（每年 3,234.00 美元）；若把全部 48 人都计入 Growth 席位，含 1 个单元为每月 1,549.50 美元（每年 18,594.00 美元），含 2 个单元为每月 1,659.00 美元（每年 19,908.00 美元）。"
+      ],
+      "table": {
+        "headers": [
+          "示例运行场景",
+          "小时费率公式",
+          "月度时长",
+          "月度算力费",
+          "月度席位费",
+          "月度合计",
+          "年度合计"
+        ],
+        "rows": [
+          [
+            "Cube 测试环境（2 位 Starter 开发者）",
+            "1×$0.60 + 1×$0.15 = $0.75/时",
+            "176 小时",
+            "$132.00",
+            "$80.00",
+            "$212.00",
+            "$2,544.00"
+          ],
+          [
+            "Cube 小型生产（5 位 Starter 开发者）",
+            "1×$0.60 + 1×$0.15 = $0.75/时",
+            "730 小时",
+            "$547.50",
+            "$200.00",
+            "$747.50",
+            "$8,970.00"
+          ],
+          [
+            "Cube 小型生产（8 位 Starter 开发者、40 只读）",
+            "1×$0.60 + 1×$0.15 = $0.75/时",
+            "730 小时",
+            "$547.50",
+            "$320.00",
+            "$867.50",
+            "$10,410.00"
+          ],
+          [
+            "Cube 高峰生产（8 位 Premium 开发者、40 只读）",
+            "1×$1.20 + 2×$0.15 = $1.50/时",
+            "730 小时",
+            "$1,095.00",
+            "$640.00",
+            "$1,735.00",
+            "$20,820.00"
+          ],
+          [
+            "Cube 大型生产（15 位 Premium 开发者）",
+            "1×$1.20 + 4×$0.15 = $1.80/时",
+            "730 小时",
+            "$1,314.00",
+            "$1,200.00",
+            "$2,514.00",
+            "$30,168.00"
+          ],
+          [
+            "Rill Starter（仅 8 位开发者）",
+            "1 单元 × $0.15/单元时",
+            "730 小时",
+            "$109.50",
+            "$160.00",
+            "$269.50",
+            "$3,234.00"
+          ],
+          [
+            "Rill Starter + 100 嵌入包（8 位开发者）",
+            "2 单元 × $0.15/单元时",
+            "730 小时",
+            "$219.00",
+            "$660.00",
+            "$879.00",
+            "$10,548.00"
+          ],
+          [
+            "Rill Growth（48 全员席位，1 单元）",
+            "1 单元 × $0.15/单元时",
+            "730 小时",
+            "$109.50",
+            "$1,440.00",
+            "$1,549.50",
+            "$18,594.00"
+          ],
+          [
+            "Rill Growth（48 全员席位，2 单元）",
+            "2 单元 × $0.15/单元时",
+            "730 小时",
+            "$219.00",
+            "$1,440.00",
+            "$1,659.00",
+            "$19,908.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "四、SQL 笔记本与分析电子表格已核实公开价目表",
+      "paragraphs": [
+        "在 35 款 SQL 笔记本与分析电子表格产品中，共有 6 款公布了可核实的 2026 年美元价目表：Hex、Deepnote、Count、PopSQL、Rows 和 Evidence。这 6 款产品恰好代表三种不同的收费方式：按编辑席位收费的协作笔记本（Hex、Deepnote、Count、PopSQL）、按全员用户收费的分析电子表格（Rows），以及采用固定月费不限人数的代码化报表平台（Evidence）。",
+        "Hex 面向 Python 与 SQL 混合分析团队，提供免费的 Community 档、Professional 档每位编辑每月 36 美元、Team 档每位编辑每月 75 美元。可选的大规格计算资源按分钟计费，折合每小时 0.32 至 4.06 美元不等。由于该算力属于按需开启，轻量 SQL 团队的额外算力费用往往接近 0 美元，而运行大内存模型任务的团队则可能产生数百美元的额外月账单。",
+        "Deepnote 提供长期免费的起步方案，上限为 3 位编辑和 5 个项目。其 Team 团队方案按年付为每位编辑每月 39 美元，按月付为每位编辑每月 49 美元，年付相当于每位编辑每月节省 10 美元（折扣约 20.4%）。更重要的是，Deepnote 在 Team 费率内直接包含了一定额度的 AI、CPU 与 GPU 积分，使小型数据科学团队的月度预算更易预测。",
+        "Count 主打 SQL 与可视化画布结合的团队协作，提供 0 美元起步方案及每位编辑每月 49 美元的 Pro 方案。PopSQL 专注轻量级共享 SQL 编辑器与查询库，提供 0 美元 Free 档、Premium 档每位编辑每月 19 美元、Business 档每位编辑每月 36 美元。Rows 位于电子表格一侧，提供 0 美元 Free 档、Plus 档年付每用户每月 6 美元（月付 8 美元），以及 Pro 档每月 79 美元基础费加每用户每月 8 美元。",
+        "Evidence 完全跳出了按人收费的传统思路。其 Team 方案为每月固定 2,500 美元（每年 30,000 美元），不限制用户数量，每月包含 20,000 积分额度，超出部分按每积分 0.01 美元另计。这种计费方式让小团队起步门槛很高，但对于拥有数十名 SQL 编写者或数百名内部报表阅读者的大中型公司，人均成本反而会随着规模扩大持续下降。"
+      ],
+      "bullets": [
+        "年付与月付差价核实：Deepnote 明确区分 39 美元年付和 49 美元月付；Rows 明确区分 Plus 档 6 美元年付和 8 美元月付。若采购 Hex、Count、PopSQL 或 Evidence 多年合同，建议主动询问额外年付折扣。",
+        "编辑席位与全员席位的区别：Hex、Deepnote、Count 和 PopSQL 主要对编辑者收费，Rows 对全体用户席位收费。签单前应核查免费阅读权限、单点登录限制与水印去除规则，避免上线后才发现只读成员也要付费。",
+        "开源版本配套：Deepnote 和 Evidence 都同时维护了开源版本（Deepnote OSS 与 Evidence OSS），技术力量较强的团队可在 SaaS 续费金额超过自运维成本时评估迁移。"
+      ],
+      "table": {
+        "headers": [
+          "产品名称",
+          "核心使用场景",
+          "免费方案范围",
+          "已核实付费价格（美元）",
+          "计费单位",
+          "包含或附加用量计费"
+        ],
+        "rows": [
+          [
+            "Hex",
+            "SQL + Python 笔记本与数据应用",
+            "Community（$0）",
+            "Pro $36/编辑/月；Team $75/编辑/月",
+            "按编辑人数",
+            "可选算力按分钟计费（$0.32–$4.06/小时）"
+          ],
+          [
+            "Deepnote",
+            "协作式 SQL + Python 笔记本",
+            "长期免费（最多 3 编辑、5 项目）",
+            "Team 年付 $39/编辑/月；月付 $49/编辑/月",
+            "按编辑人数",
+            "Team 方案内含 AI/CPU/GPU 积分额度"
+          ],
+          [
+            "Count",
+            "SQL 画布与协作分析",
+            "Free（$0 起步）",
+            "Pro $49/编辑/月",
+            "按编辑人数",
+            "公开价目表未单独列出按小时算力附加费"
+          ],
+          [
+            "PopSQL",
+            "团队共享 SQL 编辑器与查询库",
+            "Free（$0）",
+            "Premium $19/编辑/月；Business $36/编辑/月",
+            "按编辑人数",
+            "无独立算力费，查询直接跑在自有数据库上"
+          ],
+          [
+            "Rows",
+            "可连接口的分析电子表格",
+            "Free（$0）",
+            "Plus 年付 $6/用户/月（月付 $8）；Pro $79/月 + $8/用户/月",
+            "按用户人数（Pro 含基础费）",
+            "自动化高频刷新需向厂商核实接口任务额度"
+          ],
+          [
+            "Evidence",
+            "Markdown + SQL 代码化报表",
+            "云端无免费档（详见 Evidence OSS）",
+            "Team 固定 $2,500/月（$30,000/年）",
+            "固定档（不限人数）",
+            "内含 20,000 积分/月；超出按 $0.01/积分计费"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "五、不同团队规模费用对比与 Evidence 盈亏平衡测算",
+      "paragraphs": [
+        "把按人收费的工具和固定月费不限人数的平台放在一起比较，必须拉长到未来 12 至 36 个月的人员增长周期，而不能只看第一天的起步人数。下表展示了从 3 位编辑到 75 位编辑的纯月度席位费用对比（暂不计入可选算力与积分超额费用）。",
+        "对于 3 至 15 位编辑的精简团队，PopSQL Premium（每月 57 至 285 美元）和 Rows Plus 年付（3 至 15 位用户每月 18 至 90 美元）成本最低。支持完整 Python 代码执行的笔记本集中在中间价位：在 15 位编辑规模下，Hex Pro（540 美元/月）与 PopSQL Business（540 美元/月）持平，Deepnote Team 年付紧随其后（585 美元/月），Count Pro 与 Deepnote Team 月付并列 735 美元/月，Hex Team 达到 1,125 美元/月。当编辑规模扩至 30 人时，Hex Team 攀升至每月 2,250 美元（每年 27,000 美元），距离 Evidence Team（固定 2,500 美元/月）仅差 250 美元。",
+        "直接计算各产品追平 Evidence Team 每月 2,500 美元基础费的人数临界点，就能看清阶梯选型对预算的巨大影响：Hex Team（75 美元/编辑）在 33.33 人处打平，即第 34 位付费编辑起 Evidence 基础费更低；Deepnote Team 月付和 Count Pro（49 美元/编辑）在 51.02 人处打平（第 52 人起）；Deepnote Team 年付（39 美元/编辑）在 64.10 人处打平（第 65 人起）；Hex Pro 与 PopSQL Business（36 美元/编辑）在 69.44 人处打平（第 70 人起）；PopSQL Premium（19 美元/编辑）直到 131.58 人处才打平（第 132 人起）；Rows Plus 年付（6 美元/用户）需达 416.67 人（第 417 人起）；Rows Pro（79 美元加 8 美元/用户）需达 302.62 人（第 303 人起）。",
+        "再结合两个常见团队结构来看只读人数占比的影响：若为 15 位编辑加 5 位只读用户，按编辑计费的工具只收 15 份钱，而 Rows 需要按全部 20 人收费（Plus 年付 120 美元/月，Pro 239 美元/月）。若为 30 位编辑加 20 位只读用户，Rows Plus 年付覆盖全员 50 人为 300 美元/月，Rows Pro 为 479 美元/月；Hex Team 覆盖 30 位编辑为 2,250 美元/月；而只要积分控制在每月 20,000 以内，Evidence 固定 2,500 美元/月即可覆盖全员 50 人及后续新员工。"
+      ],
+      "bullets": [
+        "相对 Evidence Team（$2,500/月）的盈亏平衡编辑数：Hex Team 为 34 人；Count Pro 与 Deepnote 月付为 52 人；Deepnote 年付为 65 人；Hex Pro 与 PopSQL Business 为 70 人。",
+        "避免错误类比：如果团队刚需 Python 运行环境、版本受控的 Markdown 报表或代码审查流程，绝不能仅因为 Rows 单价最低就强行替换。",
+        "续费预警线：当 Hex Team 逼近 30 位编辑，或 Count/Deepnote 月付逼近 50 位编辑时，建议在续费谈判前同步核算 Evidence 与自托管开源方案。"
+      ],
+      "table": {
+        "headers": [
+          "付费编辑/用户数",
+          "Hex Pro ($36)",
+          "Hex Team ($75)",
+          "Deepnote 年付 ($39)",
+          "Deepnote 月付/Count ($49)",
+          "PopSQL Prem ($19)",
+          "PopSQL Biz ($36)",
+          "Rows Plus 年付 ($6)",
+          "Rows Pro ($79+$8)",
+          "Evidence 固定档"
+        ],
+        "rows": [
+          ["3 人", "$108", "$225", "$117", "$147", "$57", "$108", "$18", "$103", "$2,500"],
+          ["5 人", "$180", "$375", "$195", "$245", "$95", "$180", "$30", "$119", "$2,500"],
+          ["10 人", "$360", "$750", "$390", "$490", "$190", "$360", "$60", "$159", "$2,500"],
+          ["15 人", "$540", "$1,125", "$585", "$735", "$285", "$540", "$90", "$199", "$2,500"],
+          ["25 人", "$900", "$1,875", "$975", "$1,225", "$475", "$900", "$150", "$279", "$2,500"],
+          ["30 人", "$1,080", "$2,250", "$1,170", "$1,470", "$570", "$1,080", "$180", "$319", "$2,500"],
+          ["50 人", "$1,800", "$3,750", "$1,950", "$2,450", "$950", "$1,800", "$300", "$479", "$2,500"],
+          ["75 人", "$2,700", "$5,625", "$2,925", "$3,675", "$1,425", "$2,700", "$450", "$679", "$2,500"],
+          ["追平 Evidence 人数", "70 人", "34 人", "65 人", "52 人", "132 人", "70 人", "417 人", "303 人", "—"]
+        ]
+      }
+    },
+    {
+      "heading": "六、可选算力与积分超额费用压力测试",
+      "paragraphs": [
+        "基础席位单价很少能反映重度分析团队的真实支出。在已核实的公开价目表中，有两项按量超额费用最容易被采购人员漏掉，必须提前预留机动预算：一是 Hex 按分钟计费的可选大算力（每小时 0.32 至 4.06 美元），二是 Evidence 超过每月 20,000 积分后按每积分 0.01 美元加收的超额费。",
+        "在 Hex 上，开启 1 台最低规格算力实例（0.32 美元/小时），每月用满 20 小时仅需 6.40 美元，即使运行满 176 个工作小时也只要 56.32 美元。但若分析师改用最高规格实例（4.06 美元/小时），账单曲线就会急剧陡升：20 小时增加 81.20 美元，60 小时增加 243.60 美元，120 小时增加 487.20 美元，运行满 176 个工作小时则高达 714.56 美元。假如 5 位分析师每人每月各使用 60 小时高配实例，仅附加算力就额外增加每月 1,218.00 美元。",
+        "在 Evidence 上，每月 2,500 美元基础费包含 20,000 积分。若用量增至 30,000 积分，多出的 10,000 积分需加收 100.00 美元，月总计 2,600.00 美元（年化 31,200.00 美元）。达到 50,000 积分时，附加费为 300.00 美元，月总计 2,800.00 美元（年化 33,600.00 美元）。若因高频定时构建或外部高访问量飙升至 100,000 积分，月总计升至 3,300.00 美元（年化 39,600.00 美元）。若达到 200,000 积分，超额部分高达 1,800.00 美元，月总计 4,300.00 美元（年化 51,600.00 美元），比基础年费高出 72%。",
+        "建议采购人员在签署合同或配置后台时，明确要求三项费用控制设置：一是笔记本空闲内核自动休眠默认值，二是月度积分达到 80% 时的自动告警通知，三是书面确认未用完积分是否允许结转至下月。"
+      ],
+      "bullets": [
+        "预留合理超额缓冲：使用 Hex 时建议按年度席位预算的 10% 至 25% 预留突发算力金；使用 Evidence 时建议按试点期消耗速度的 2 倍测算年度积分上限。",
+        "防范双重算力计费：在笔记本里跑大型数据转换或未缓存 SQL，既消耗笔记本运行费，也会同步增加底层 Snowflake、BigQuery、Databricks 或 Redshift 的查询支出。",
+        "谨慎评估 QueryStreams 容量：Free 档（5 MB/月）与 Personal 档（15 美元/月、25 MB/月）仅适合小型抽取任务，采购 Business（50 美元起）与 Enterprise（250 美元起）前必须书面确认流量上限。"
+      ],
+      "table": {
+        "headers": [
+          "按量项目与档位",
+          "月度模拟用量",
+          "基础月费",
+          "新增算力 / 超额费",
+          "月度总计",
+          "年化费用"
+        ],
+        "rows": [
+          ["Hex 可选算力（低配 $0.32/时）", "20 小时/月（1 实例）", "不含席位", "$6.40", "$6.40", "$76.80"],
+          ["Hex 可选算力（低配 $0.32/时）", "60 小时/月（1 实例）", "不含席位", "$19.20", "$19.20", "$230.40"],
+          ["Hex 可选算力（低配 $0.32/时）", "176 小时/月（1 实例）", "不含席位", "$56.32", "$56.32", "$675.84"],
+          ["Hex 可选算力（高配 $4.06/时）", "20 小时/月（1 实例）", "不含席位", "$81.20", "$81.20", "$974.40"],
+          ["Hex 可选算力（高配 $4.06/时）", "60 小时/月（1 实例）", "不含席位", "$243.60", "$243.60", "$2,923.20"],
+          ["Hex 可选算力（高配 $4.06/时）", "120 小时/月（1 实例）", "不含席位", "$487.20", "$487.20", "$5,846.40"],
+          ["Hex 可选算力（高配 $4.06/时）", "176 小时/月（1 实例）", "不含席位", "$714.56", "$714.56", "$8,574.72"],
+          ["Evidence Team 积分", "20,000 积分/月（内含）", "$2,500.00", "$0.00", "$2,500.00", "$30,000.00"],
+          ["Evidence Team 积分", "30,000 积分/月（+10k）", "$2,500.00", "$100.00", "$2,600.00", "$31,200.00"],
+          ["Evidence Team 积分", "50,000 积分/月（+30k）", "$2,500.00", "$300.00", "$2,800.00", "$33,600.00"],
+          ["Evidence Team 积分", "100,000 积分/月（+80k）", "$2,500.00", "$800.00", "$3,300.00", "$39,600.00"],
+          ["Evidence Team 积分", "200,000 积分/月（+180k）", "$2,500.00", "$1,800.00", "$4,300.00", "$51,600.00"]
+        ]
+      }
+    },
+    {
+      "heading": "七、仅询价语义层与分析查询引擎清单（目录共 28 款）",
+      "paragraphs": [
+        "绝大多数企业级语义层、数据湖查询引擎、实时 OLAP 存储和 AI 自然语言查数产品并不公布简单的按席位固定月价。它们往往按照集群核数与内存、计算积分、扫描数据量、虚拟仓库运行秒数或年度定制合同报价。在目录的 33 款语义层条目中，多达 28 款属于这一仅询价或无公开商业价分组。",
+        "我们坚决不编造任何推测价格，而是在下表中完整列出全部 28 款产品、所属子类别、已核实状态及招标询价时最关键的评估维度。需要注意它们内部的技术分工差异：纯语义指标层（dbt MetricFlow、AtScale、Honeydew、Boring Semantic Layer、Malloy、SDF Labs）部署在数仓之上；联邦与湖仓查询引擎（Denodo Platform、Starburst、Dremio、Trino、Presto、Databricks SQL、Microsoft Fabric、MotherDuck）跨存储执行 SQL；实时 OLAP 与时序引擎（ClickHouse Cloud、Firebolt、StarRocks、Apache Druid、Apache Pinot、Apache Kylin、Timescale、QuestDB、MonetDB、Citus Data）主打低延迟聚合；AI 语义查数层（Wren AI、Vanna AI、Zenlytic、Dot）侧重自然语言问答交互。",
+        "向这 28 家厂商发标时，务必提供完全一致的业务负载条件：高峰每秒并发查询数、每月存储与扫描 TB 量、热缓存保留天数、预计看板及接口调用规模、单点登录与私网专线需求，以及多可用区容灾是否会让节点费用乘以 2 倍或 3 倍。"
+      ],
+      "bullets": [
+        "零虚构价格保证：下表全部 28 款条目在 2026-12-25 核实结果中均为仅询价或无公开商业价。",
+        "隐藏捆绑采购成本：dbt MetricFlow、Databricks SQL 和 Microsoft Fabric 等方案通常需要搭配单独采购的底层平台积分、容量单位或云端开发席位。",
+        "社区软件与商业云区分：Trino、Presto、Apache Druid、Apache Pinot、Apache Kylin、StarRocks、Malloy 和 Boring Semantic Layer 具备免费开源社区版本，而厂商托管云与企业支持服务一般需按需求询价。"
+      ],
+      "table": {
+        "headers": [
+          "产品名称",
+          "细分类型",
+          "2026 已核实价格状态",
+          "招标询价核心关注维度",
+          "官方参考域名"
+        ],
+        "rows": [
+          ["dbt MetricFlow", "语义指标层", "仅询价 / 无公开价", "依赖的 dbt 方案等级、模型数量与接口配额", "getdbt.com/product/semantic-layer"],
+          ["AtScale", "语义指标层", "仅询价 / 无公开价", "企业定制合同、并发 BI 连接数、模型数量", "atscale.com"],
+          ["Honeydew", "语义指标层", "仅询价 / 无公开价", "数仓连接数、活跃分析师规模与管控附加项", "honeydew.ai"],
+          ["Boring Semantic Layer", "语义指标层", "仅询价 / 无公开价", "开源工具库，核算内部工程与数仓运行成本", "ibis-project.org"],
+          ["Malloy", "语义指标层", "仅询价 / 无公开价", "开源建模语言，核算托管与底层引擎算力", "malloydata.dev"],
+          ["SDF Labs", "语义指标层", "仅询价 / 无公开价", "工作区规模、自动构建次数及企业合规条款", "sdf.com"],
+          ["Denodo Platform", "数据联邦与虚拟化", "仅询价 / 无公开价", "CPU 核数授权、连接器包及高可用环境套数", "denodo.com"],
+          ["Starburst", "联邦湖仓 SQL", "仅询价 / 无公开价", "按时计算积分、企业版与云版差异及出网费", "starburst.io"],
+          ["Dremio", "联邦湖仓 SQL", "仅询价 / 无公开价", "引擎算力单位、表目录运维与企业支持等级", "dremio.com"],
+          ["MotherDuck", "云端分析引擎", "仅询价 / 无公开价", "无服务器 DuckDB 计算秒数、存储 GB 与席位", "motherduck.com"],
+          ["ClickHouse Cloud", "实时 OLAP", "仅询价 / 无公开价", "常驻内存与核数、存储容量、跨区流量费", "clickhouse.com"],
+          ["Firebolt", "云端分析引擎", "仅询价 / 无公开价", "按引擎节点在线时长、存储量与并发扩容", "firebolt.io"],
+          ["StarRocks", "实时 OLAP", "仅询价 / 无公开价", "自建运维成本与厂商托管集群报价对比", "starrocks.io"],
+          ["Apache Druid", "实时 OLAP", "仅询价 / 无公开价", "基础设施节点与运维人力（托管云按需询价）", "druid.apache.org"],
+          ["Apache Pinot", "实时 OLAP", "仅询价 / 无公开价", "基础设施节点与运维人力（托管云按需询价）", "pinot.apache.org"],
+          ["Apache Kylin", "实时 OLAP", "仅询价 / 无公开价", "预聚合构建算力与底层存储集群规模", "kylin.apache.org"],
+          ["Trino", "联邦湖仓 SQL", "仅询价 / 无公开价", "协调节点与工作节点规模及商业支持协议", "trino.io"],
+          ["Presto", "联邦湖仓 SQL", "仅询价 / 无公开价", "协调节点与工作节点规模及商业支持协议", "prestodb.io"],
+          ["Databricks SQL", "云端分析引擎", "仅询价 / 无公开价", "按区域区分的 DBU 单价叠加云主机与加速费", "databricks.com/product/databricks-sql"],
+          ["Microsoft Fabric", "云端分析引擎", "仅询价 / 无公开价", "容量单位（CU）、预留档位与统一存储计费", "microsoft.com/en-us/microsoft-fabric"],
+          ["Timescale", "时序 SQL 数据库", "仅询价 / 无公开价", "核数内存规格、压缩存储与高可用副本倍数", "tigerdata.com"],
+          ["QuestDB", "时序 SQL 数据库", "仅询价 / 无公开价", "实例规格、高读写存储及企业复制功能授权", "questdb.io"],
+          ["MonetDB", "列式分析数据库", "仅询价 / 无公开价", "商业支持订阅与社区自部署成本对比", "monetdb.org"],
+          ["Citus Data", "分布式 PostgreSQL", "仅询价 / 无公开价", "协调与工作节点配置及云端托管费用", "citusdata.com"],
+          ["Wren AI", "AI 语义查数", "仅询价 / 无公开价", "托管额度上限、大模型调用费与企业部署方式", "getwren.ai"],
+          ["Vanna AI", "AI 语义查数", "仅询价 / 无公开价", "托管接口配额、模型调用费与企业安全档位", "vanna.ai"],
+          ["Zenlytic", "AI 语义查数", "仅询价 / 无公开价", "企业席位与方案报价、AI 提问额度与实施费", "zenlytic.com"],
+          ["Dot", "AI 语义查数", "仅询价 / 无公开价", "工作区席位、查询体量及私有网络部署选项", "getdot.ai"]
+        ]
+      }
+    },
+    {
+      "heading": "八、仅询价 SQL 笔记本、桌面客户端与应用框架清单（目录共 22 款）",
+      "paragraphs": [
+        "在 SQL 笔记本目录的 35 款产品中，有 22 款在 2026-12-25 核实中未获得统一公开的商业美元单价。这组产品混合了三类完全不同的采购场景：第一类是免费或社区维护工具，实际成本体现在内部搭建与运维人力（JupyterLab、JupyterLite、Quarto、Polynote、Apache Zeppelin、Querybook、Tad、VisiData、Datasette、HoloViz Panel、Taipy、Solara）；第二类是通过销售定制报价的企业平台（Posit Connect、Databricks Notebooks、Nextjournal）；第三类是个人与团队版本区分较细、需逐页核对最新授权价的桌面 SQL 客户端或智能表格工具（DBeaver、JetBrains DataGrip、TablePlus、Beekeeper Studio、Quadratic、Causal、Coefficient）。",
+        "采购实践中最常见的浪费有两种：一是给仅需快速写本地 SQL 的工程师购买昂贵的云端笔记本协作席位；二是把需要命令行与容器配置的免费本地工具硬推给非技术业务人员。把团队按真实使用习惯拆分成三类人群——桌面 SQL 专职查询者、Python 与模型笔记本作者、业务电子表格使用者——往往比跟单一厂商争取 10% 的折扣更能省钱。",
+        "向上述 22 款工具发出评估前，请确认 5 个关键条款：数据库凭证保存在本地还是云端、是否支持 Git 版本控制与代码审查、定时运行任务是否另收费用、企业单点登录是否被限制在最高档，以及外包人员离场后席位能否立即回收转授。"
+      ],
+      "bullets": [
+        "零虚构价格保证：下表全部 22 款条目均标记为仅询价或无公开商业价，须以官方最新报价为准。",
+        "桌面工具控费原则：如果同事很少向外部共享交互报告，优先评估 DBeaver、DataGrip、TablePlus 或 Beekeeper Studio，避免长期为闲置的 36 至 75 美元云端编辑席位买单。",
+        "企业发布平台核价：评估 Posit Connect 和 Databricks Notebooks 时，必须将底层服务器托管、包依赖安全管控与算力配额一并写入年度总预算。"
+      ],
+      "table": {
+        "headers": [
+          "产品名称",
+          "细分类型",
+          "2026 已核实价格状态",
+          "采购核价核心问题",
+          "官方参考域名"
+        ],
+        "rows": [
+          ["JupyterLab", "笔记本环境", "仅询价 / 无公开价", "自建容器集群成本、统一登录认证与内核开销", "jupyter.org"],
+          ["JupyterLite", "浏览器笔记本", "仅询价 / 无公开价", "静态托管方案、浏览器内存上限与插件兼容", "jupyterlite.readthedocs.io"],
+          ["Posit Connect", "企业发布平台", "仅询价 / 无公开价", "记名用户数与并发执行进程授权报价", "posit.co"],
+          ["Quarto", "文档发布工具", "仅询价 / 无公开价", "自动构建时长、静态托管与团队权限封装", "quarto.org"],
+          ["Polynote", "多语言笔记本", "仅询价 / 无公开价", "Spark 集群运维、JVM 升级与内网安全控制", "polynote.org"],
+          ["Apache Zeppelin", "集群笔记本", "仅询价 / 无公开价", "解释器维护、查询集群资源与版本升级人力", "zeppelin.apache.org"],
+          ["Databricks Notebooks", "湖仓协作笔记本", "仅询价 / 无公开价", "工作区 DBU 消耗、加速组件与目录权限条款", "databricks.com/product/collaborative-notebooks"],
+          ["Nextjournal", "可复现笔记本", "仅询价 / 无公开价", "托管运行额度与私有工作区合同条款", "nextjournal.com"],
+          ["Quadratic", "代码电子表格", "仅询价 / 无公开价", "团队席位报价、AI 额度与多人协作限制", "quadratichq.com"],
+          ["Causal", "建模电子表格", "仅询价 / 无公开价", "组织与模型数量限制、财务系统连接费", "causal.app"],
+          ["Coefficient", "表格数仓同步", "仅询价 / 无公开价", "连接器数量、定时刷新行数上限与团队席位", "coefficient.io"],
+          ["Querybook", "开源 SQL 工作台", "仅询价 / 无公开价", "容器部署成本、表结构同步与身份认证对接", "querybook.org"],
+          ["DBeaver", "桌面 SQL 客户端", "仅询价 / 无公开价", "社区版与专业企业版报价及数据库驱动覆盖", "dbeaver.io"],
+          ["JetBrains DataGrip", "桌面 SQL 工具", "仅询价 / 无公开价", "企业商业授权与个人授权价格及续费规则", "jetbrains.com/datagrip/"],
+          ["TablePlus", "桌面 SQL 客户端", "仅询价 / 无公开价", "按人或设备授权、团队同步及更新维护周期", "tableplus.com"],
+          ["Beekeeper Studio", "桌面 SQL 客户端", "仅询价 / 无公开价", "社区版与付费团队版功能边界及驱动列表", "beekeeperstudio.io"],
+          ["Tad", "桌面表格查看器", "仅询价 / 无公开价", "本地大型表格与 DuckDB 文件查看，无云费", "tadviewer.com"],
+          ["VisiData", "终端数据探索器", "仅询价 / 无公开价", "命令行快捷键培训成本与本地文件安全规则", "visidata.org"],
+          ["Datasette", "SQLite 发布工具", "仅询价 / 无公开价", "容器托管成本、插件安全审查与只读鉴权", "datasette.io"],
+          ["HoloViz Panel", "Python 数据应用", "仅询价 / 无公开价", "应用服务器规格、实时连接并发与认证代理", "panel.holoviz.org"],
+          ["Taipy", "Python 数据应用", "仅询价 / 无公开价", "社区版与企业支持版差异及多用户扩容方式", "taipy.io"],
+          ["Solara", "Python 数据应用", "仅询价 / 无公开价", "服务器内存估算、会话状态管理与支持等级", "solara.dev"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么小团队采购 Cube 时，算力费经常比开发者席位费还高？",
+      "a": "Cube 在席位费（Starter $40/开发者/月，Premium $80/开发者/月）之外，还要对集群部署收 $0.60–$1.20/小时，并对接口实例收 $0.15/小时。哪怕只运行最低配 $0.75/小时全天候生产环境（每月 730 小时），算力费就达到每月 $547.50（每年 $6,570.00），接近 8 位 Starter 开发者席位费（$320/月）的 1.7 倍。"
+    },
+    {
+      "q": "Rill Data 从 20 个席位增加到 21 个席位时，费用会发生什么变化？",
+      "a": "依据已核实的公开价目表，Rill Data Starter 档最高支持 20 席位（及 3 个项目），单价 $20/席位/月，合计 $400/月。新增第 21 个席位后，全部席位须整体升入 Growth 档，单价 $30/席位/月，席位月费跳升至 $630/月，单月骤增 $230（另加 $0.15/单元小时算力费）。"
+    },
+    {
+      "q": "团队达到多少付费编辑时，Evidence Team（$2,500/月）会比按编辑收费的笔记本更便宜？",
+      "a": "仅比较基础席位费（未计 Hex 可选算力或 Evidence 积分超额），Evidence Team 会在 34 位编辑起低于 Hex Team（$75/编辑），在 52 位编辑起低于 Deepnote Team 月付或 Count Pro（$49/编辑），在 65 位编辑起低于 Deepnote Team 年付（$39/编辑），在 70 位编辑起低于 Hex Pro 或 PopSQL Business（$36/编辑），在 132 位编辑起低于 PopSQL Premium（$19/编辑）。"
+    },
+    {
+      "q": "Evidence 每月 $2,500 的固定费是否包含无限构建与刷新次数？",
+      "a": "不包含。Evidence Team 虽然不限制用户人数，但每月仅包含 20,000 积分额度，超出部分按每积分 $0.01 计费。月消耗达 100,000 积分时须加付 $800/月（总计 $3,300/月，年化 $39,600）；达到 200,000 积分时须加付 $1,800/月（总计 $4,300/月，年化 $51,600）。"
+    },
+    {
+      "q": "Hex 的 $36 与 $75 编辑席位费是否已包含大规格算力？",
+      "a": "不包含。Hex 对额外选配的大规格算力按分钟计费，折合每小时 $0.32 至 $4.06。只执行轻量 SQL 的团队附加费用接近零；但若使用 $4.06/小时的高配规格，单个实例每月运行 120 小时就会多出 $487.20。"
+    },
+    {
+      "q": "Deepnote 选择年付比月付能省多少钱？",
+      "a": "Deepnote Team 年付为 $39/编辑/月，月付为 $49/编辑/月，年付每位编辑每月节省 $10（约 20.4%）。以 15 位编辑为例，年付全年合计 $7,020，月付全年合计 $8,820，一年可省 $1,800。"
+    },
+    {
+      "q": "QueryStreams 能否替代 Cube 或 Rill Data 承担企业级语义层？",
+      "a": "在大规模低延迟分析场景下不能替代。QueryStreams 已核实的公开档位侧重轻量级数据抽取，Free 档上限 5 MB/月，Personal 档（$15/月）上限 25 MB/月，Business 与 Enterprise 分别从 $50/月与 $250/月起。需要高并发缓存与 API 服务的团队应优先评估 Cube、Rill Data 或询价类查询引擎。"
+    },
+    {
+      "q": "为什么本指南把 68 款产品中的 50 款都标为仅询价而没有给出估算价？",
+      "a": "因为 PivotSkimmer 绝不编造厂商价格。企业级语义层、云数仓、AI 自然语言查数以及商业桌面客户端通常按可变算力、存储分层、定制合同或动态报价器计价。正确的采购做法是向各厂商提供统一的负载清单，索取书面报价单。"
+    },
+    {
+      "q": "只读业务人员是否会被 SQL 笔记本厂商计入付费席位？",
+      "a": "取决于各家角色定义。Hex、Deepnote、Count 和 PopSQL 的已核实付费档均按编辑收费，编辑人数远少于读者时非常划算；Rows 按全员用户收费（Plus 年付 $6/用户，Pro $79 加 $8/用户），若要面向全公司广泛分享，需关注 Evidence 不限人数方案或开源替代项。"
+    },
+    {
+      "q": "预算有限时如何评估这两类目录里的开源替代品？",
+      "a": "这 68 款产品中包含 9 个免授权费开源仓库：Rill OSS、DuckDB、Deepnote OSS、Evidence OSS、Streamlit、Gradio、marimo、PyGWalker 和 SQLPage。虽无软件许可费，仍应把云服务器、数据库安全、单点登录配置、版本升级和日常维护人力计入总预算，详见配套的 2026 年开源 BI 与可视化审查指南。"
+    }
+  ],
+  "sources": [
+    { "label": "Cube 官方定价", "url": "https://cube.dev/pricing" },
+    { "label": "Rill Data 官方定价", "url": "https://www.rilldata.com/pricing" },
+    { "label": "QueryStreams 官方定价", "url": "https://www.querystreams.com/pricing" },
+    { "label": "Hex 官方定价", "url": "https://hex.tech/pricing/" },
+    { "label": "Deepnote 官方定价", "url": "https://deepnote.com/pricing" },
+    { "label": "Count 官方定价", "url": "https://count.co/pricing" },
+    { "label": "PopSQL 官方定价", "url": "https://popsql.com/pricing" },
+    { "label": "Rows 官方定价", "url": "https://rows.com/pricing" },
+    { "label": "Evidence 官方定价", "url": "https://evidence.dev/pricing" },
+    { "label": "Rill OSS GitHub 仓库", "url": "https://github.com/rilldata/rill" },
+    { "label": "DuckDB GitHub 仓库", "url": "https://github.com/duckdb/duckdb" },
+    { "label": "Deepnote OSS GitHub 仓库", "url": "https://github.com/deepnote/deepnote" },
+    { "label": "Evidence OSS GitHub 仓库", "url": "https://github.com/evidence-dev/evidence" },
+    { "label": "Streamlit GitHub 仓库", "url": "https://github.com/streamlit/streamlit" },
+    { "label": "Gradio GitHub 仓库", "url": "https://github.com/gradio-app/gradio" },
+    { "label": "marimo GitHub 仓库", "url": "https://github.com/marimo-team/marimo" },
+    { "label": "PyGWalker GitHub 仓库", "url": "https://github.com/kanaries/pygwalker" },
+    { "label": "SQLPage GitHub 仓库", "url": "https://github.com/sqlpage/SQLPage" },
+    { "label": "dbt MetricFlow 产品页", "url": "https://www.getdbt.com/product/semantic-layer" },
+    { "label": "AtScale 官网", "url": "https://www.atscale.com" },
+    { "label": "Databricks SQL 产品页", "url": "https://www.databricks.com/product/databricks-sql" },
+    { "label": "Microsoft Fabric 产品页", "url": "https://www.microsoft.com/en-us/microsoft-fabric" },
+    { "label": "ClickHouse Cloud 官网", "url": "https://clickhouse.com" },
+    { "label": "MotherDuck 官网", "url": "https://motherduck.com" },
+    { "label": "Starburst 官网", "url": "https://www.starburst.io" },
+    { "label": "Dremio 官网", "url": "https://www.dremio.com" },
+    { "label": "Denodo Platform 官网", "url": "https://www.denodo.com" },
+    { "label": "Honeydew 官网", "url": "https://honeydew.ai" },
+    { "label": "Boring Semantic Layer (Ibis)", "url": "https://ibis-project.org" },
+    { "label": "Malloy 官网", "url": "https://www.malloydata.dev" },
+    { "label": "SDF Labs 官网", "url": "https://www.sdf.com" },
+    { "label": "Firebolt 官网", "url": "https://www.firebolt.io" },
+    { "label": "StarRocks 官网", "url": "https://www.starrocks.io" },
+    { "label": "Apache Druid 官网", "url": "https://druid.apache.org" },
+    { "label": "Apache Pinot 官网", "url": "https://pinot.apache.org" },
+    { "label": "Apache Kylin 官网", "url": "https://kylin.apache.org" },
+    { "label": "Trino 官网", "url": "https://trino.io" },
+    { "label": "Presto 官网", "url": "https://prestodb.io" },
+    { "label": "Timescale (Tiger Data) 官网", "url": "https://www.tigerdata.com" },
+    { "label": "QuestDB 官网", "url": "https://questdb.io" },
+    { "label": "MonetDB 官网", "url": "https://www.monetdb.org" },
+    { "label": "Citus Data 官网", "url": "https://www.citusdata.com" },
+    { "label": "Wren AI 官网", "url": "https://www.getwren.ai" },
+    { "label": "Vanna AI 官网", "url": "https://vanna.ai" },
+    { "label": "Zenlytic 官网", "url": "https://zenlytic.com" },
+    { "label": "Dot 官网", "url": "https://www.getdot.ai" },
+    { "label": "JupyterLab 官网", "url": "https://jupyter.org" },
+    { "label": "JupyterLite 文档", "url": "https://jupyterlite.readthedocs.io" },
+    { "label": "Posit 官网", "url": "https://posit.co" },
+    { "label": "Quarto 官网", "url": "https://quarto.org" },
+    { "label": "Polynote 官网", "url": "https://polynote.org" },
+    { "label": "Apache Zeppelin 官网", "url": "https://zeppelin.apache.org" },
+    { "label": "Databricks Notebooks 产品页", "url": "https://www.databricks.com/product/collaborative-notebooks" },
+    { "label": "Nextjournal 官网", "url": "https://nextjournal.com" },
+    { "label": "Quadratic 官网", "url": "https://quadratichq.com" },
+    { "label": "Causal 官网", "url": "https://www.causal.app" },
+    { "label": "Coefficient 官网", "url": "https://coefficient.io" },
+    { "label": "Querybook 官网", "url": "https://www.querybook.org" },
+    { "label": "DBeaver 官网", "url": "https://dbeaver.io" },
+    { "label": "JetBrains DataGrip 官网", "url": "https://www.jetbrains.com/datagrip/" },
+    { "label": "TablePlus 官网", "url": "https://tableplus.com" },
+    { "label": "Beekeeper Studio 官网", "url": "https://www.beekeeperstudio.io" },
+    { "label": "Tad 官网", "url": "https://www.tadviewer.com" },
+    { "label": "VisiData 官网", "url": "https://www.visidata.org" },
+    { "label": "Datasette 官网", "url": "https://datasette.io" },
+    { "label": "HoloViz Panel 官网", "url": "https://panel.holoviz.org" },
+    { "label": "Taipy 官网", "url": "https://taipy.io" },
+    { "label": "Solara 官网", "url": "https://solara.dev" }
+  ]
+}

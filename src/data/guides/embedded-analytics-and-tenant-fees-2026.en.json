@@ -1,0 +1,865 @@
+{
+  "slug": "embedded-analytics-and-tenant-fees-2026",
+  "title": "Embedded Analytics and Multi-Tenant Fee Guide 2026: Viewer Packs, Load Billing, and Agency Reporting Costs",
+  "subtitle": "Verified 2026 USD rate cards for SaaS customer-facing embedded BI, metered API and load billing, multi-client KPI reporting platforms, quote-only suites, and open-source visualization libraries.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational comparison only. All USD rates reflect publicly visible vendor pricing pages checked on 2026-12-25 and may change without notice, exclude sales tax, VAT, cloud hosting, warehouse compute, data egress, and negotiated enterprise agreements. This guide does not constitute financial audit certification, SOC 2, HIPAA, or GDPR compliance attestation, legal advice, or statutory reporting guidance. Verify live pricing, data residency, and contractual obligations directly with each vendor before signing.",
+  "sections": [
+    {
+      "heading": "1. Executive Summary: Three Distinct External Reporting Economies",
+      "paragraphs": [
+        "Budgeting analytics meant for external customers, partners, or agency clients is fundamentally different from buying internal BI seats. Internal dashboards usually serve dozens or a few hundred employees on predictable headcount curves. External reporting multiplies quickly across tenant accounts, unpredictable seasonal traffic spikes, and white-label client workspaces—where a mischosen billing metric can turn a successful product launch into a gross-margin squeeze.",
+        "Across the PivotSkimmer catalog as of 2026-12-25, the embedded-analytics category lists 36 products (only 3 with published USD pricing, 6 verified open-source visualization repositories, and 27 quote-only platforms or charting SDKs), while the kpi-reporting category lists 40 platforms (7 with published USD pricing and 33 quote-only). In addition, three internal/semantic platforms publish standalone embedded pricing lines verified in our snapshot: Preset embedded viewer licenses ($500/mo for 50 viewers), Lightdash's embed add-on (1,000 free loads, then $0.05/load or $790/mo for 100k loads on top of Cloud Pro $3,000/mo), and Rill Data embedded analytics ($500/mo for up to 100 active embedded seats plus $0.15/unit-hr compute).",
+        "Table 1 brings together all 13 verified 2026 external-reporting rate cards spanning three economic models: SaaS embedded BI priced by external user or unlimited application, usage-metered embedding priced by API calls, dashboard loads, or compute unit-hours, and agency/multi-client KPI reporting priced by client workspace or dashboard count. Every quote-only vendor in both categories is cataloged separately in Section 6 with zero fabricated price estimates."
+      ],
+      "bullets": [
+        "Three core external billing units dominate 2026 pricing: external user/viewer packs (Bold BI, Preset), metered loads/API calls/compute (Lightdash, Quill, Rill Data), and client/dashboard bundles (AgencyAnalytics, Oviond, Databox, Geckoboard, Klipfolio, DashThis, Cyfe).",
+        "Catalog coverage audited on 2026-12-25: 36 embedded-analytics entries + 40 kpi-reporting entries = 76 external reporting and KPI listings, complemented by 3 verified cross-category embed add-ons.",
+        "DataBrain Solo ($31/mo annual, $39/mo monthly on one data source) supplies the lowest verified entry price for early SaaS prototyping before multi-source production expansion.",
+        "AgencyAnalytics ($20/client/mo annual) and Oviond ($790/yr flat for up to 10 client accounts) establish clear public benchmarks for marketing and consulting agencies billing monthly retainers."
+      ],
+      "table": {
+        "headers": [
+          "Vendor / Offering",
+          "Category",
+          "External Billing Unit",
+          "Verified Annual Rate (USD)",
+          "Verified Monthly Rate (USD)",
+          "Included Allowance & Key Conditions"
+        ],
+        "rows": [
+          [
+            "Bold BI (Self-Hosted)",
+            "Embedded BI",
+            "Base + extra user",
+            "$499.00/mo + $3.00/extra user",
+            "$499.00/mo + $3.00/extra user",
+            "Includes first 100 users. Buyer hosts infrastructure, backups, TLS, and upgrades."
+          ],
+          [
+            "Bold BI (Hosted Team)",
+            "Embedded BI",
+            "Base + extra user",
+            "$999.00/mo + $5.00/extra user",
+            "$999.00/mo + $5.00/extra user",
+            "Includes first 100 users on vendor-managed hosting."
+          ],
+          [
+            "Bold BI (Application)",
+            "Embedded BI",
+            "Flat unlimited app",
+            "$1,999.00/mo ($23,988/yr)",
+            "$1,999.00/mo ($23,988/yr)",
+            "Unlimited users within application tier per verified 2026 snapshot."
+          ],
+          [
+            "DataBrain (Solo)",
+            "Embedded BI",
+            "Flat starter tier",
+            "$31.00/mo ($372/yr)",
+            "$39.00/mo ($468/yr)",
+            "Limited to one data source. Confirm multi-tenant upgrade pricing directly."
+          ],
+          [
+            "Quill",
+            "Embedded BI",
+            "Flat API-call tier",
+            "$200.00/mo Starter; $1,000.00/mo Pro",
+            "$200.00/mo Starter; $1,000.00/mo Pro",
+            "Starter covers up to 30,000 API calls/mo. Pro lists $1,000/mo."
+          ],
+          [
+            "Preset (Embedded Viewers)",
+            "Cross-category add-on",
+            "50-viewer pack",
+            "$500.00/mo per 50 viewers",
+            "$500.00/mo per 50 viewers",
+            "Effective $10.00/viewer/mo in 50-seat increments; separate internal team seats apply."
+          ],
+          [
+            "Lightdash (Embed Add-On)",
+            "Cross-category add-on",
+            "Load-based + base",
+            "$0.05/load (>1k free) or $790/mo (100k)",
+            "$0.05/load (>1k free) or $790/mo (100k)",
+            "Requires Cloud Pro base from $3,000/mo (unlimited users). HIPAA BAA add-on $490/mo."
+          ],
+          [
+            "Rill Data (Embedded)",
+            "Cross-category add-on",
+            "Active seat + compute",
+            "$500.00/mo + $0.15/unit-hr",
+            "$500.00/mo + $0.15/unit-hr",
+            "Covers up to 100 active embedded seats. Compute metered separately."
+          ],
+          [
+            "AgencyAnalytics",
+            "KPI / Agency",
+            "Per client account",
+            "$20.00/client/mo",
+            "20% annual discount noted",
+            "Linear per-client pricing on annual billing; verify exact non-discounted monthly rate live."
+          ],
+          [
+            "Oviond",
+            "KPI / Agency",
+            "Flat 10-client tier",
+            "$790.00/yr (~$65.83/mo)",
+            "$79.00/mo ($948/yr)",
+            "Covers up to 10 client accounts. Additional clients require upgrade or quote."
+          ],
+          [
+            "Databox",
+            "KPI / Agency",
+            "Flat / Agency packs",
+            "$399.00/mo ($4,788/yr)",
+            "$499.00/mo ($5,988/yr)",
+            "Agency plan starts from $79/mo annual plus account packs (pack rate not printed)."
+          ],
+          [
+            "Geckoboard",
+            "KPI / Reporting",
+            "Tier + add-ons",
+            "$79/mo Essentials; $319/mo Performance",
+            "Annual rates verified",
+            "Extra dashboards $24/mo; extra editors $20/mo on Essentials."
+          ],
+          [
+            "Klipfolio / DashThis / Cyfe",
+            "KPI / Reporting",
+            "Flat dashboard tiers",
+            "Klipfolio $120–$310; DashThis $44–$139; Cyfe $29–$119",
+            "Klipfolio $140–$350; DashThis $54–$164",
+            "Dashboard, data source, and user limits vary sharply across each tier (see Table 5)."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. External User-Count Scaling: Bold BI vs. Preset Embedded Viewer Packs",
+      "paragraphs": [
+        "When a B2B SaaS vendor embeds dashboards inside a customer portal, active external logins expand far faster than internal staff count. Table 2 models six external user milestones—50, 100, 200, 500, 1,000, and 2,500 external users—comparing Bold BI's three verified tiers against Preset's $500/mo 50-viewer packs.",
+        "Look closely at the exact crossover math inside Bold BI itself. Bold BI Self-Hosted charges $499/mo for the first 100 users plus $3 per additional user. Setting $499 + 3(u - 100) equal to the $1,999/mo Unlimited Application flat rate gives exactly 600 users: at 600 users both cost $1,999/mo ($23,988/yr), and at 601 users Self-Hosted hits $2,002/mo. Bold BI Hosted Team charges $999/mo for the first 100 users plus $5 per additional user; setting $999 + 5(u - 100) equal to $1,999/mo hits break-even at exactly 300 users ($1,999/mo). Meanwhile, choosing Self-Hosted over Hosted Team saves $500/mo at 100 users, widening by $2 for every additional user ($700/mo at 200 users, $1,300/mo at 500 users), though buyers must offset those savings against cloud server hosting and engineering upkeep.",
+        "Preset's embedded viewer pricing behaves differently: packs start at $500/mo for 50 viewers, equating to $10.00/viewer/mo whenever packs are fully utilized. That makes Preset attractive at exactly 50 external viewers ($500/mo, matching Bold BI Self-Hosted at $499/mo and halving Bold BI Hosted Team at $999/mo)—especially for teams already running Apache Superset internally. Once external logins exceed 100 viewers, however, linear 50-pack jumps diverge sharply from Bold BI's flat $1,999/mo Application cap: at 500 viewers Preset reaches $5,000/mo ($60,000/yr), at 1,000 viewers $10,000/mo ($120,000/yr), and at 2,500 viewers $25,000/mo ($300,000/yr)—over twelve times Bold BI Unlimited's $23,988/yr. Note that Preset's figures exclude internal creator seats (free up to 5 users, or $20/$25 per user thereafter)."
+      ],
+      "bullets": [
+        "Bold BI Hosted Team reaches break-even with Bold BI Unlimited Application at exactly 300 external users ($1,999/mo).",
+        "Bold BI Self-Hosted reaches break-even with Bold BI Unlimited Application at exactly 600 external users ($1,999/mo).",
+        "Preset's 50-viewer pack increment creates step-function idle waste if a product sits at 55 viewers (requiring 2 packs = $1,000/mo, or $18.18 effective per viewer).",
+        "Always check whether Bold BI's Unlimited Application tier ($1,999/mo) is self-hosted or vendor-hosted in your final quote, plus whether multi-region failover carries an extra fee."
+      ],
+      "table": {
+        "headers": [
+          "External User Count",
+          "Bold BI Self-Hosted ($499 + $3/u >100)",
+          "Bold BI Hosted Team ($999 + $5/u >100)",
+          "Bold BI Unlimited App (Flat)",
+          "Preset Viewer Packs ($500 / 50u)",
+          "Preset Annualized Cost (USD/yr)"
+        ],
+        "rows": [
+          [
+            "50 users",
+            "$499/mo ($5,988/yr)",
+            "$999/mo ($11,988/yr)",
+            "$1,999/mo ($23,988/yr)",
+            "$500/mo (1 pack; $10.00/u)",
+            "$6,000/yr"
+          ],
+          [
+            "100 users",
+            "$499/mo ($5,988/yr)",
+            "$999/mo ($11,988/yr)",
+            "$1,999/mo ($23,988/yr)",
+            "$1,000/mo (2 packs; $10.00/u)",
+            "$12,000/yr"
+          ],
+          [
+            "200 users",
+            "$799/mo ($9,588/yr)",
+            "$1,499/mo ($17,988/yr)",
+            "$1,999/mo ($23,988/yr)",
+            "$2,000/mo (4 packs; $10.00/u)",
+            "$24,000/yr"
+          ],
+          [
+            "500 users",
+            "$1,699/mo ($20,388/yr)",
+            "$2,999/mo ($35,988/yr)",
+            "$1,999/mo ($23,988/yr)",
+            "$5,000/mo (10 packs; $10.00/u)",
+            "$60,000/yr"
+          ],
+          [
+            "1,000 users",
+            "$3,199/mo ($38,388/yr)",
+            "$5,499/mo ($65,988/yr)",
+            "$1,999/mo ($23,988/yr)",
+            "$10,000/mo (20 packs; $10.00/u)",
+            "$120,000/yr"
+          ],
+          [
+            "2,500 users",
+            "$7,699/mo ($92,388/yr)",
+            "$12,999/mo ($155,988/yr)",
+            "$1,999/mo ($23,988/yr)",
+            "$25,000/mo (50 packs; $10.00/u)",
+            "$300,000/yr"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Usage-Based Embedding: Dashboard Loads, API Calls, and Compute",
+      "paragraphs": [
+        "Some SaaS teams prefer not to pay for dormant external user logins that sign in once a quarter. Usage-based embedded pricing solves the dormant-seat problem by charging for dashboard loads, API calls, or active seat compute—at the cost of introducing traffic-spike volatility if caching or client polling is poorly configured.",
+        "Lightdash's embed add-on is a textbook example. On top of Cloud Pro ($3,000/mo with unlimited internal users), teams receive 1,000 free embed loads per month, then pay $0.05 per additional load, or opt into a $790/mo flat bundle covering 100,000 loads. Setting (loads - 1,000) x $0.05 equal to $790 yields an exact break-even point of 16,800 monthly loads: at 16,800 loads both pay-as-you-go and the flat pack equal $790.00 (total $3,790/mo with Cloud Pro). Beyond 16,800 loads, switching to the $790/mo pack avoids runaway invoices: at 100,000 monthly loads, pay-as-you-go reaches $4,950/mo for the add-on alone ($7,950/mo total), whereas the flat pack saves $4,160 every single month ($49,920/yr). Table 3 details each volume step alongside the optional $490/mo HIPAA BAA.",
+        "Quill prices embedded BI by API calls instead of user seats: Starter costs $200/mo for up to 30,000 API calls/mo ($0.0067 per call at full utilization), stepping up to Pro at $1,000/mo ($12,000/yr). Always verify during POC how many API calls a single multi-chart page triggers—if one customer opening a dashboard fires 6 widget queries plus 1 filter request (7 API calls), 30,000 API calls sustain roughly 4,285 dashboard opens per month before requiring Pro. Rill Data approaches usage billing from a third angle: $500/mo covers up to 100 active embedded seats (note active, not provisioned), plus compute metered at $0.15/unit-hr. Table 4 models 0 to 2,160 unit-hours per month (equivalent to 0 through 3 always-on single-unit instances running 720 hours each month)."
+      ],
+      "bullets": [
+        "Lightdash exact load crossover: 1,000 + ($790 / $0.05) = 16,800 loads per month. Above 16,800 loads, always buy the $790/mo 100k pack.",
+        "Check refresh-loop hygiene: an automated browser polling dashboard data every 60 seconds generates 1,440 loads per open tab per day—destroying pay-as-you-go budgets overnight.",
+        "Quill's $200/mo Starter tier covers up to 30,000 API calls/mo; multi-widget pages multiply calls per screen view, so measure actual backend call counts during staging tests.",
+        "Rill Data bills active embedded seats (100 included for $500/mo) plus compute ($0.15/unit-hr), keeping seasonal tenant portals predictable when idle instances scale down."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Embed Loads",
+          "Lightdash PAYG Add-On ($0.05 >1k)",
+          "Lightdash 100k Pack (Flat)",
+          "Total w/ Cloud Pro ($3,000) — Optimal Choice",
+          "Total Optimal + HIPAA BAA ($490)",
+          "Monthly Savings vs. PAYG"
+        ],
+        "rows": [
+          [
+            "1,000 loads",
+            "$0.00",
+            "$790.00",
+            "$3,000.00/mo ($36,000/yr)",
+            "$3,490.00/mo",
+            "Use PAYG (saves $790)"
+          ],
+          [
+            "5,000 loads",
+            "$200.00",
+            "$790.00",
+            "$3,200.00/mo ($38,400/yr)",
+            "$3,690.00/mo",
+            "Use PAYG (saves $590)"
+          ],
+          [
+            "10,000 loads",
+            "$450.00",
+            "$790.00",
+            "$3,450.00/mo ($41,400/yr)",
+            "$3,940.00/mo",
+            "Use PAYG (saves $340)"
+          ],
+          [
+            "16,800 loads (tie)",
+            "$790.00",
+            "$790.00",
+            "$3,790.00/mo ($45,480/yr)",
+            "$4,280.00/mo",
+            "$0.00 exact break-even"
+          ],
+          [
+            "20,000 loads",
+            "$950.00",
+            "$790.00",
+            "$3,790.00/mo ($45,480/yr)",
+            "$4,280.00/mo",
+            "Pack saves $160.00/mo"
+          ],
+          [
+            "50,000 loads",
+            "$2,450.00",
+            "$790.00",
+            "$3,790.00/mo ($45,480/yr)",
+            "$4,280.00/mo",
+            "Pack saves $1,660.00/mo"
+          ],
+          [
+            "100,000 loads",
+            "$4,950.00",
+            "$790.00",
+            "$3,790.00/mo ($45,480/yr)",
+            "$4,280.00/mo",
+            "Pack saves $4,160.00/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Rill Data Compute Modeling and Active-Seat Economics",
+      "paragraphs": [
+        "Unlike traditional dashboard builders that query a cloud warehouse live on every click, Rill Data combines an operational semantic engine with embedded metrics views. Its verified 2026 embedded plan separates access fees ($500/mo for up to 100 active embedded seats) from infrastructure compute ($0.15 per unit-hour). That separation matters because two SaaS vendors with the exact same 80 active customer seats can incur sharply different monthly bills depending on whether their metrics run 4 hours a day during business hours or stay warm 24/7 across global time zones.",
+        "Table 4 illustrates six monthly compute usage profiles assuming 100 or fewer active embedded seats. Notice how affordable Rill stays relative to linear seat-pack pricing: even running 2 full compute units continuously around the clock (1,440 unit-hours/mo = $216.00 compute) totals $716.00/mo ($8,592/yr)—below Preset's $1,000/mo for 100 viewers and below Bold BI Hosted Team's $999/mo for 100 users, while slightly above Bold BI Self-Hosted's $499/mo before server hosting costs. Teams expecting more than 100 active embedded seats should request a written tier quote covering additional active-seat blocks plus autoscaling caps."
+      ],
+      "bullets": [
+        "0 unit-hrs represents base licensing floor only; production workloads always incur positive compute hours.",
+        "720 unit-hrs equals exactly one continuous unit-month (24 hours x 30 days) at $108.00/mo.",
+        "2,160 unit-hrs equals three continuous unit-months at $324.00/mo, keeping total spend at $824.00/mo ($9,888/yr).",
+        "Confirm whether internal developer/analyst seats (Starter $20/seat/mo up to 20 seats / 3 projects; Growth $30/seat/mo up to 100 seats) stack on top of the $500/mo embedded line."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Compute Usage",
+          "Representative Runtime Pattern",
+          "Compute Charge ($0.15/unit-hr)",
+          "Embedded Base (<=100 Active Seats)",
+          "Total Monthly Cost (USD)",
+          "Annualized Cost (USD/yr)"
+        ],
+        "rows": [
+          [
+            "0 unit-hrs/mo",
+            "Base fee floor (no runtime)",
+            "$0.00",
+            "$500.00",
+            "$500.00",
+            "$6,000.00"
+          ],
+          [
+            "100 unit-hrs/mo",
+            "Burst / business-day pilot (~3.3 hrs/day)",
+            "$15.00",
+            "$500.00",
+            "$515.00",
+            "$6,180.00"
+          ],
+          [
+            "300 unit-hrs/mo",
+            "Single unit, 10 hrs/day active schedule",
+            "$45.00",
+            "$500.00",
+            "$545.00",
+            "$6,540.00"
+          ],
+          [
+            "720 unit-hrs/mo",
+            "1 continuous unit (24 x 30)",
+            "$108.00",
+            "$500.00",
+            "$608.00",
+            "$7,296.00"
+          ],
+          [
+            "1,440 unit-hrs/mo",
+            "2 continuous units (redundancy or scale)",
+            "$216.00",
+            "$500.00",
+            "$716.00",
+            "$8,592.00"
+          ],
+          [
+            "2,160 unit-hrs/mo",
+            "3 continuous units (multi-region/heavy load)",
+            "$324.00",
+            "$500.00",
+            "$824.00",
+            "$9,888.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Multi-Client KPI and Agency Reporting Platforms",
+      "paragraphs": [
+        "Marketing agencies, fractional CFO firms, and SaaS customer-success consultancies rarely need SQL-level embedded iframes. They need white-label multi-client portals that pull ad spend, CRM pipelines, and web analytics automatically every morning. Across the 40 kpi-reporting entries in PivotSkimmer's 2026 catalog, 7 vendors publish verifiable USD rate cards—split between per-client plans (AgencyAnalytics), flat multi-client bundles (Oviond), and dashboard-capped KPI suites (Geckoboard, Databox, Klipfolio, DashThis, and Cyfe).",
+        "Comparing AgencyAnalytics against Oviond reveals a sharp crossover at 4 client accounts. AgencyAnalytics charges $20 per client per month billed annually ($240/client/yr; pricing page notes a 20% annual discount). Oviond offers a flat $790/yr annual fee (~$65.83/mo) or $79/mo monthly covering up to 10 client accounts. At 1 to 3 clients, AgencyAnalytics is cheaper ($240 to $720/yr versus $790/yr). Starting at 4 clients, Oviond pulls ahead ($790/yr versus $960/yr). At exactly 10 clients, AgencyAnalytics costs $2,400/yr while Oviond remains $790/yr—saving $1,610/yr (67.1%). Above 10 clients, buyers must confirm Oviond's extra-client tier directly, while AgencyAnalytics scales linearly ($4,800/yr at 20 clients, $12,000/yr at 50 clients, $24,000/yr at 100 clients).",
+        "Table 5 also captures verified annual-versus-monthly discounts across every KPI and starter embedded vendor publishing both billing cycles. Savings span 11.4% (Klipfolio Team) to 20.5% (DataBrain Solo)—worth locking in once client templates stabilize."
+      ],
+      "bullets": [
+        "Geckoboard Essentials starts at $79/mo annual; incremental sprawl gets expensive fast if extra dashboards ($24/mo each) and extra editors ($20/mo each) pile up—five extra dashboards plus two editors add $160/mo ($1,920/yr), narrowing the gap to Performance ($319/mo).",
+        "Cyfe Premier ($119/mo for 20 dashboards and unlimited users) is one of the few verified low-cost KPI tiers that explicitly includes unlimited team users.",
+        "Databox publishes $399/mo annual ($499/mo monthly) for its standard tier alongside an Agency plan from $79/mo annual plus account packs; obtain pack prices in writing before budgeting 20+ clients.",
+        "DashThis Individual ($44/mo annual, 3 dashboards) and Professional ($139/mo annual, 15 sources) as well as Klipfolio Base/Grow/Team reward agencies that standardize one reusable dashboard per client rather than building bespoke views."
+      ],
+      "table": {
+        "headers": [
+          "Vendor & Plan",
+          "Verified Annual Rate (Monthly Equiv.)",
+          "Verified Monthly Rate",
+          "Annual Savings (USD/yr)",
+          "Discount (%)",
+          "Verified Capacity / Multi-Client Notes"
+        ],
+        "rows": [
+          [
+            "DataBrain Solo (Embedded)",
+            "$31.00/mo ($372.00/yr)",
+            "$39.00/mo ($468.00/yr)",
+            "$96.00/yr",
+            "20.5%",
+            "1 data source; verify multi-tenant expansion tiers."
+          ],
+          [
+            "Databox Standard",
+            "$399.00/mo ($4,788.00/yr)",
+            "$499.00/mo ($5,988.00/yr)",
+            "$1,200.00/yr",
+            "20.0%",
+            "Agency plan starts from $79/mo annual + account packs (pack rate unprinted)."
+          ],
+          [
+            "DashThis Individual",
+            "$44.00/mo ($528.00/yr)",
+            "$54.00/mo ($648.00/yr)",
+            "$120.00/yr",
+            "18.5%",
+            "3 dashboards; suited to solo marketers or boutique firms."
+          ],
+          [
+            "DashThis Professional",
+            "$139.00/mo ($1,668.00/yr)",
+            "$164.00/mo ($1,968.00/yr)",
+            "$300.00/yr",
+            "15.2%",
+            "15 data sources; confirm per-client template counts."
+          ],
+          [
+            "Oviond (10-Client Plan)",
+            "$65.83/mo ($790.00/yr)",
+            "$79.00/mo ($948.00/yr)",
+            "$158.00/yr",
+            "16.7%",
+            "Flat up to 10 clients. Saves $1,610/yr (67.1%) vs. AgencyAnalytics at 10 clients."
+          ],
+          [
+            "Klipfolio Base",
+            "$120.00/mo ($1,440.00/yr)",
+            "$140.00/mo ($1,680.00/yr)",
+            "$240.00/yr",
+            "14.3%",
+            "3 dashboards included."
+          ],
+          [
+            "Klipfolio Grow",
+            "$190.00/mo ($2,280.00/yr)",
+            "$220.00/mo ($2,640.00/yr)",
+            "$360.00/yr",
+            "13.6%",
+            "10 dashboards included."
+          ],
+          [
+            "Klipfolio Team",
+            "$310.00/mo ($3,720.00/yr)",
+            "$350.00/mo ($4,200.00/yr)",
+            "$480.00/yr",
+            "11.4%",
+            "Highest verified Klipfolio tier in 2026 snapshot."
+          ],
+          [
+            "AgencyAnalytics",
+            "$20.00/client/mo ($240/client/yr)",
+            "20% annual discount noted",
+            "Varies by client count",
+            "20% noted",
+            "10 clients = $2,400/yr; 20 = $4,800/yr; 50 = $12,000/yr; 100 = $24,000/yr."
+          ],
+          [
+            "Geckoboard Essentials / Perf.",
+            "$79.00/mo / $319.00/mo",
+            "Annual rates verified",
+            "Not separately listed",
+            "N/A",
+            "Essentials add-ons: extra dashboards $24/mo, extra editors $20/mo."
+          ],
+          [
+            "Cyfe Starter / Std / Pro / Premier",
+            "$29 / $39 / $65 / $119/mo",
+            "Monthly rates verified",
+            "Not separately listed",
+            "N/A",
+            "Starter: 2 dashboards, 1 user. Premier: 20 dashboards, unlimited users."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Unit Economics: Gross Margin Impact Across SaaS and Agency Tiers",
+      "paragraphs": [
+        "Product and finance leaders should never evaluate embedded analytics fees in isolation—they must measure vendor fees as a percentage of recurring customer revenue. Table 6 illustrates nine B2B SaaS combinations (20, 50, and 100 paying tenants with 10 active users per tenant, priced at $150, $400, and $1,000 monthly tenant ARPU) alongside agency retainer benchmarks (10 and 50 clients at $1,500 and $3,000 monthly retainers).",
+        "The margin math exposes a harsh reality for lower-ARPU SaaS products. At 20 tenants paying $150/mo ($3,000 total MRR) with 200 external users, buying Lightdash Cloud Pro plus its 100k embed pack ($3,790/mo) consumes 126.3% of total gross revenue—deeply underwater unless analytics is sold as a separate paid add-on or internal BI justifies the $3,000/mo base. Even Preset embedded packs ($2,000/mo for 200 viewers) consume 66.7% of MRR at $150 ARPU, and Bold BI Unlimited ($1,999/mo) consumes 66.6%. Once ARPU climbs to $1,000/mo or tenant count reaches 100 ($100,000 MRR, 1,000 users), those exact same vendors drop into healthy SaaS cost-of-goods ratios: Bold BI Unlimited falls to 2.0% of MRR, Bold BI Self-Hosted to 3.2%, and Lightdash Pro + 100k pack to 3.8%.",
+        "By contrast, agency reporting tools take a remarkably small share of retainer revenue. Even at 50 clients paying $1,500/mo ($75,000/mo agency revenue), AgencyAnalytics at $20/client/mo ($1,000/mo) consumes just 1.33% of revenue, and Oviond at 10 clients ($65.83/mo annualized) consumes 0.44% of a $15,000/mo agency book."
+      ],
+      "bullets": [
+        "Rule of thumb for illustrative budgeting: SaaS embedded analytics feels painful whenever license fees exceed 10 percent of the tenant tier's MRR—unless analytics itself unlocks a paid Pro/Enterprise upsell.",
+        "If selling below $200/mo ARPU with 5+ users per customer, avoid uncapped external logins on linear viewer-pack billing or pass analytics fees through as a paid add-on module.",
+        "Preset's 50-viewer pack stays at a fixed $10/viewer/mo ratio regardless of scale; with 10 users per tenant, that equals $100/tenant/mo—which explains why it locks at 66.7% of $150 ARPU, 25.0% of $400 ARPU, and 10.0% of $1,000 ARPU.",
+        "Percentages in Table 6 are illustrative ratios of vendor license fees to hypothetical MRR and exclude warehouse compute, support labor, and payment processing fees."
+      ],
+      "table": {
+        "headers": [
+          "Customer Scenario (Hypothetical MRR)",
+          "External Users / Clients",
+          "Bold BI Self-Hosted (% MRR)",
+          "Bold BI Hosted (% MRR)",
+          "Bold BI Unlimited (% MRR)",
+          "Preset / Lightdash+100k (% MRR)"
+        ],
+        "rows": [
+          [
+            "20 tenants x $150 ARPU ($3,000 MRR)",
+            "200 users",
+            "$799 (26.6%)",
+            "$1,499 (50.0%)",
+            "$1,999 (66.6%)",
+            "Preset 66.7% | LD 126.3%"
+          ],
+          [
+            "20 tenants x $400 ARPU ($8,000 MRR)",
+            "200 users",
+            "$799 (10.0%)",
+            "$1,499 (18.7%)",
+            "$1,999 (25.0%)",
+            "Preset 25.0% | LD 47.4%"
+          ],
+          [
+            "20 tenants x $1,000 ARPU ($20,000 MRR)",
+            "200 users",
+            "$799 (4.0%)",
+            "$1,499 (7.5%)",
+            "$1,999 (10.0%)",
+            "Preset 10.0% | LD 19.0%"
+          ],
+          [
+            "50 tenants x $150 ARPU ($7,500 MRR)",
+            "500 users",
+            "$1,699 (22.7%)",
+            "$2,999 (40.0%)",
+            "$1,999 (26.7%)",
+            "Preset 66.7% | LD 50.5%"
+          ],
+          [
+            "50 tenants x $400 ARPU ($20,000 MRR)",
+            "500 users",
+            "$1,699 (8.5%)",
+            "$2,999 (15.0%)",
+            "$1,999 (10.0%)",
+            "Preset 25.0% | LD 19.0%"
+          ],
+          [
+            "50 tenants x $1,000 ARPU ($50,000 MRR)",
+            "500 users",
+            "$1,699 (3.4%)",
+            "$2,999 (6.0%)",
+            "$1,999 (4.0%)",
+            "Preset 10.0% | LD 7.6%"
+          ],
+          [
+            "100 tenants x $150 ARPU ($15,000 MRR)",
+            "1,000 users",
+            "$3,199 (21.3%)",
+            "$5,499 (36.7%)",
+            "$1,999 (13.3%)",
+            "Preset 66.7% | LD 25.3%"
+          ],
+          [
+            "100 tenants x $400 ARPU ($40,000 MRR)",
+            "1,000 users",
+            "$3,199 (8.0%)",
+            "$5,499 (13.7%)",
+            "$1,999 (5.0%)",
+            "Preset 25.0% | LD 9.5%"
+          ],
+          [
+            "100 tenants x $1,000 ARPU ($100,000 MRR)",
+            "1,000 users",
+            "$3,199 (3.2%)",
+            "$5,499 (5.5%)",
+            "$1,999 (2.0%)",
+            "Preset 10.0% | LD 3.8%"
+          ],
+          [
+            "Agency: 10 clients x $1,500 ($15,000 MRR)",
+            "10 clients",
+            "N/A",
+            "N/A",
+            "Oviond $65.83 (0.44%)",
+            "AgencyAnalytics $200 (1.33%)"
+          ],
+          [
+            "Agency: 50 clients x $1,500 ($75,000 MRR)",
+            "50 clients",
+            "N/A",
+            "N/A",
+            "Quote/extra tier",
+            "AgencyAnalytics $1,000 (1.33%)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Quote-Only Embedded Platforms, Charting SDKs, and Agency Reporting Tools",
+      "paragraphs": [
+        "Most dedicated embedded BI vendors do not publish standardized rate cards because pricing hinges on white-labeling depth, tenant counts, concurrency SLAs, deployment hosting (VPC versus SaaS cloud), and commercial OEM redistribution rights. Table 7 groups the 27 quote-only embedded-analytics entries alongside representative quote-only KPI and marketing-agency reporting tools from the 2026-12-25 catalog. Every listed platform carries a verified status of custom quote required—no speculative prices are shown.",
+        "Note an important distinction inside the charting SDK row: libraries like Chart.js, D3.js, nivo, and Tremor have open-source roots, yet appear as quote-classified entries in PivotSkimmer's commercial catalog because enterprise support, bundled templates, or commercial OEM licensing terms must be confirmed directly on each vendor's license page. Commercial charting suites such as Highcharts, amCharts, FusionCharts, AG Charts, and ZingChart similarly require verifying developer-seat versus SaaS-redistribution OEM licenses before embedding them inside a paid multi-tenant product.",
+        "When issuing RFPs to quote-only embedded platforms like Luzmo, Explo, Embeddable, Toucan Toco, Knowi, Reveal BI, Qrvey, Logi Symphony, or Izenda, standardize your evaluation around two growth milestones: Year 1 (20 tenants, 200 users, 10,000 loads/mo) and Year 3 (100 tenants, 1,000 users, 100,000 loads/mo). That immediately uncovers which vendors quietly double per-tenant fees after an initial pilot year."
+      ],
+      "bullets": [
+        "All 18 quote-only embedded BI and real-time analytics APIs: Luzmo, Explo, Embeddable, Toucan Toco, Knowi, Reveal BI, Qrvey, insightsoftware Logi Symphony, Izenda, icCube, Wyn Enterprise, Tinybird, Propel, MooseStack (Fiveonefour), Semaphor, Bipp, Astrato, and ZenOptics.",
+        "All 9 charting library entries flagged for direct license review: Highcharts, amCharts, FusionCharts, AG Charts, ZingChart, Tremor, nivo, Chart.js, and D3.js.",
+        "Key quote-only agency and marketing data hubs: Whatagraph, Swydo, Plecto, ClicData, Funnel.io, Supermetrics, Coupler.io, ReportGarden, NinjaCat, TapClicks, Porter Metrics, Windsor.ai, Improvado, Adverity, and Salesforce Marketing Cloud Intelligence.",
+        "Also verify FP&A and SaaS-metrics platforms in kpi-reporting (such as Baremetrics, ChartMogul, Paddle Retain, Mosaic Tech, Pigment, Vena Solutions, Jirav, Cube Software FP&A, Aleph, and Abacum) via direct sales quotes."
+      ],
+      "table": {
+        "headers": [
+          "Segment",
+          "Vendor Names (Custom Quote / Direct License Check Required)",
+          "Official Reference URLs (Sample)",
+          "Public 2026 USD Rate"
+        ],
+        "rows": [
+          [
+            "Dedicated Embedded BI Suites",
+            "Luzmo, Explo, Embeddable, Toucan Toco, Knowi, Reveal BI, Qrvey, insightsoftware Logi Symphony, Izenda, icCube, Wyn Enterprise, Semaphor, Bipp, Astrato, ZenOptics",
+            "https://www.luzmo.com | https://www.explo.co | https://embeddable.com",
+            "Custom quote required"
+          ],
+          [
+            "Real-Time Analytics API Backends",
+            "Tinybird, Propel, MooseStack (Fiveonefour)",
+            "https://www.tinybird.co | https://www.propeldata.com",
+            "Custom quote required"
+          ],
+          [
+            "Commercial & Ecosystem Charting SDKs",
+            "Highcharts, amCharts, FusionCharts, AG Charts, ZingChart, Tremor, nivo, Chart.js, D3.js",
+            "https://www.highcharts.com | https://www.ag-grid.com/charts/",
+            "Verify OEM / license quote"
+          ],
+          [
+            "Agency & Marketing KPI Reporting",
+            "Whatagraph, Swydo, Plecto, ClicData, Funnel.io, Supermetrics, Coupler.io, ReportGarden, NinjaCat, TapClicks, Porter Metrics, Windsor.ai, Improvado, Adverity, Salesforce Marketing Cloud Intelligence",
+            "https://whatagraph.com | https://www.swydo.com | https://supermetrics.com",
+            "Custom quote required"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Open-Source Visualization Libraries and Build-vs.-Buy Trade-Offs",
+      "paragraphs": [
+        "Product teams with experienced frontend engineers often ask whether assembling dashboards from open-source charting libraries beats buying Bold BI, Preset, or Lightdash. Table 8 records all 6 verified open-source visualization repositories in the embedded-analytics category as of 2026-12-25. Every single project listed carries a permissive MIT, Apache-2.0, or BSD-3-Clause license—making commercial SaaS embedding straightforward from an intellectual-property standpoint.",
+        "However, charting libraries draw pixels; they do not solve multi-tenant SaaS analytics by themselves. Shipping customer-facing reporting with Apache ECharts (68,038 stars, Apache-2.0) or Plotly Dash (24,555 stars, MIT) still requires building tenant-isolated API endpoints, row-level access controls, signed token verification, query caching, asynchronous CSV/PDF exports, custom date-picker filters, dark-mode matching, and zero-downtime schema upgrades. Before approving an in-house build, price the engineering weeks needed for initial delivery plus ongoing maintenance, and compare that recurring commitment against Bold BI Self-Hosted ($5,988/yr for 100 users), Quill Starter ($2,400/yr for 30k API calls/mo), or Rill Embedded ($6,000/yr base for 100 active seats)."
+      ],
+      "bullets": [
+        "Apache ECharts (68,038 stars, Apache-2.0) leads GitHub adoption for rich interactive canvas charts inside React, Vue, or vanilla web apps.",
+        "deck.gl (14,920 stars, MIT; pushed 2026-12-25) dominates WebGL-accelerated geospatial and high-density map visualizations.",
+        "Plotly Dash (24,555 stars, MIT) and Plotly.py (19,002 stars, MIT) speed up Python-native analytical portals.",
+        "Vega-Lite (5,595 stars, BSD-3-Clause) and Vega-Altair (10,544 stars, BSD-3-Clause) excel when dashboards need declarative JSON visualization specs generated dynamically or via LLMs."
+      ],
+      "table": {
+        "headers": [
+          "Project Name",
+          "Repository",
+          "License",
+          "GitHub Stars",
+          "Last Pushed Date",
+          "GitHub URL"
+        ],
+        "rows": [
+          [
+            "Apache ECharts",
+            "apache/echarts",
+            "Apache-2.0",
+            "68,038",
+            "2026-12-15",
+            "https://github.com/apache/echarts"
+          ],
+          [
+            "Plotly Dash",
+            "plotly/dash",
+            "MIT",
+            "24,555",
+            "2026-12-21",
+            "https://github.com/plotly/dash"
+          ],
+          [
+            "Plotly.py",
+            "plotly/plotly.py",
+            "MIT",
+            "19,002",
+            "2026-12-24",
+            "https://github.com/plotly/plotly.py"
+          ],
+          [
+            "deck.gl",
+            "visgl/deck.gl",
+            "MIT",
+            "14,920",
+            "2026-12-25",
+            "https://github.com/visgl/deck.gl"
+          ],
+          [
+            "Vega-Altair",
+            "vega/altair",
+            "BSD-3-Clause",
+            "10,544",
+            "2026-12-22",
+            "https://github.com/vega/altair"
+          ],
+          [
+            "Vega-Lite",
+            "vega/vega-lite",
+            "BSD-3-Clause",
+            "5,595",
+            "2026-12-23",
+            "https://github.com/vega/vega-lite"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "9. RFP Checklist, Tenant Security Verification, and Cost-Cap Clauses",
+      "paragraphs": [
+        "External analytics raises both commercial and security stakes higher than internal BI because a single misconfigured tenant filter exposes one paying customer's data to another. Pair price benchmarking with rigorous contractual definitions before pushing embedded dashboards to production.",
+        "Start by locking down exact billing definitions in writing. For load-based vendors (like Lightdash), define whether iframe refreshes, automated PDF snapshots, or staging/QA tests count as billable loads. For API-based vendors (like Quill), clarify rate limits, burst throttling, and whether cached responses count against the 30,000-call cap. For seat-based vendors (like Bold BI, Preset, and Rill Data), specify whether an inactive login counts against monthly caps, how automated deactivation works, and what written notice applies before crossing into the next billing bracket.",
+        "Finally, verify multi-tenant isolation tests, custom-domain white-labeling fees, SSL provisioning, and compliance add-ons—including whether SOC 2 Type II report review, regional EU hosting, or a HIPAA Business Associate Agreement triggers separate monthly SKUs. Document exit rights covering dashboard JSON/SQL definitions and tenant-level exports so your SaaS product can migrate cleanly if future pricing turns unfavorable."
+      ],
+      "bullets": [
+        "Exempt development, staging, CI tests, and automated internal QA bots from billable embedded loads, API calls, and viewer-seat counts.",
+        "Negotiate soft-cap overage alerts (at 80% and 95% of monthly tier volume) rather than silent auto-upgrades or abrupt customer-facing service blocks.",
+        "Require written verification of white-label branding removal, custom CNAME domains, and export watermark removal inside the quoted base fee.",
+        "Test cross-tenant row-level security isolation in staging using tampered JWT claims before granting production customer access.",
+        "Compare commercial SLA uptime commitments, support response windows, and renewal uplift caps across all finalists.",
+        "Confirm separately with legal and security teams whether any HIPAA BAA (e.g., Lightdash $490/mo) or GDPR data-processing addendum is required for customer industries served."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does Bold BI Unlimited Application ($1,999/mo) become cheaper than Bold BI's per-user tiers?",
+      "a": "On Bold BI Hosted Team ($999/mo for 100 users plus $5/extra user), the break-even hits at exactly 300 external users ($1,999/mo). On Bold BI Self-Hosted ($499/mo for 100 users plus $3/extra user), the break-even hits at exactly 600 external users ($1,999/mo), before factoring in cloud server hosting and engineering maintenance."
+    },
+    {
+      "q": "How does Preset's $500/mo 50-viewer embedded pack compare with Bold BI at 500 or 1,000 external users?",
+      "a": "At 50 viewers, Preset ($500/mo) nearly matches Bold BI Self-Hosted ($499/mo) and undercuts Hosted Team ($999/mo). At 500 viewers, 10 packs of 50 viewers reach $5,000/mo ($60,000/yr) versus $1,999/mo ($23,988/yr) for Bold BI Unlimited. At 1,000 viewers, Preset reaches $10,000/mo ($120,000/yr)—over 5x Bold BI Unlimited. Note that Preset internal team seats are billed separately."
+    },
+    {
+      "q": "What is the exact break-even between Lightdash's $0.05/load PAYG and the $790/mo 100k load pack?",
+      "a": "Because Lightdash includes 1,000 free embed loads per month, the formula is 1,000 + ($790 / $0.05) = 16,800 loads per month. At 16,800 loads, both options cost $790/mo on top of the $3,000/mo Cloud Pro base ($3,790/mo total). Above 16,800 loads, the flat pack saves steeply—reaching $4,160/mo in savings at 100,000 loads."
+    },
+    {
+      "q": "How many dashboard opens can Quill Starter ($200/mo for 30,000 API calls) typically serve?",
+      "a": "That depends on how many API requests your dashboard layout fires per page load. If a dashboard triggers 1 API call per open, 30,000 calls sustain 30,000 opens. If a multi-widget page triggers 6 widget queries plus 1 filter request (7 calls per load), 30,000 calls sustain roughly 4,285 opens before requiring Quill Pro ($1,000/mo). Measure live staging requests before sizing."
+    },
+    {
+      "q": "How does Rill Data's $500/mo embedded plan differ from linear viewer-seat packs?",
+      "a": "Rill Data charges $500/mo for up to 100 active embedded seats plus metered compute at $0.15/unit-hr. For example, 720 unit-hours (one continuous compute unit for a 30-day month) adds $108/mo for a total of $608/mo ($7,296/yr), while 2,160 unit-hours (three continuous units) totals $824/mo ($9,888/yr). Dormant users who do not open dashboards do not consume active-seat slots."
+    },
+    {
+      "q": "At how many agency clients does Oviond ($790/yr flat) beat AgencyAnalytics ($20/client/mo annual)?",
+      "a": "At 1 to 3 clients, AgencyAnalytics is cheaper ($240 to $720/yr versus $790/yr). Starting at 4 clients, Oviond wins ($790/yr versus $960/yr). At 10 clients, Oviond saves $1,610/yr ($790/yr versus $2,400/yr, a 67.1% reduction). Beyond 10 clients, confirm Oviond's higher-tier pricing directly because AgencyAnalytics scales linearly ($4,800/yr at 20 clients, $12,000/yr at 50 clients)."
+    },
+    {
+      "q": "Should a SaaS product selling at $150/mo ARPU buy Lightdash Cloud Pro + 100k embed pack?",
+      "a": "Not solely to support 20 tenants (200 users), where $3,790/mo equals 126.3% of $3,000 total MRR. That architecture works best either when internal company-wide BI already justifies the $3,000/mo Cloud Pro base, or once external MRR scales high enough (for instance, 100 tenants at $1,000/mo ARPU = $100,000 MRR, where $3,790/mo drops to 3.8% of MRR)."
+    },
+    {
+      "q": "Why are Luzmo, Explo, Embeddable, Tinybird, and Whatagraph listed as quote-only?",
+      "a": "None of those platforms displayed a standardized, publicly verifiable USD embedded or multi-client rate card in the 2026-12-25 PivotSkimmer snapshot. Enterprise embedded pricing depends heavily on tenant counts, white-labeling, query throughput, VPC deployment, and OEM rights. Issue standardized Year 1 and Year 3 scenario RFPs rather than relying on unverified web estimates."
+    },
+    {
+      "q": "Are Apache ECharts, Plotly Dash, and deck.gl safe to embed inside commercial SaaS apps?",
+      "a": "From an open-source license perspective, all 6 verified repositories in Table 8 use permissive licenses: Apache ECharts (Apache-2.0), Plotly Dash (MIT), Plotly.py (MIT), deck.gl (MIT), Vega-Altair (BSD-3-Clause), and Vega-Lite (BSD-3-Clause). Still, buyers should have legal confirm specific third-party dependencies and budget internal engineering hours for multi-tenant security, caching, filters, and export features."
+    },
+    {
+      "q": "Does this guide replace SOC 2, HIPAA, GDPR, or financial audit sign-off for customer-facing analytics?",
+      "a": "No. All data here is purely informational price comparison captured on 2026-12-25. It does not certify compliance with SOC 2, HIPAA, GDPR, or statutory reporting regulations, nor does it substitute for signed vendor Business Associate Agreements, Data Processing Addendums, penetration tests, or legal and financial audit advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bold BI Pricing (Verified 2026-12-25)",
+      "url": "https://www.boldbi.com/pricing/"
+    },
+    {
+      "label": "DataBrain Pricing (Verified 2026-12-25)",
+      "url": "https://www.usedatabrain.com/pricing"
+    },
+    {
+      "label": "Quill Pricing (Verified 2026-12-25)",
+      "url": "https://quill.co/pricing"
+    },
+    {
+      "label": "Preset Pricing (Verified 2026-12-25)",
+      "url": "https://preset.io/pricing/"
+    },
+    {
+      "label": "Lightdash Pricing (Verified 2026-12-25)",
+      "url": "https://www.lightdash.com/pricing"
+    },
+    {
+      "label": "Rill Data Pricing (Verified 2026-12-25)",
+      "url": "https://www.rilldata.com/pricing"
+    },
+    {
+      "label": "Geckoboard Pricing (Verified 2026-12-25)",
+      "url": "https://www.geckoboard.com/pricing/"
+    },
+    {
+      "label": "Databox Pricing (Verified 2026-12-25)",
+      "url": "https://databox.com/pricing"
+    },
+    {
+      "label": "Klipfolio Pricing (Verified 2026-12-25)",
+      "url": "https://www.klipfolio.com/pricing"
+    },
+    {
+      "label": "DashThis Pricing (Verified 2026-12-25)",
+      "url": "https://dashthis.com/pricing/"
+    },
+    {
+      "label": "AgencyAnalytics Pricing (Verified 2026-12-25)",
+      "url": "https://agencyanalytics.com/pricing"
+    },
+    {
+      "label": "Cyfe Pricing (Verified 2026-12-25)",
+      "url": "https://www.cyfe.com/pricing/"
+    },
+    {
+      "label": "Oviond Pricing (Verified 2026-12-25)",
+      "url": "https://www.oviond.com/pricing/"
+    },
+    {
+      "label": "Apache ECharts GitHub Repository",
+      "url": "https://github.com/apache/echarts"
+    },
+    {
+      "label": "Plotly Dash GitHub Repository",
+      "url": "https://github.com/plotly/dash"
+    },
+    {
+      "label": "Plotly.py GitHub Repository",
+      "url": "https://github.com/plotly/plotly.py"
+    },
+    {
+      "label": "deck.gl GitHub Repository",
+      "url": "https://github.com/visgl/deck.gl"
+    },
+    {
+      "label": "Vega-Altair GitHub Repository",
+      "url": "https://github.com/vega/altair"
+    },
+    {
+      "label": "Vega-Lite GitHub Repository",
+      "url": "https://github.com/vega/vega-lite"
+    },
+    {
+      "label": "Luzmo (Quote-Only Reference)",
+      "url": "https://www.luzmo.com"
+    },
+    {
+      "label": "Explo (Quote-Only Reference)",
+      "url": "https://www.explo.co"
+    },
+    {
+      "label": "Embeddable (Quote-Only Reference)",
+      "url": "https://embeddable.com"
+    }
+  ]
+}

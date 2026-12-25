@@ -1,0 +1,542 @@
+{
+  "slug": "open-source-bi-and-visualization-audit-2026",
+  "title": "2026 Open-Source BI & Visualization Audit (19 Repos)",
+  "subtitle": "Verbatim GitHub stars totaling 519,312, SPDX license obligation matrix, illustrative self-hosted planning budgets, commercial break-even math, and an 8-step migration checklist.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational comparison only. Repository metadata (SPDX license, GitHub stars, last push dates) and commercial vendor rates reflect live public checks recorded on 2026-12-25. Self-hosted infrastructure and engineering labor budgets are strictly illustrative planning estimates, not vendor quotes or audited financial benchmarks. This guide does not constitute financial audit certification, SOC 2, HIPAA, or GDPR compliance attestation, legal counsel on open-source licensing, or statutory reporting advice. Obtain formal review from qualified legal counsel before redistributing or hosting copyleft software in commercial products.",
+  "sections": [
+    {
+      "heading": "1. Audit Scope, Category Coverage, and Star Concentration",
+      "paragraphs": [
+        "Software buyers evaluating open-source business intelligence and visualization projects often underestimate two hidden risks: copyleft license obligations when hosting customer-facing portals, and ongoing engineering labor needed to run reliable production clusters. This 2026 audit inspects every verified open-source repository in the PivotSkimmer catalog so procurement, engineering, and legal teams can review adoption signals, licensing rules, and break-even economics from one verified sheet.",
+        "Out of 21 open-source candidates originally tracked in our verification ledger, 19 repositories passed complete GitHub API verification for repository name, SPDX license identifier, star count, and recent commit push date as of 2026-12-25. Across those 19 verified projects, combined GitHub stars total exactly 519,312. We exclude unverified entries rather than filling blanks with estimates.",
+        "Star distribution across the four catalog categories is remarkably balanced outside the compact semantic-layer slice. Four BI dashboard platforms (Apache Superset, Grafana OSS, Redash, Shaper) account for 184,907 stars (35.6%). Seven SQL notebooks and Python data-app tools lead by repository count and total 144,302 stars (27.8%). Six embedded charting and visualization libraries total 142,654 stars (27.5%). Two semantic-layer and analytical engines (Rill OSS and DuckDB) account for 47,449 stars (9.1%).",
+        "License composition tilts heavily permissive. Fourteen of the 19 repositories use Apache-2.0 (8 repos, 281,681 stars) or MIT (6 repos, 112,701 stars). Three more use BSD-3-Clause (2 repos, 16,139 stars) or BSD-2-Clause (1 repo, 28,931 stars). Only two repositories carry copyleft obligations that trigger closer legal review: Grafana OSS under AGPL-3.0 (78,571 stars, 15.1%) and Shaper under MPL-2.0 (1,289 stars, 0.2%)."
+      ],
+      "bullets": [
+        "Total verified sample: 19/19 catalog OSS repositories (out of 21 initially tracked candidates), summing strictly to 519,312 GitHub stars.",
+        "Permissive majority: 17 of 19 projects (439,452 stars, 84.6% of total) use Apache-2.0, MIT, BSD-2-Clause, or BSD-3-Clause licenses.",
+        "Copyleft watch list: 2 of 19 projects (79,860 stars, 15.4% of total) use AGPL-3.0 (Grafana OSS) or MPL-2.0 (Shaper) and require explicit legal scoping before commercial modification or SaaS redistribution."
+      ],
+      "table": {
+        "headers": [
+          "Catalog Category",
+          "Verified Repos",
+          "Combined Stars",
+          "Share of Total Stars",
+          "Licenses Present"
+        ],
+        "rows": [
+          [
+            "BI Dashboards (bi-dashboards)",
+            "4",
+            "184,907",
+            "35.6%",
+            "Apache-2.0, AGPL-3.0, BSD-2-Clause, MPL-2.0"
+          ],
+          [
+            "Embedded Analytics & Charting (embedded-analytics)",
+            "6",
+            "142,654",
+            "27.5%",
+            "Apache-2.0, MIT, BSD-3-Clause"
+          ],
+          [
+            "Semantic Layer & Query Engines (semantic-layer)",
+            "2",
+            "47,449",
+            "9.1%",
+            "Apache-2.0, MIT"
+          ],
+          [
+            "SQL Notebooks & Data Apps (sql-notebooks)",
+            "7",
+            "144,302",
+            "27.8%",
+            "Apache-2.0, MIT"
+          ],
+          [
+            "Total Verified OSS Portfolio",
+            "19",
+            "519,312",
+            "100.0%",
+            "6 Distinct SPDX Licenses"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Complete 19-Repository Verification Registry",
+      "paragraphs": [
+        "The registry below lists all 19 verified open-source repositories verbatim as captured from our 2026-12-25 verification snapshot. Every repository slug, SPDX license tag, star count, and last push date matches the underlying PivotSkimmer catalog without rounding or manual adjustment. Summing the stars column yields exactly 519,312.",
+        "Buyers should treat this table as a starting inventory rather than a blanket endorsement. A BI dashboard server like Apache Superset or Grafana OSS solves an entirely different operational problem than a browser charting SDK like Apache ECharts or deck.gl. Likewise, an embedded analytical engine such as DuckDB runs inside a process rather than acting as a multi-tenant web portal.",
+        "Note also the difference between standalone tools and commercial open-core siblings. Rill OSS, Deepnote OSS, and Evidence OSS share brands and core workflows with paid cloud products covered in our semantic-layer and SQL-notebook pricing guide. Always verify which enterprise features — such as SAML SSO, SCIM provisioning, audit logs, managed alerts, or dedicated customer-support SLAs — live solely in the vendor's commercial offering."
+      ],
+      "bullets": [
+        "Top 3 projects by stars: Grafana OSS (78,571), Apache Superset (76,116), and Apache ECharts (68,038) together account for 222,725 stars (42.9% of the entire cohort).",
+        "Smallest 3 projects by stars: Shaper (1,289), SQLPage (2,596), and Deepnote OSS (3,039) — all still pushed between 2026-12-20 and 2026-12-25.",
+        "Exact total check: 76,116 + 78,571 + 28,931 + 1,289 + 68,038 + 24,555 + 19,002 + 14,920 + 5,595 + 10,544 + 3,043 + 44,406 + 3,039 + 7,222 + 46,962 + 44,412 + 24,055 + 16,016 + 2,596 = 519,312."
+      ],
+      "table": {
+        "headers": [
+          "Project Name",
+          "GitHub Repo",
+          "Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Pushed"
+        ],
+        "rows": [
+          ["Apache Superset", "apache/superset", "bi-dashboards", "Apache-2.0", "76,116", "2026-12-25"],
+          ["Grafana OSS", "grafana/grafana", "bi-dashboards", "AGPL-3.0", "78,571", "2026-12-25"],
+          ["Redash", "getredash/redash", "bi-dashboards", "BSD-2-Clause", "28,931", "2026-12-22"],
+          ["Shaper", "taleshape-com/shaper", "bi-dashboards", "MPL-2.0", "1,289", "2026-12-23"],
+          ["Apache ECharts", "apache/echarts", "embedded-analytics", "Apache-2.0", "68,038", "2026-12-15"],
+          ["Plotly Dash", "plotly/dash", "embedded-analytics", "MIT", "24,555", "2026-12-21"],
+          ["Plotly.py", "plotly/plotly.py", "embedded-analytics", "MIT", "19,002", "2026-12-24"],
+          ["deck.gl", "visgl/deck.gl", "embedded-analytics", "MIT", "14,920", "2026-12-25"],
+          ["Vega-Lite", "vega/vega-lite", "embedded-analytics", "BSD-3-Clause", "5,595", "2026-12-23"],
+          ["Vega-Altair", "vega/altair", "embedded-analytics", "BSD-3-Clause", "10,544", "2026-12-22"],
+          ["Rill OSS", "rilldata/rill", "semantic-layer", "Apache-2.0", "3,043", "2026-12-24"],
+          ["DuckDB", "duckdb/duckdb", "semantic-layer", "MIT", "44,406", "2026-12-24"],
+          ["Deepnote OSS", "deepnote/deepnote", "sql-notebooks", "Apache-2.0", "3,039", "2026-12-25"],
+          ["Evidence OSS", "evidence-dev/evidence", "sql-notebooks", "MIT", "7,222", "2026-12-24"],
+          ["Streamlit", "streamlit/streamlit", "sql-notebooks", "Apache-2.0", "46,962", "2026-12-25"],
+          ["Gradio", "gradio-app/gradio", "sql-notebooks", "Apache-2.0", "44,412", "2026-12-23"],
+          ["marimo", "marimo-team/marimo", "sql-notebooks", "Apache-2.0", "24,055", "2026-12-24"],
+          ["PyGWalker", "kanaries/pygwalker", "sql-notebooks", "Apache-2.0", "16,016", "2026-12-23"],
+          ["SQLPage", "sqlpage/SQLPage", "sql-notebooks", "MIT", "2,596", "2026-12-20"],
+          ["Total (19 Verified Repos)", "All 19 listed above", "4 categories", "6 SPDX types", "519,312", "2026-12-15 to 2026-12-25"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Maintenance Signals, Commit Freshness, and License Grouping",
+      "paragraphs": [
+        "Every single repository in our 19-project audit received code pushes between 2026-12-15 and 2026-12-25 — an unusually tight 10-day activity window. Five repositories (Apache Superset, Grafana OSS, deck.gl, Deepnote OSS, and Streamlit) were pushed on the audit date itself (2026-12-25). Another five (Plotly.py, Rill OSS, DuckDB, Evidence OSS, and marimo) were pushed one day prior (2026-12-24). Even the oldest push date in the cohort, Apache ECharts on 2026-12-15, occurred only ten days before verification.",
+        "Active commit velocity reduces abandonment risk, yet procurement committees should never mistake recent pushes or high GitHub stars for enterprise readiness. Commit logs say nothing about how quickly maintainers issue CVE backports for older release branches, whether security advisories follow predictable severity ratings, or how painful major version migrations are on production metadata databases.",
+        "Grouping the 19 repos by SPDX license shows how cleanly licensing aligns with deployment style. All six embedded charting libraries carry permissive licenses (Apache-2.0, MIT, or BSD-3-Clause), making them straightforward to bundle inside commercial SaaS applications once attribution notices are retained. By contrast, two of the four full BI dashboard servers carry stronger obligations — Grafana OSS under AGPL-3.0 and Shaper under MPL-2.0 — so legal sign-off is especially important if you plan to rebrand or modify them for paying external tenants."
+      ],
+      "bullets": [
+        "Apache-2.0 (8 repos, 281,681 stars, 54.2%): highest-star license group, favored by Apache Software Foundation projects and venture-backed data-app frameworks.",
+        "MIT (6 repos, 112,701 stars, 21.7%): concise permissive terms dominating charting SDKs, DuckDB, Evidence OSS, and SQLPage.",
+        "BSD-2-Clause & BSD-3-Clause (3 repos, 45,070 stars, 8.7% combined): Redash (28,931 stars), Vega-Altair (10,544 stars), and Vega-Lite (5,595 stars).",
+        "AGPL-3.0 (1 repo, 78,571 stars, 15.1%) and MPL-2.0 (1 repo, 1,289 stars, 0.2%): require dedicated legal review before source modifications in hosted commercial offerings."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Repo Count",
+          "Total Stars",
+          "Share of Stars",
+          "Verified Repositories",
+          "Typical Procurement Posture"
+        ],
+        "rows": [
+          [
+            "Apache-2.0",
+            "8",
+            "281,681",
+            "54.2%",
+            "Apache Superset, Apache ECharts, Rill OSS, Deepnote OSS, Streamlit, Gradio, marimo, PyGWalker",
+            "Standard approval; retain NOTICE/LICENSE and state modifications"
+          ],
+          [
+            "MIT",
+            "6",
+            "112,701",
+            "21.7%",
+            "Plotly Dash, Plotly.py, deck.gl, DuckDB, Evidence OSS, SQLPage",
+            "Standard approval; preserve copyright & permission notice"
+          ],
+          [
+            "BSD-2-Clause",
+            "1",
+            "28,931",
+            "5.6%",
+            "Redash",
+            "Standard approval; preserve copyright & disclaimer notice"
+          ],
+          [
+            "BSD-3-Clause",
+            "2",
+            "16,139",
+            "3.1%",
+            "Vega-Lite, Vega-Altair",
+            "Standard approval; do not use author names for endorsement"
+          ],
+          [
+            "AGPL-3.0",
+            "1",
+            "78,571",
+            "15.1%",
+            "Grafana OSS",
+            "Legal review required if modifying code or hosting as external SaaS"
+          ],
+          [
+            "MPL-2.0",
+            "1",
+            "1,289",
+            "0.2%",
+            "Shaper",
+            "File-level review; modified MPL files must remain available under MPL-2.0"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. SPDX License Obligation Matrix for Internal BI and Commercial SaaS",
+      "paragraphs": [
+        "Open-source licensing mistakes rarely hurt internal read-only analytics teams, because internal execution does not always trigger redistribution clauses. They become expensive during SaaS product launches, mergers, enterprise customer security questionnaires, or OEM software deals when buyers inspect your software bill of materials (SBOM).",
+        "Four permissive licenses (Apache-2.0, MIT, BSD-2-Clause, BSD-3-Clause) allow internal use, modification, commercial bundling, and closed-source SaaS hosting with minimal friction. Apache-2.0 adds two valuable legal protections absent from MIT and BSD: an express patent license grant from contributors and a patent retaliation clause, alongside an explicit obligation to ship the NOTICE file and mark changed files.",
+        "AGPL-3.0 (used by Grafana OSS) introduces a network-interaction copyleft clause: if you modify the software and allow external users to interact with it over a network, you must offer those users the corresponding source code of your modified version under AGPL-3.0. Unmodified internal monitoring usually avoids friction, but white-labeling a modified Grafana fork inside a proprietary SaaS portal triggers immediate legal review — and is a key reason vendors offer commercial dual-licensing.",
+        "MPL-2.0 (used by Shaper) sits between permissive licenses and AGPL-3.0. It enforces file-level copyleft: any original MPL-licensed file you modify and distribute must remain open under MPL-2.0, while separate proprietary files you write in the same product can generally stay closed. Confirm distribution boundaries with qualified counsel whenever deploying MPL-2.0 components outside internal networks.",
+        "Beyond license text, procurement reviewers should also match open-source component class to internal maintenance skillsets. Full-stack dashboard servers such as Apache Superset, Grafana OSS, and Redash ship metadata databases, asynchronous worker queues, Redis caches, role matrices, and database connectors — making them close substitutes for cloud BI suites, but heavier to upgrade across major Python or Node runtime releases. Embedded visualization SDKs such as Apache ECharts, Plotly.py, Plotly Dash, deck.gl, Vega-Lite, and Vega-Altair contain zero server-side databases of their own and ship straight inside your frontend or Python application CI cycle. Notebook and data-app tools such as Streamlit, Gradio, marimo, Deepnote OSS, Evidence OSS, PyGWalker, and SQLPage sit in the middle: quick to launch for small analyst cohorts, yet reliant on an external identity proxy, container autoscaler, and secret store once shared across departments. Meanwhile, Rill OSS and DuckDB excel as fast local or clustered analytical engines that shrink warehouse latency when paired with well-governed Parquet or Iceberg tables.",
+        "Contractually, teams adopting an open-core sibling (such as Rill OSS alongside Rill Data Cloud, Deepnote OSS alongside Deepnote Team, or Evidence OSS alongside Evidence Team) should verify upstream feature boundaries before committing a roadmap. Open-core vendors frequently reserve enterprise connectors, SSO/SCIM provisioning, audit export logs, tenant-level row security, managed scheduling, or official compliance attestations for their paid cloud editions. Treat the open-source edition strictly as the code you can read and build yourself today, never on the assumption that future commercial modules will move into the free repository."
+      ],
+      "bullets": [
+        "Disclaimer: this summary is an operational procurement checklist, not legal advice. Final compliance interpretation belongs to qualified intellectual property counsel.",
+        "Attribution discipline: even under MIT and BSD, omitting license headers in client-side JavaScript bundles (such as ECharts, deck.gl, or Vega-Lite) violates license conditions during vendor audits.",
+        "SBOM automation: generate dependency license inventories automatically in CI so transitive packages inside Python or npm images never sneak copyleft code into proprietary builds."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Commercial SaaS Use",
+          "Closed-Source Modification",
+          "Network Copyleft Trigger",
+          "Express Patent Grant",
+          "Key Required Actions"
+        ],
+        "rows": [
+          [
+            "Apache-2.0",
+            "Permitted",
+            "Permitted",
+            "No",
+            "Yes (with retaliation clause)",
+            "Retain LICENSE & NOTICE; document changed files; no trademark misuse"
+          ],
+          [
+            "MIT",
+            "Permitted",
+            "Permitted",
+            "No",
+            "No explicit grant",
+            "Include copyright notice and permission text in copies/bundles"
+          ],
+          [
+            "BSD-2-Clause",
+            "Permitted",
+            "Permitted",
+            "No",
+            "No explicit grant",
+            "Retain copyright notice, conditions, and warranty disclaimer"
+          ],
+          [
+            "BSD-3-Clause",
+            "Permitted",
+            "Permitted",
+            "No",
+            "No explicit grant",
+            "Same as BSD-2 plus no unauthorized endorsement using contributor names"
+          ],
+          [
+            "AGPL-3.0",
+            "Permitted with obligations",
+            "Restricted if network-served",
+            "Yes (modified network use)",
+            "Yes (GNU v3 terms)",
+            "Provide corresponding source to remote users if modified; confirm commercial license option"
+          ],
+          [
+            "MPL-2.0",
+            "Permitted",
+            "File-level copyleft",
+            "No (distribution trigger)",
+            "Yes (file scope)",
+            "Release changes to existing MPL files under MPL-2.0; separate new files may stay proprietary"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Illustrative Self-Hosted Cost Modeling (Not Vendor Quotes)",
+      "paragraphs": [
+        "Zero software license cost never equals zero total cost of ownership. Every self-hosted deployment requires cloud compute, persistent metadata databases, object storage, TLS certificates, backups, alerting, security patching, SSO integration, and engineer hours spent debugging upgrades or slow dashboards. Omitting engineering labor makes open source look artificially free on spreadsheets and leads to abandoned clusters a year later.",
+        "To compare open source honestly against verified commercial SaaS rates, we construct four strictly illustrative self-hosted planning profiles using a transparent loaded engineering benchmark of $150,000 per year ($12,500 per month per full-time engineer, or FTE). These numbers are planning assumptions, NOT vendor quotes or surveyed market medians. Adjust the FTE rate upward for senior platform engineers in high-cost metros or downward for lower-cost operating regions.",
+        "A Lean Single-VM profile ($80/mo infrastructure plus 0.05 FTE, or ~8.7 hrs/mo of upkeep) totals $705/mo ($8,460/yr) — suitable only for tiny technical teams running SQLPage, Evidence OSS, or a single Docker Compose Superset instance without strict uptime SLAs. A Small Team Prod profile ($150/mo infra + 0.15 FTE, ~26 hrs/mo) totals $2,025/mo ($24,300/yr), covering managed Postgres metadata, daily backups, reverse proxy TLS, and quarterly upgrades.",
+        "A Mid-Size Prod profile ($450/mo infra + 0.35 FTE) reaches $4,825/mo ($57,900/yr), factoring in Redis caching, worker autoscaling, staging validation, and SSO/RBAC governance. Finally, an Enterprise HA profile ($1,200/mo infra + 0.75 FTE) totals $10,575/mo ($126,900/yr), reflecting multi-AZ failover, security audits, disaster-recovery drills, and active on-call ownership."
+      ],
+      "bullets": [
+        "Labor dominates total cost: across all four profiles, engineering time accounts for 88.7% to 92.6% of total annual planning spend.",
+        "One-time setup excluded: initial deployment, SSO/OIDC wiring, reverse-proxy hardening, and dashboard migration commonly add 1 to 4 person-weeks upfront before steady-state upkeep begins.",
+        "Warehouse impact stays separate: self-hosted BI tools do not eliminate Snowflake, BigQuery, Postgres replica, or ClickHouse compute bills — and poorly tuned Superset or Redash caches can raise query costs."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative Profile (Planning Only)",
+          "Target Use Case",
+          "Infra / Mo",
+          "Ops Effort (FTE)",
+          "Labor / Mo ($12.5k/FTE)",
+          "Combined / Mo",
+          "Combined / Yr"
+        ],
+        "rows": [
+          [
+            "Lean Single-VM",
+            "5–25 internal users; no HA SLA (e.g., SQLPage, small Docker)",
+            "$80",
+            "0.05 FTE",
+            "$625",
+            "$705",
+            "$8,460"
+          ],
+          [
+            "Small Team Prod",
+            "25–100 users; managed metadata DB, SSO, backups",
+            "$150",
+            "0.15 FTE",
+            "$1,875",
+            "$2,025",
+            "$24,300"
+          ],
+          [
+            "Mid-Size Prod",
+            "100–300 users; caching, worker pool, staging env",
+            "$450",
+            "0.35 FTE",
+            "$4,375",
+            "$4,825",
+            "$57,900"
+          ],
+          [
+            "Enterprise HA",
+            "300+ users; multi-AZ HA, compliance evidence, on-call",
+            "$1,200",
+            "0.75 FTE",
+            "$9,375",
+            "$10,575",
+            "$126,900"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Verified Commercial SaaS Spend vs Self-Hosted Annual Cost",
+      "paragraphs": [
+        "Putting verified 2026 commercial rate cards next to the four illustrative self-hosted profiles exposes a classic procurement mistake: deploying self-hosted BI too early burns engineering time to save only a few thousand dollars in SaaS licenses, while waiting too long on expensive per-user tiers overpays by tens of thousands per year.",
+        "At 20 total users (5 creators, 15 viewers), nearly every per-user commercial product costs less than even our Lean Single-VM ($8,460/yr) estimate: Slingshot is $2,880/yr, Power BI Pro is $3,360/yr, Preset Pro (with 5 free users) is $3,600/yr, Power BI PPU is $5,760/yr, ThoughtSpot is $6,000/yr, and Hex Team (5 creators only) is $4,500/yr. Only Holistics Entry ($11,100/yr), Evidence Team ($30,000/yr), and Lightdash Cloud Pro ($36,000/yr) exceed the Lean profile at 20 users — and Holistics, Evidence, and Lightdash still beat Small Team Prod ($24,300/yr) or Mid-Size Prod ($57,900/yr) depending on tier.",
+        "At 170 total users (20 creators, 150 viewers — PivotSkimmer's standard OSS-evaluation benchmark), the crossover turns decisive. Power BI Pro hits $28,560/yr, Holistics Entry hits $33,600/yr, Preset Pro hits $39,600/yr, Power BI PPU hits $48,960/yr, and ThoughtSpot reaches $51,000/yr. Meanwhile, flat-tier commercial plans hold steady: Evidence Team stays at $30,000/yr (before credit overages) and Lightdash Cloud Pro stays at $36,000/yr with unlimited users. Note that Metabase Pro is verified at $517.50/mo annual ($6,210/yr) as its base tier; verify any additional per-user seats above base inclusions directly on Metabase's pricing page.",
+        "At 500 total users (50 creators, 450 viewers), per-user suites climb dramatically: Slingshot reaches $72,000/yr, Holistics Entry reaches $83,100/yr, Power BI Pro reaches $84,000/yr, Preset Pro reaches $118,800/yr, Power BI PPU reaches $144,000/yr, and ThoughtSpot reaches $150,000/yr. At that scale, even our Mid-Size Prod self-hosted estimate ($57,900/yr) or Enterprise HA ($126,900/yr) competes directly against seat-based commercial BI."
+      ],
+      "bullets": [
+        "All commercial figures below use verified 2026-12-25 annual billing rates from our catalog rate cards; optional compute, embedded add-ons, and overages are excluded.",
+        "Holistics Entry calculation: $800/mo annual covers the first 10 users plus $12.50/mo per additional user.",
+        "Preset Pro calculation: free for the first 5 users, then $20/user/mo billed annually ($25/user/mo monthly). Hex Team counts creator/editor seats only ($75/editor/mo)."
+      ],
+      "table": {
+        "headers": [
+          "Commercial Product (Verified Rate)",
+          "20u (5c+15v)",
+          "50u (10c+40v)",
+          "100u (15c+85v)",
+          "170u (20c+150v)",
+          "250u (30c+220v)",
+          "500u (50c+450v)"
+        ],
+        "rows": [
+          ["Slingshot ($12/u/mo annual)", "$2,880", "$7,200", "$14,400", "$24,480", "$36,000", "$72,000"],
+          ["Power BI Pro ($14/u/mo annual)", "$3,360", "$8,400", "$16,800", "$28,560", "$42,000", "$84,000"],
+          ["Preset Pro ($20/u/mo, 5 free)", "$3,600", "$10,800", "$22,800", "$39,600", "$58,800", "$118,800"],
+          ["Power BI PPU ($24/u/mo annual)", "$5,760", "$14,400", "$28,800", "$48,960", "$72,000", "$144,000"],
+          ["ThoughtSpot ($25/u/mo from annual)", "$6,000", "$15,000", "$30,000", "$51,000", "$75,000", "$150,000"],
+          ["Holistics Entry ($800 + $12.50 >10u)", "$11,100", "$15,600", "$23,100", "$33,600", "$45,600", "$83,100"],
+          ["Hex Team (creators only, $75/c/mo)", "$4,500", "$9,000", "$13,500", "$18,000", "$27,000", "$45,000"],
+          ["Metabase Pro base ($517.50/mo ann)*", "$6,210 base", "$6,210 base", "$6,210 base", "$6,210 base", "$6,210 base", "$6,210 base"],
+          ["Evidence Team ($2,500/mo, unlim u)", "$30,000", "$30,000", "$30,000", "$30,000", "$30,000", "$30,000"],
+          ["Lightdash Cloud Pro ($3,000/mo, unlim u)", "$36,000", "$36,000", "$36,000", "$36,000", "$36,000", "$36,000"],
+          ["Ref: Small Team Prod OSS (illustrative)", "$24,300", "$24,300", "$24,300", "$24,300", "$24,300", "$24,300"],
+          ["Ref: Mid-Size Prod OSS (illustrative)", "$57,900", "$57,900", "$57,900", "$57,900", "$57,900", "$57,900"]
+        ]
+      }
+    },
+    {
+      "heading": "7. Break-Even User Thresholds and Build-vs-Buy Rules",
+      "paragraphs": [
+        "Break-even analysis tells leadership exactly when switching from per-seat SaaS to self-hosted open source pays back internal engineering time. Using the verified annual commercial formulas against our four illustrative self-hosted profiles, a clear pattern emerges across pricing tiers.",
+        "Against a Lean Single-VM ($8,460/yr) setup, per-seat tools cross break-even quickly: 29 users on ThoughtSpot ($25/u/mo), 30 users on Power BI PPU ($24/u/mo), 41 users on Preset Pro ($20/u/mo with 5 free), 51 users on Power BI Pro ($14/u/mo), and 59 users on Slingshot ($12/u/mo). Notice that Holistics Entry starts at $9,600/yr ($800/mo for the first 10 users), so it starts above the Lean estimate immediately at user 1.",
+        "Against a realistic Small Team Prod ($24,300/yr) deployment with proper backups and SSO, break-even rises substantially: 81 users on ThoughtSpot, 85 users on Power BI PPU, 107 users on Preset Pro, 108 users on Holistics Entry, 145 users on Power BI Pro, and 169 users on Slingshot. Against a Mid-Size Prod ($57,900/yr) deployment, break-even sits at 193 users (ThoughtSpot), 202 users (Power BI PPU), 247 users (Preset Pro), 332 users (Holistics Entry), 345 users (Power BI Pro), and 403 users (Slingshot).",
+        "Crucially, unlimited-user flat tiers disrupt simple OSS break-even math. Metabase Enterprise starts at $20,000/yr — $4,300/yr below our Small Team Prod illustrative estimate ($24,300/yr). Evidence Team ($30,000/yr) runs $5,700/yr above Small Team Prod but $27,900/yr below Mid-Size Prod ($57,900/yr). Lightdash Cloud Pro ($36,000/yr) runs $11,700/yr above Small Team Prod yet $21,900/yr below Mid-Size Prod. Whenever managed flat-tier vendors undercut your realistic DevOps labor bill, buy managed software and put engineers back on core product work."
+      ],
+      "bullets": [
+        "Choose managed SaaS when total headcount stays below Small Team Prod break-even, when you lack a dedicated platform engineer, or when SOC 2/HIPAA BAA attestations save months of audit work (for example, Lightdash offers a verified $490/mo HIPAA BAA add-on).",
+        "Choose self-hosted OSS when viewer counts exceed 150–300 users on per-seat pricing, when data residency forbids third-party cloud queries, or when you already run mature Kubernetes infrastructure supporting internal apps.",
+        "Choose embedded OSS SDKs (ECharts, deck.gl, Plotly.py, Vega-Lite, DuckDB) regardless of company size when your goal is custom product UX rather than internal reporting."
+      ],
+      "table": {
+        "headers": [
+          "Commercial Product / Tier",
+          "BE vs Lean ($8,460/yr)",
+          "BE vs Small ($24,300/yr)",
+          "BE vs Mid ($57,900/yr)",
+          "BE vs HA ($126,900/yr)"
+        ],
+        "rows": [
+          ["ThoughtSpot ($25/u/mo annual)", "29 users", "81 users", "193 users", "423 users"],
+          ["Power BI PPU ($24/u/mo annual)", "30 users", "85 users", "202 users", "441 users"],
+          ["Preset Pro ($20/u/mo, 5 free)", "41 users", "107 users", "247 users", "534 users"],
+          ["Holistics Entry ($800 + $12.50 >10u)", "1 user (base > $8,460)", "108 users", "332 users", "792 users"],
+          ["Power BI Pro ($14/u/mo annual)", "51 users", "145 users", "345 users", "756 users"],
+          ["Slingshot ($12/u/mo annual)", "59 users", "169 users", "403 users", "882 users"],
+          ["Metabase Enterprise (starts $20,000/yr)", "+$11,540/yr over Lean", "-$4,300/yr under Small", "-$37,900/yr under Mid", "-$106,900/yr under HA"],
+          ["Evidence Team ($30,000/yr flat)", "+$21,540/yr over Lean", "+$5,700/yr over Small", "-$27,900/yr under Mid", "-$96,900/yr under HA"],
+          ["Lightdash Cloud Pro ($36,000/yr flat)", "+$27,540/yr over Lean", "+$11,700/yr over Small", "-$21,900/yr under Mid", "-$90,900/yr under HA"]
+        ]
+      }
+    },
+    {
+      "heading": "8. Eight-Step Open-Source Migration and Evaluation Checklist",
+      "paragraphs": [
+        "Most failed BI migrations stall for predictable operational reasons — missing row-level security, broken scheduled emails, slow warehouse queries, or orphaned Docker containers left behind after one engineer changes jobs. Running the structured eight-step evaluation below before cancelling commercial contracts prevents avoidable executive escalations.",
+        "Assign a named business sponsor, a technical platform owner, and a legal reviewer before starting Step 1. Time-box the entire pilot to four to six weeks using five representative production dashboards (one executive KPI board, one high-concurrency operational view, one heavy SQL join, one row-level-security-filtered tenant report, and one scheduled export). Only decommission the legacy paid platform after two consecutive billing or monthly close cycles pass parity checks."
+      ],
+      "bullets": [
+        "Never migrate every legacy dashboard blindly: prune unused charts first; most teams discover 40% to 60% of existing dashboards have not been opened in 90 days.",
+        "Budget dual-run overlap: plan 1 to 2 months of parallel commercial subscription fees during cutover so stakeholders keep uninterrupted access while fixes ship.",
+        "Document rollback ownership: record database backup restore times and exact container version pinning before pushing your first production dashboard link."
+      ],
+      "table": {
+        "headers": [
+          "Step",
+          "Phase & Owner",
+          "Mandatory Verification Deliverable",
+          "Pass / Fail Exit Criterion"
+        ],
+        "rows": [
+          [
+            "1",
+            "License & SBOM Sign-Off (Legal)",
+            "Check exact SPDX tag, transitive dependencies, NOTICE retention, and AGPL-3.0 / MPL-2.0 exposure.",
+            "Written legal approval for intended internal or external SaaS use."
+          ],
+          [
+            "2",
+            "5-Dashboard Pilot Build (Analytics)",
+            "Rebuild 5 representative dashboards or data apps covering KPI, SQL join, chart UX, and export.",
+            "Stakeholders approve visual fidelity and drill-down workflow."
+          ],
+          [
+            "3",
+            "SSO, RBAC & Row-Level Security (Security)",
+            "Configure SAML/OIDC, role mapping, secret rotation, and tenant-scoped query filters.",
+            "Zero unauthorized row leakage verified across negative test accounts."
+          ],
+          [
+            "4",
+            "Query Speed & Warehouse Cost Test (Data Eng)",
+            "Benchmark cold vs cached p95 load times and measure warehouse credits consumed under peak concurrency.",
+            "p95 load meets SLA without unbounded warehouse scan spikes."
+          ],
+          [
+            "5",
+            "Backup, Restore & Upgrade Rehearsal (Platform)",
+            "Snapshot metadata DB, simulate restore onto a clean environment, and test one minor version upgrade.",
+            "Verified restore completes cleanly with documented rollback steps."
+          ],
+          [
+            "6",
+            "Alerting & Observability Setup (Platform)",
+            "Instrument uptime checks, error logs, slow-query tracking, and scheduled email/Slack failure alerts.",
+            "On-call engineer receives test alerts within target response window."
+          ],
+          [
+            "7",
+            "Parallel Parity Run (Analytics + Finance)",
+            "Run OSS side-by-side against legacy tool across 2 reporting cycles and reconcile headline KPI numbers.",
+            "100% documented match on agreed business KPIs and signed off by owners."
+          ],
+          [
+            "8",
+            "Cutover, CVE Ownership & Sunset (Leadership)",
+            "Assign permanent patching owner, quarterly upgrade cadence, and cancel legacy seats before auto-renewal.",
+            "Named owner accepts SLA; legacy renewal notice filed inside deadline."
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many open-source repositories are verified in this audit and what is the exact star sum?",
+      "a": "All 19 verified open-source repositories in the PivotSkimmer catalog (out of 21 initially tracked candidates) are listed verbatim in Section 2. Their GitHub stars sum strictly to 519,312 as of the 2026-12-25 verification snapshot."
+    },
+    {
+      "q": "Which verified repositories carry copyleft licenses that need legal review?",
+      "a": "Two projects require closer legal inspection: Grafana OSS under AGPL-3.0 (78,571 stars) and Shaper under MPL-2.0 (1,289 stars). All other 17 verified repositories use permissive Apache-2.0, MIT, BSD-2-Clause, or BSD-3-Clause licenses."
+    },
+    {
+      "q": "Can we legally embed Apache ECharts, deck.gl, or DuckDB inside a closed-source commercial SaaS product?",
+      "a": "In general, permissive licenses such as Apache-2.0 (Apache ECharts) and MIT (deck.gl, DuckDB, Plotly.py, Plotly Dash) allow bundling inside proprietary commercial software provided you retain required copyright, permission, and NOTICE files. Confirm final terms with qualified legal counsel."
+    },
+    {
+      "q": "Does Grafana OSS under AGPL-3.0 require open-sourcing our entire proprietary application?",
+      "a": "Not automatically, and legal counsel must review your exact integration architecture. AGPL-3.0 requires releasing corresponding source code for modified versions of the AGPL-licensed software when users interact with it over a network. Unmodified internal use or separate commercial licensing options carry different risk profiles."
+    },
+    {
+      "q": "Why do the self-hosted cost tables label budgets as illustrative rather than vendor quotes?",
+      "a": "Because self-hosted total cost depends heavily on internal engineering salaries, existing Kubernetes maturity, uptime SLAs, security compliance requirements, and warehouse load. Our four profiles ($8,460/yr to $126,900/yr at $150k/yr loaded FTE) provide transparent planning benchmarks — adjust both infra and FTE assumptions to your real payroll."
+    },
+    {
+      "q": "At what user count does self-hosted OSS typically beat per-user commercial BI?",
+      "a": "Using our Small Team Prod illustrative budget ($24,300/yr), verified per-seat SaaS crosses break-even at 81 users on ThoughtSpot ($25/u), 85 on Power BI PPU ($24/u), 107 on Preset Pro ($20/u, 5 free), 108 on Holistics Entry, 145 on Power BI Pro ($14/u), and 169 on Slingshot ($12/u)."
+    },
+    {
+      "q": "Why can Metabase Enterprise, Evidence Team, or Lightdash Cloud Pro sometimes beat self-hosted OSS?",
+      "a": "Flat or base-tier enterprise plans cap seat expansion. Metabase Enterprise starts at $20,000/yr (below our $24,300/yr Small Team Prod OSS estimate). Evidence Team ($30,000/yr) and Lightdash Cloud Pro ($36,000/yr) offer unlimited users and cost $27,900/yr and $21,900/yr less than our $57,900/yr Mid-Size Prod OSS estimate — freeing engineers from ongoing maintenance."
+    },
+    {
+      "q": "Are recent GitHub push dates enough to prove a repository is safe for regulated enterprises?",
+      "a": "No. While all 19 verified repositories received pushes between 2026-12-15 and 2026-12-25, commit recency does not guarantee CVE backport speed, enterprise RBAC, SOC 2/HIPAA audit evidence, or dedicated vendor support SLAs. Always validate security response practices in Step 1 and Step 3 of the checklist."
+    },
+    {
+      "q": "Note the asterisk on Metabase Pro ($6,210/yr) in Section 6 — what does it mean?",
+      "a": "Our 2026-12-25 verified rate card records Metabase Pro as $517.50/mo billed annually ($6,210/yr) or $575/mo monthly as its base tier rate, without listing an explicit unlimited-users guarantee in our snapshot. Confirm per-user seat fees above the base tier directly on Metabase's live pricing page before budgeting large headcounts."
+    },
+    {
+      "q": "Which open-source projects best replace paid SQL notebooks versus BI dashboards?",
+      "a": "For BI dashboards, buyers typically evaluate Apache Superset, Grafana OSS, Redash, or Shaper. For SQL notebooks and interactive Python data apps, evaluate Streamlit, Gradio, marimo, Deepnote OSS, Evidence OSS, PyGWalker, or SQLPage. For headless metrics and embedded analytical engines, evaluate Rill OSS and DuckDB."
+    }
+  ],
+  "sources": [
+    { "label": "Apache Superset GitHub Repository", "url": "https://github.com/apache/superset" },
+    { "label": "Grafana OSS GitHub Repository", "url": "https://github.com/grafana/grafana" },
+    { "label": "Redash GitHub Repository", "url": "https://github.com/getredash/redash" },
+    { "label": "Shaper GitHub Repository", "url": "https://github.com/taleshape-com/shaper" },
+    { "label": "Apache ECharts GitHub Repository", "url": "https://github.com/apache/echarts" },
+    { "label": "Plotly Dash GitHub Repository", "url": "https://github.com/plotly/dash" },
+    { "label": "Plotly.py GitHub Repository", "url": "https://github.com/plotly/plotly.py" },
+    { "label": "deck.gl GitHub Repository", "url": "https://github.com/visgl/deck.gl" },
+    { "label": "Vega-Lite GitHub Repository", "url": "https://github.com/vega/vega-lite" },
+    { "label": "Vega-Altair GitHub Repository", "url": "https://github.com/vega/altair" },
+    { "label": "Rill OSS GitHub Repository", "url": "https://github.com/rilldata/rill" },
+    { "label": "DuckDB GitHub Repository", "url": "https://github.com/duckdb/duckdb" },
+    { "label": "Deepnote OSS GitHub Repository", "url": "https://github.com/deepnote/deepnote" },
+    { "label": "Evidence OSS GitHub Repository", "url": "https://github.com/evidence-dev/evidence" },
+    { "label": "Streamlit GitHub Repository", "url": "https://github.com/streamlit/streamlit" },
+    { "label": "Gradio GitHub Repository", "url": "https://github.com/gradio-app/gradio" },
+    { "label": "marimo GitHub Repository", "url": "https://github.com/marimo-team/marimo" },
+    { "label": "PyGWalker GitHub Repository", "url": "https://github.com/kanaries/pygwalker" },
+    { "label": "SQLPage GitHub Repository", "url": "https://github.com/sqlpage/SQLPage" },
+    { "label": "Microsoft Power BI Pricing", "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing" },
+    { "label": "Preset Official Pricing", "url": "https://preset.io/pricing/" },
+    { "label": "Holistics Official Pricing", "url": "https://www.holistics.io/pricing" },
+    { "label": "Metabase Official Pricing", "url": "https://www.metabase.com/pricing/" },
+    { "label": "Lightdash Official Pricing", "url": "https://www.lightdash.com/pricing" },
+    { "label": "ThoughtSpot Official Pricing", "url": "https://www.thoughtspot.com/pricing" },
+    { "label": "Slingshot Official Pricing", "url": "https://www.slingshotapp.io/pricing" },
+    { "label": "Evidence Official Pricing", "url": "https://evidence.dev/pricing" },
+    { "label": "Hex Official Pricing", "url": "https://hex.tech/pricing/" }
+  ]
+}

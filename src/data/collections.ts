@@ -1,0 +1,96 @@
+import type { BillingCycle } from "../lib/catalog";
+
+export interface ComparePair { slug: string; a: string; b: string; title: string; }
+export interface BudgetScenario { slug: string; title: string; creators: number; viewers: number; embeds: number; cycle: BillingCycle; summary: string; }
+export interface GuideMeta { slug: string; titleEn: string; titleZh: string; summaryEn: string; summaryZh: string; }
+
+export const COMPARE_PAIRS: ComparePair[] = [
+  { slug: "metabase-vs-preset", a: "metabase", b: "preset", title: "Cloud flat Starter vs Apache Superset per-user pricing" },
+  { slug: "metabase-vs-lightdash", a: "metabase", b: "lightdash", title: "Flat Starter cloud vs unlimited-user Cloud Pro" },
+  { slug: "metabase-vs-holistics", a: "metabase", b: "holistics", title: "SMB Starter tier vs semantic BI Entry base+user" },
+  { slug: "metabase-vs-power-bi", a: "metabase", b: "power-bi", title: "Flat cloud BI vs Microsoft per-user licensing" },
+  { slug: "metabase-vs-superset-oss", a: "metabase", b: "superset-oss", title: "Managed Metabase Cloud vs self-hosted Apache Superset" },
+  { slug: "preset-vs-lightdash", a: "preset", b: "lightdash", title: "Free 5 / per-user vs unlimited-seat flat tier" },
+  { slug: "preset-vs-power-bi", a: "preset", b: "power-bi", title: "Superset cloud vs Power BI Pro per-user seats" },
+  { slug: "preset-vs-thoughtspot", a: "preset", b: "thoughtspot", title: "Managed OSS BI vs AI search analytics pricing" },
+  { slug: "holistics-vs-qlik", a: "holistics", b: "qlik", title: "Base-10 semantic BI vs Qlik 10-user annual pack" },
+  { slug: "power-bi-vs-qlik", a: "power-bi", b: "qlik", title: "Microsoft per-user seats vs Qlik starter capacity" },
+  { slug: "power-bi-vs-thoughtspot", a: "power-bi", b: "thoughtspot", title: "BI Pro per-user vs AI analytics starting tier" },
+  { slug: "power-bi-vs-slingshot", a: "power-bi", b: "slingshot", title: "Enterprise BI vs lightweight team dashboard seats" },
+  { slug: "steep-vs-preset", a: "steep", b: "preset", title: "Semantic-first BI seats vs Superset cloud users" },
+  { slug: "boldbi-vs-databrain", a: "boldbi", b: "databrain", title: "Self-hosted 100-user base vs Solo embedded BI" },
+  { slug: "boldbi-vs-quill", a: "boldbi", b: "quill", title: "Self-hosted user pack vs API-call embedded billing" },
+  { slug: "databrain-vs-quill", a: "databrain", b: "quill", title: "Single-source Solo BI vs embedded API starter" },
+  { slug: "cube-vs-rilldata", a: "cube", b: "rilldata", title: "Semantic developer seats vs real-time BI seats" },
+  { slug: "cube-vs-querystreams", a: "cube", b: "querystreams", title: "Headless metrics layer vs query result tier" },
+  { slug: "rilldata-vs-rill-oss", a: "rilldata", b: "rill-oss", title: "Rill Cloud managed seats vs Apache-2.0 self-hosted" },
+  { slug: "hex-vs-deepnote", a: "hex", b: "deepnote", title: "Collaborative notebook editor seats & compute credits" },
+  { slug: "hex-vs-count", a: "hex", b: "count", title: "Agentic data notebooks vs canvas SQL workspace" },
+  { slug: "hex-vs-popsql", a: "hex", b: "popsql", title: "Full Python/SQL notebooks vs collaborative SQL editor" },
+  { slug: "deepnote-vs-count", a: "deepnote", b: "count", title: "Team editor pricing vs Pro canvas editor seat" },
+  { slug: "deepnote-vs-rows", a: "deepnote", b: "rows", title: "Data science notebooks vs spreadsheet analytics" },
+  { slug: "evidence-vs-evidence-oss", a: "evidence", b: "evidence-oss", title: "Evidence Cloud unlimited vs MIT self-hosted docs" },
+  { slug: "geckoboard-vs-databox", a: "geckoboard", b: "databox", title: "TV KPI wallboards vs self-serve team reporting" },
+  { slug: "geckoboard-vs-klipfolio", a: "geckoboard", b: "klipfolio", title: "Essentials wallboards vs unlimited-user KPI packs" },
+  { slug: "klipfolio-vs-dashthis", a: "klipfolio", b: "dashthis", title: "Dashboard pack tiers vs agency report dashboards" },
+  { slug: "dashthis-vs-agencyanalytics", a: "dashthis", b: "agencyanalytics", title: "Fixed dashboard bundles vs per-client billing" },
+  { slug: "cyfe-vs-oviond", a: "cyfe", b: "oviond", title: "Starter KPI board vs 10-client agency report suite" },
+];
+
+export const BUDGET_SCENARIOS: BudgetScenario[] = [
+  { slug: "startup-5c-25v", title: "Seed team (5 creators, 25 viewers)", creators: 5, viewers: 25, embeds: 0, cycle: "annual", summary: "Early SaaS team moving off spreadsheets to cloud BI." },
+  { slug: "startup-5c-25v-monthly", title: "Seed team (5c, 25v, monthly)", creators: 5, viewers: 25, embeds: 0, cycle: "monthly", summary: "No-annual-commitment pricing for a 30-person team." },
+  { slug: "small-2c-8v", title: "Small team (2 creators, 8 viewers)", creators: 2, viewers: 8, embeds: 0, cycle: "annual", summary: "Lean team comparing free tiers against starter flat plans." },
+  { slug: "tiny-1c-3v", title: "Founders (1 creator, 3 viewers)", creators: 1, viewers: 3, embeds: 0, cycle: "annual", summary: "Solo analyst setup testing free thresholds and OSS." },
+  { slug: "data-team-3c-12v", title: "Data trio (3c, 12v, annual)", creators: 3, viewers: 12, embeds: 0, cycle: "annual", summary: "First dedicated analytics team buying SQL notebooks." },
+  { slug: "growth-10c-50v", title: "Growth org (10c, 50v, annual)", creators: 10, viewers: 50, embeds: 0, cycle: "annual", summary: "Comparing per-user seats vs flat unlimited-viewer tiers." },
+  { slug: "growth-10c-50v-monthly", title: "Growth org (10c, 50v, monthly)", creators: 10, viewers: 50, embeds: 0, cycle: "monthly", summary: "Impact of monthly billing on 60 total BI seats." },
+  { slug: "midmarket-15c-100v", title: "Mid-market (15c, 100v, annual)", creators: 15, viewers: 100, embeds: 0, cycle: "annual", summary: "Break-even point for base+user and unlimited-seat BI." },
+  { slug: "midmarket-15c-100v-monthly", title: "Mid-market (15c, 100v, monthly)", creators: 15, viewers: 100, embeds: 0, cycle: "monthly", summary: "Month-to-month list rate stress test for 115 seats." },
+  { slug: "enterprise-30c-250v", title: "Company-wide (30c, 250v, annual)", creators: 30, viewers: 250, embeds: 0, cycle: "annual", summary: "Per-seat explosion vs $2,500–$3,000 flat cloud plans." },
+  { slug: "enterprise-50c-500v", title: "Large org (50c, 500v, annual)", creators: 50, viewers: 500, embeds: 0, cycle: "annual", summary: "550-user BI rollout comparing SaaS vs self-hosted OSS." },
+  { slug: "enterprise-100c-1000v", title: "Enterprise (100c, 1k viewers)", creators: 100, viewers: 1000, embeds: 0, cycle: "annual", summary: "1,100 total users evaluating semantic layer & OSS." },
+  { slug: "saas-embed-5-tenants", title: "SaaS embed (5c, 10v, 5 tenants)", creators: 5, viewers: 10, embeds: 5, cycle: "annual", summary: "Early B2B SaaS launching customer-facing dashboards." },
+  { slug: "saas-embed-20-tenants", title: "SaaS embed (8c, 20v, 20 tenants)", creators: 8, viewers: 20, embeds: 20, cycle: "annual", summary: "Growth-stage embedded BI comparing per-client models." },
+  { slug: "saas-embed-50-tenants", title: "SaaS embed (12c, 30v, 50 tenants)", creators: 12, viewers: 30, embeds: 50, cycle: "annual", summary: "Multi-tenant portal evaluating embedded add-on caps." },
+  { slug: "saas-embed-100-tenants", title: "SaaS embed (15c, 50v, 100 tenants)", creators: 15, viewers: 50, embeds: 100, cycle: "annual", summary: "100-tenant embedded rollout vs Apache ECharts OSS." },
+  { slug: "agency-10-clients", title: "Agency (3c, 10v, 10 clients)", creators: 3, viewers: 10, embeds: 10, cycle: "annual", summary: "Marketing agency comparing per-client vs flat packs." },
+  { slug: "agency-25-clients", title: "Agency (5c, 15v, 25 clients)", creators: 5, viewers: 15, embeds: 25, cycle: "annual", summary: "25-client reporting stack cost check." },
+  { slug: "agency-60-clients", title: "Agency (10c, 30v, 60 clients)", creators: 10, viewers: 30, embeds: 60, cycle: "annual", summary: "Large agency scaling white-label KPI reports." },
+  { slug: "notebook-heavy-15c-5v", title: "Data science (15 editors, 5v)", creators: 15, viewers: 5, embeds: 0, cycle: "annual", summary: "Python & SQL notebook team heavy on editor licenses." },
+  { slug: "notebook-heavy-30c-20v", title: "ML & analytics (30 editors, 20v)", creators: 30, viewers: 20, embeds: 0, cycle: "annual", summary: "Comparing Hex, Deepnote, Count, and marimo OSS." },
+  { slug: "semantic-layer-8c-40v", title: "Semantic team (8 devs, 40v)", creators: 8, viewers: 40, embeds: 0, cycle: "annual", summary: "Headless metrics stack using Cube, Rill, or DuckDB." },
+  { slug: "kpi-exec-5c-15v", title: "Leadership KPIs (5c, 15v)", creators: 5, viewers: 15, embeds: 0, cycle: "annual", summary: "Executive wallboard & Slack KPI reporting budget." },
+  { slug: "oss-migration-20c-150v", title: "OSS eval (20c, 150v, annual)", creators: 20, viewers: 150, embeds: 0, cycle: "annual", summary: "Comparing paid BI suites vs $0-license Superset/Grafana." },
+];
+
+export const GUIDES: GuideMeta[] = [
+  {
+    slug: "cloud-bi-and-per-seat-pricing-2026",
+    titleEn: "2026 Cloud BI & Per-Seat vs Flat-Tier Pricing Guide",
+    titleZh: "2026 年云端商业智能按席位与固定分档定价指南",
+    summaryEn: "Break-even math comparing per-user seats, base-plus-user bundles, and unlimited-viewer cloud tiers.",
+    summaryZh: "对比按用户席位、基础包加人与不限查阅人数固定档的盈亏平衡测算。",
+  },
+  {
+    slug: "embedded-analytics-and-tenant-fees-2026",
+    titleEn: "2026 Embedded Analytics & Client Reporting Fee Breakdown",
+    titleZh: "2026 年嵌入式分析与代理客户报表费用解析",
+    summaryEn: "API-call caps, self-hosted tenant packs, viewer licenses, and white-label KPI reporting costs.",
+    summaryZh: "梳理接口调用上限、自托管租户包、访客授权费与多客户报表计费方式。",
+  },
+  {
+    slug: "semantic-layer-and-sql-notebook-costs-2026",
+    titleEn: "2026 Semantic Layer & SQL Notebook Pricing Comparison",
+    titleZh: "2026 年语义层与 SQL 笔记本定价对比指南",
+    summaryEn: "Editor seat fees, cluster compute billing, free tiers, and warehouse add-on considerations.",
+    summaryZh: "拆解编辑席位单价、集群按时算力计费、免费起步额度与数仓附加费用。",
+  },
+  {
+    slug: "open-source-bi-and-visualization-audit-2026",
+    titleEn: "2026 Open-Source BI & Visualization Audit (19 Repos)",
+    titleZh: "2026 年开源 BI、数据笔记本与可视化仓库审查（19 个仓库）",
+    summaryEn: "Verbatim GitHub stars, SPDX license obligations, and self-hosted break-even planning.",
+    summaryZh: "完整列出 19 个活跃开源仓库星标、SPDX 协议义务及自托管盈亏平衡测算。",
+  },
+];
